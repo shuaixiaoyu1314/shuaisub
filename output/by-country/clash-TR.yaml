@@ -5,11 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
+  type: vless
+  server: 188.132.174.62
+  port: 42238
+  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /websocket
+    headers:
+      Host: 188.132.174.62
+- name: 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
   type: ss
   server: tr.subscriptionservice.ir
   port: 2089
   cipher: chacha20-ietf-poly1305
   password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
+  type: ss
+  server: 107.181.155.27
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
   udp: true
 proxy-groups:
 - name: PROXIES
@@ -17,11 +37,15 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
 rules:
 - MATCH,PROXIES

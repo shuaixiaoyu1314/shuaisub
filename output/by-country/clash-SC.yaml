@@ -5,31 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇨 SC 01 - xiaoyu
-  type: vless
-  server: 154.211.8.227
-  port: 2087
-  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
+  type: ss
+  server: 45.207.207.25
+  port: 443
+  cipher: aes-256-gcm
+  password: gj1+XKulKV0nmw6IThckOkkJh5DSM7+C
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxy-34l.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxy-34l.pages.dev
 - name: 🇸🇨 SC 02 - xiaoyu
   type: vless
-  server: 196.196.148.85
+  server: 136.234.179.41
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: af74ebba-45ac-42de-93ad-795239baa870
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
+  servername: v9.timama.globalinetforallalwaysandneverbanyoubelieveme.com
+  network: ws
+  ws-opts:
+    path: /v9-timama-globalinetforallalwaysandneverbanyoubelieveme-com-ws
+    headers:
+      Host: 136.234.179.41
 - name: 🇸🇨 SC 03 - xiaoyu
   type: vless
   server: 196.196.148.85
@@ -41,7 +36,7 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇸🇨 SC 04 - xiaoyu
   type: vless
   server: 196.196.148.85
@@ -56,16 +51,18 @@ proxies:
   client-fingerprint: firefox
 - name: 🇸🇨 SC 05 - xiaoyu
   type: vless
-  server: 196.196.148.85
+  server: 136.234.179.41
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: af74ebba-45ac-42de-93ad-795239baa870
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
+  servername: v9.timama.globalinetforallalwaysandneverbanyoubelieveme.com
+  network: ws
+  ws-opts:
+    path: /v9-timama-globalinetforallalwaysandneverbanyoubelieveme-com-ws
+    headers:
+      Host: 136.234.179.41
 - name: 🇸🇨 SC 06 - xiaoyu
   type: vless
   server: 196.196.148.85
@@ -77,52 +74,7 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇸🇨 SC 07 - xiaoyu
-  type: ss
-  server: 45.207.207.25
-  port: 443
-  cipher: aes-256-gcm
-  password: gj1+XKulKV0nmw6IThckOkkJh5DSM7+C
-  udp: true
-- name: 🇸🇨 SC 08 - xiaoyu
-  type: vless
-  server: 154.218.15.250
-  port: 2083
-  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxy-1cu.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxy-1cu.pages.dev
-- name: 🇸🇨 SC 09 - xiaoyu
-  type: vless
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇸🇨 SC 10 - xiaoyu
-  type: vless
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -134,10 +86,6 @@ proxy-groups:
   - 🇸🇨 SC 04 - xiaoyu
   - 🇸🇨 SC 05 - xiaoyu
   - 🇸🇨 SC 06 - xiaoyu
-  - 🇸🇨 SC 07 - xiaoyu
-  - 🇸🇨 SC 08 - xiaoyu
-  - 🇸🇨 SC 09 - xiaoyu
-  - 🇸🇨 SC 10 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -149,9 +97,5 @@ proxy-groups:
   - 🇸🇨 SC 04 - xiaoyu
   - 🇸🇨 SC 05 - xiaoyu
   - 🇸🇨 SC 06 - xiaoyu
-  - 🇸🇨 SC 07 - xiaoyu
-  - 🇸🇨 SC 08 - xiaoyu
-  - 🇸🇨 SC 09 - xiaoyu
-  - 🇸🇨 SC 10 - xiaoyu
 rules:
 - MATCH,PROXIES

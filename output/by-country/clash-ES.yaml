@@ -13,33 +13,19 @@ proxies:
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 02 - xiaoyu
   type: ss
-  server: 108.181.121.170
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 03 - xiaoyu
-  type: ss
-  server: S23.fusetea.ir
-  port: 2089
-  cipher: chacha20-ietf-poly1305
-  password: DVlt-OeAV4RiLMwT9e0T72nnFtMG2W3o
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 04 - xiaoyu
-  type: ss
   server: 108.181.121.178
   port: 443
   cipher: chacha20-ietf-poly1305
   password: WSyL4XTwNsdv
   udp: true
-- name: 🇪🇸 西班牙 (Spain) 05 - xiaoyu
+- name: 🇪🇸 西班牙 (Spain) 03 - xiaoyu
   type: ss
-  server: 85.155.226.213
-  port: 2089
+  server: 108.181.121.170
+  port: 443
   cipher: chacha20-ietf-poly1305
-  password: R02KmzzSD7PeZ_DosF87xZ7zIn8jLtyP
+  password: qItG8SueYQcP
   udp: true
-- name: 🇪🇸 西班牙 (Spain) 06 - xiaoyu
+- name: 🇪🇸 西班牙 (Spain) 04 - xiaoyu
   type: vless
   server: 196.196.149.80
   port: 443
@@ -51,6 +37,18 @@ proxies:
     public-key: 7efBhLzPwoTtEC1GlukCdiTllobUfa2_XuAKNSLJx30
   servername: b3cd32g.es1.h1clayd.click
   client-fingerprint: firefox
+- name: 🇪🇸 西班牙 (Spain) 05 - xiaoyu
+  type: vless
+  server: 196.196.149.80
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 7efBhLzPwoTtEC1GlukCdiTllobUfa2_XuAKNSLJx30
+  servername: b3cd32g.es1.h1clayd.click
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -61,7 +59,6 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 03 - xiaoyu
   - 🇪🇸 西班牙 (Spain) 04 - xiaoyu
   - 🇪🇸 西班牙 (Spain) 05 - xiaoyu
-  - 🇪🇸 西班牙 (Spain) 06 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -72,6 +69,5 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 03 - xiaoyu
   - 🇪🇸 西班牙 (Spain) 04 - xiaoyu
   - 🇪🇸 西班牙 (Spain) 05 - xiaoyu
-  - 🇪🇸 西班牙 (Spain) 06 - xiaoyu
 rules:
 - MATCH,PROXIES

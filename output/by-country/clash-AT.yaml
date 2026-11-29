@@ -6,29 +6,25 @@ log-level: info
 proxies:
 - name: 🇦🇹 AT 01 - xiaoyu
   type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  udp: true
+- name: 🇦🇹 AT 02 - xiaoyu
+  type: ss
   server: 82.110.60.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇹 AT 02 - xiaoyu
+- name: 🇦🇹 AT 03 - xiaoyu
   type: ss
   server: 152.53.1.57
   port: 8388
   cipher: chacha20-ietf-poly1305
   password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
   udp: true
-- name: 🇦🇹 AT 03 - xiaoyu
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇦🇹 AT 04 - xiaoyu
   type: vmess
   server: 154.47.19.225
@@ -41,80 +37,12 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇦🇹 AT 05 - xiaoyu
-  type: vless
-  server: 45.151.183.22
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-eefd05ea62b0
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: etzgote4ubxs.ulzzygequ8es.workers.dev
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/eefd05ea62b0
-    headers:
-      Host: etzgote4ubxs.ulzzygequ8es.workers.dev
-- name: 🇦🇹 AT 06 - xiaoyu
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇹 AT 07 - xiaoyu
   type: ss
   server: 82.110.60.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇹 AT 08 - xiaoyu
-  type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  udp: true
-- name: 🇦🇹 AT 09 - xiaoyu
-  type: vmess
-  server: leviko-at0752.shopingggg.ir
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇹 AT 10 - xiaoyu
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 154.47.19.225
-- name: 🇦🇹 AT 11 - xiaoyu
-  type: vless
-  server: 45.151.183.22
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-3071eec0f693
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: kaz6ivemuqus.kszt2te3u7ts.workers.dev
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/3071eec0f693
-    headers:
-      Host: kaz6ivemuqus.kszt2te3u7ts.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -125,12 +53,6 @@ proxy-groups:
   - 🇦🇹 AT 03 - xiaoyu
   - 🇦🇹 AT 04 - xiaoyu
   - 🇦🇹 AT 05 - xiaoyu
-  - 🇦🇹 AT 06 - xiaoyu
-  - 🇦🇹 AT 07 - xiaoyu
-  - 🇦🇹 AT 08 - xiaoyu
-  - 🇦🇹 AT 09 - xiaoyu
-  - 🇦🇹 AT 10 - xiaoyu
-  - 🇦🇹 AT 11 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -141,11 +63,5 @@ proxy-groups:
   - 🇦🇹 AT 03 - xiaoyu
   - 🇦🇹 AT 04 - xiaoyu
   - 🇦🇹 AT 05 - xiaoyu
-  - 🇦🇹 AT 06 - xiaoyu
-  - 🇦🇹 AT 07 - xiaoyu
-  - 🇦🇹 AT 08 - xiaoyu
-  - 🇦🇹 AT 09 - xiaoyu
-  - 🇦🇹 AT 10 - xiaoyu
-  - 🇦🇹 AT 11 - xiaoyu
 rules:
 - MATCH,PROXIES
