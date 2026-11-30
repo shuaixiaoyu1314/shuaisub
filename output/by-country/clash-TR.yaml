@@ -6,6 +6,41 @@ log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
   type: vless
+  server: 37.32.44.76
+  port: 443
+  uuid: deadfa24-decd-53ed-b188-17df774f2c56
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: asset.aparat.com
+  network: ws
+  ws-opts:
+    path: /pl/tr/10/l/w/7c2ie+VcbhljCIE9
+    headers:
+      Host: vod.ufduiudud.site
+- name: 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
+  type: ss
+  server: 107.181.155.27
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
+  type: ss
+  server: 107.181.155.27
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
+  type: ss
+  server: tr.subscriptionservice.ir
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
+  type: vless
   server: 188.132.174.62
   port: 42238
   uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
@@ -17,20 +52,20 @@ proxies:
     path: /websocket
     headers:
       Host: 188.132.174.62
-- name: 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
-  type: ss
-  server: tr.subscriptionservice.ir
-  port: 2089
-  cipher: chacha20-ietf-poly1305
-  password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
+- name: 🇹🇷 土耳其 (Turkey) 06 - xiaoyu
+  type: vless
+  server: rezblheru5ds.8cznx9eeukls.workers.dev
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-3491f38fc8f6
   udp: true
-- name: 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
-  type: ss
-  server: 107.181.155.27
-  port: 2089
-  cipher: chacha20-ietf-poly1305
-  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
-  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: rezblheru5ds.8cznx9eeukls.workers.dev
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0
+    headers:
+      Host: rezblheru5ds.8cznx9eeukls.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -39,6 +74,9 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 06 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -47,5 +85,8 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 06 - xiaoyu
 rules:
 - MATCH,PROXIES
