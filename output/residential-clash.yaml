@@ -4,18 +4,11 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 (家宽) - xiaoyu
-  type: ss
-  server: 115.161.136.145
-  port: 10099
-  cipher: chacha20-ietf-poly1305
-  password: '12242'
-  udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaoyu
+- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaoyu
   type: vless
   server: 210.0.244.192
   port: 443
-  uuid: e94942af-e33f-4b1b-8b36-c1a8518d71c3
+  uuid: ee221c1d-fd62-4b91-992e-3ea851436eb7
   udp: true
   tls: true
   skip-cert-verify: true
@@ -28,14 +21,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 (家宽) - xiaoyu
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 (家宽) - xiaoyu
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaoyu
 rules:
 - MATCH,PROXIES
