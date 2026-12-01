@@ -1,0 +1,66 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇵🇱 PL 01 - xiaoyu
+  type: vless
+  server: 188.225.56.100
+  port: 443
+  uuid: b432a23a-acff-425c-bf69-70480cd6ed09
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: e2.cdnwh.icu
+  network: ws
+  ws-opts:
+    path: /stream/segment/3078a41dd7eb/
+    headers:
+      Host: 188.225.56.100
+- name: 🇵🇱 PL 02 - xiaoyu
+  type: vless
+  server: 144.31.4.222
+  port: 443
+  uuid: e806f0c7-1d34-47e4-b23e-6fcf8b99edf4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: authresult.melodramaonline.net
+  network: ws
+  ws-opts:
+    path: /media/ws/
+    headers:
+      Host: 144.31.4.222
+- name: 🇵🇱 PL 03 - xiaoyu
+  type: vless
+  server: 188.225.56.100
+  port: 443
+  uuid: b432a23a-acff-425c-bf69-70480cd6ed09
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: e2.cdnwh.icu
+  network: ws
+  ws-opts:
+    path: /stream/segment/3078a41dd7eb/
+    headers:
+      Host: e2.cdnwh.icu
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇵🇱 PL 01 - xiaoyu
+  - 🇵🇱 PL 02 - xiaoyu
+  - 🇵🇱 PL 03 - xiaoyu
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇵🇱 PL 01 - xiaoyu
+  - 🇵🇱 PL 02 - xiaoyu
+  - 🇵🇱 PL 03 - xiaoyu
+rules:
+- MATCH,PROXIES

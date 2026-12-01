@@ -6,15 +6,71 @@ log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01 - xiaoyu
   type: vmess
-  server: 140.238.2.250
-  port: 443
-  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
   alterId: 0
   cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: kr02.a0a.xyz
 - name: 🇰🇷 韩国 (South Korea) 02 - xiaoyu
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 03 - xiaoyu
+  type: vmess
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: ''
+- name: 🇰🇷 韩国 (South Korea) 04 - xiaoyu
+  type: vmess
+  server: 146.56.112.110
+  port: 8888
+  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 05 - xiaoyu
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 06 - xiaoyu
   type: vmess
   server: 140.238.2.250
   port: 443
@@ -24,42 +80,27 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 03 - xiaoyu
-  type: vless
-  server: 43.164.191.170
-  port: 443
-  uuid: db906786-8c49-4b17-9182-cea680ef954d
+- name: 🇰🇷 韩国 (South Korea) 07 - xiaoyu
+  type: vmess
+  server: 129.154.61.196
+  port: 800
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: krd.80782636.xyz
-  network: ws
-  ws-opts:
-    path: /kw7x2mq9
-    headers:
-      Host: krd.80782636.xyz
-- name: 🇰🇷 韩国 (South Korea) 04 - xiaoyu
-  type: ss
-  server: 211.233.33.228
-  port: 8388
-  cipher: aes-256-gcm
-  password: qpowi_vip_tunnel_2026_secure
+- name: 🇰🇷 韩国 (South Korea) 08 - xiaoyu
+  type: vmess
+  server: 129.154.61.196
+  port: 800
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇰🇷 韩国 (South Korea) 05 - xiaoyu
-  type: vless
-  server: 140.245.78.119
-  port: 8443
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: senflarelink-node-4ov84o.pages.dev
-  network: ws
-  ws-opts:
-    path: /flow=
-    headers:
-      Host: senflarelink-node-4ov84o.pages.dev
-- name: 🇰🇷 韩国 (South Korea) 06 - xiaoyu
+- name: 🇰🇷 韩国 (South Korea) 09 - xiaoyu
   type: vmess
   server: 132.145.80.230
   port: 80
@@ -74,50 +115,7 @@ proxies:
     path: /cctv13.m3u8
     headers:
       Host: 132.145.80.230
-- name: 🇰🇷 韩国 (South Korea) 07 - xiaoyu
-  type: vmess
-  server: 140.238.2.250
-  port: 443
-  uuid: 41a7089a-040b-4538-8b8d-010902405bde
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 08 - xiaoyu
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 09 - xiaoyu
-  type: vmess
-  server: 140.238.2.250
-  port: 443
-  uuid: 41a7089a-040b-4538-8b8d-010902405bde
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 10 - xiaoyu
-  type: vmess
-  server: 129.154.61.196
-  port: 800
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 11 - xiaoyu
   type: vless
   server: 152.69.226.63
   port: 25555
@@ -130,6 +128,16 @@ proxies:
     path: /
     headers:
       Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 11 - xiaoyu
+  type: vmess
+  server: 146.56.112.110
+  port: 8888
+  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 12 - xiaoyu
   type: vless
   server: 152.69.226.63
@@ -144,6 +152,33 @@ proxies:
     headers:
       Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 13 - xiaoyu
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 14 - xiaoyu
+  type: vless
+  server: 131.186.22.95
+  port: 8443
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: senflarelink-node-il65vh.pages.dev
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-il65vh.pages.dev
+- name: 🇰🇷 韩国 (South Korea) 15 - xiaoyu
   type: vmess
   server: 140.238.2.250
   port: 443
@@ -153,66 +188,58 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 14 - xiaoyu
-  type: ss
-  server: 211.233.33.228
-  port: 8388
-  cipher: aes-256-gcm
-  password: qpowi_vip_tunnel_2026_secure
-  udp: true
-- name: 🇰🇷 韩国 (South Korea) 15 - xiaoyu
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+- name: 🇰🇷 韩国 (South Korea) 16 - xiaoyu
+  type: vmess
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /
+    path: /cctv13.m3u8
     headers:
-      Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 16 - xiaoyu
-  type: ss
-  server: 211.233.33.228
-  port: 8388
-  cipher: aes-256-gcm
-  password: qpowi_vip_tunnel_2026_secure
-  udp: true
+      Host: 132.145.80.230
 - name: 🇰🇷 韩国 (South Korea) 17 - xiaoyu
   type: vmess
-  server: 129.154.61.196
-  port: 800
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  server: 146.56.112.110
+  port: 8888
+  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
   alterId: 0
   cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 18 - xiaoyu
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 19 - xiaoyu
   type: vmess
-  server: dog-kr.kunlun01dns.com
-  port: 21004
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
   alterId: 0
   cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: ''
+- name: 🇰🇷 韩国 (South Korea) 19 - xiaoyu
+  type: vless
+  server: 151.245.106.49
+  port: 2053
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 - name: 🇰🇷 韩国 (South Korea) 20 - xiaoyu
   type: vless
   server: 152.69.226.63
@@ -228,32 +255,28 @@ proxies:
       Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 21 - xiaoyu
   type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  server: 162.159.130.234
+  port: 443
+  uuid: 0e0582c8-4a9a-48eb-b877-b463a6ec38f1
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: realistic-artist-settled-ladder.trycloudflare.com
   network: ws
   ws-opts:
-    path: /
+    path: /vl-0e0582c8
     headers:
-      Host: 152.69.226.63
+      Host: realistic-artist-settled-ladder.trycloudflare.com
 - name: 🇰🇷 韩国 (South Korea) 22 - xiaoyu
   type: vmess
-  server: 132.145.80.230
-  port: 80
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  server: 140.238.2.250
+  port: 443
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
   alterId: 0
   cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: 132.145.80.230
 - name: 🇰🇷 韩国 (South Korea) 23 - xiaoyu
   type: vless
   server: 152.69.226.63
@@ -268,34 +291,51 @@ proxies:
     headers:
       Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 24 - xiaoyu
-  type: vless
-  server: krd.80782636.xyz
-  port: 443
-  uuid: db906786-8c49-4b17-9182-cea680ef954d
+  type: vmess
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: krd.80782636.xyz
   network: ws
   ws-opts:
-    path: /kw7x2mq9
+    path: /cctv13.m3u8
     headers:
-      Host: krd.80782636.xyz
+      Host: kr02.a0a.xyz
 - name: 🇰🇷 韩国 (South Korea) 25 - xiaoyu
-  type: vless
-  server: 43.164.191.170
-  port: 443
-  uuid: db906786-8c49-4b17-9182-cea680ef954d
+  type: vmess
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: krd.80782636.xyz
   network: ws
   ws-opts:
-    path: /kw7x2mq9
+    path: /cctv13.m3u8
     headers:
-      Host: krd.80782636.xyz
+      Host: ''
 - name: 🇰🇷 韩国 (South Korea) 26 - xiaoyu
+  type: vmess
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: kr02.a0a.xyz
+- name: 🇰🇷 韩国 (South Korea) 27 - xiaoyu
   type: vless
   server: 152.69.226.63
   port: 25555
@@ -308,7 +348,168 @@ proxies:
     path: /
     headers:
       Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 27 - xiaoyu
+- name: 🇰🇷 韩国 (South Korea) 28 - xiaoyu
+  type: vless
+  server: saas.sin.fan
+  port: 443
+  uuid: 0e0582c8-4a9a-48eb-b877-b463a6ec38f1
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: realistic-artist-settled-ladder.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /vl-0e0582c8
+    headers:
+      Host: realistic-artist-settled-ladder.trycloudflare.com
+- name: 🇰🇷 韩国 (South Korea) 29 - xiaoyu
+  type: ss
+  server: 211.233.33.228
+  port: 8388
+  cipher: aes-256-gcm
+  password: qpowi_vip_tunnel_2026_secure
+  udp: true
+- name: 🇰🇷 韩国 (South Korea) 30 - xiaoyu
+  type: ss
+  server: 211.233.33.228
+  port: 8388
+  cipher: aes-256-gcm
+  password: qpowi_vip_tunnel_2026_secure
+  udp: true
+- name: 🇰🇷 韩国 (South Korea) 31 - xiaoyu
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 32 - xiaoyu
+  type: vmess
+  server: 140.238.2.250
+  port: 443
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 33 - xiaoyu
+  type: vmess
+  server: 146.56.112.110
+  port: 8888
+  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 34 - xiaoyu
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 35 - xiaoyu
+  type: vmess
+  server: 129.154.61.196
+  port: 800
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 36 - xiaoyu
+  type: vmess
+  server: 129.154.61.196
+  port: 800
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 37 - xiaoyu
+  type: vmess
+  server: 146.56.112.110
+  port: 8888
+  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 38 - xiaoyu
+  type: vmess
+  server: 129.154.61.196
+  port: 800
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 39 - xiaoyu
+  type: vmess
+  server: 129.154.61.196
+  port: 800
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 40 - xiaoyu
+  type: vmess
+  server: 140.238.2.250
+  port: 443
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 41 - xiaoyu
+  type: vmess
+  server: 140.238.2.250
+  port: 443
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 42 - xiaoyu
+  type: ss
+  server: 211.233.33.228
+  port: 8388
+  cipher: aes-256-gcm
+  password: qpowi_vip_tunnel_2026_secure
+  udp: true
+- name: 🇰🇷 韩国 (South Korea) 43 - xiaoyu
+  type: vmess
+  server: 129.154.61.196
+  port: 800
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 44 - xiaoyu
   type: vless
   server: 162.159.135.234
   port: 443
@@ -322,17 +523,7 @@ proxies:
     path: /vl-0e0582c8
     headers:
       Host: realistic-artist-settled-ladder.trycloudflare.com
-- name: 🇰🇷 韩国 (South Korea) 28 - xiaoyu
-  type: vmess
-  server: 129.154.61.196
-  port: 800
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 29 - xiaoyu
+- name: 🇰🇷 韩国 (South Korea) 45 - xiaoyu
   type: vmess
   server: 146.56.112.110
   port: 8888
@@ -342,17 +533,7 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 30 - xiaoyu
-  type: vmess
-  server: 129.154.61.196
-  port: 800
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 31 - xiaoyu
+- name: 🇰🇷 韩国 (South Korea) 46 - xiaoyu
   type: vmess
   server: 146.56.112.110
   port: 8888
@@ -362,7 +543,334 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 32 - xiaoyu
+- name: 🇰🇷 韩国 (South Korea) 47 - xiaoyu
+  type: vmess
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: 132.145.80.230
+- name: 🇰🇷 韩国 (South Korea) 48 - xiaoyu
+  type: vmess
+  server: 140.238.2.250
+  port: 443
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 49 - xiaoyu
+  type: vmess
+  server: 140.238.2.250
+  port: 443
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 50 - xiaoyu
+  type: vmess
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: 'null'
+- name: 🇰🇷 韩国 (South Korea) 51 - xiaoyu
+  type: vmess
+  server: 146.56.112.110
+  port: 8888
+  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 52 - xiaoyu
+  type: vmess
+  server: 129.154.61.196
+  port: 800
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 53 - xiaoyu
+  type: vmess
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: ''
+- name: 🇰🇷 韩国 (South Korea) 54 - xiaoyu
+  type: vmess
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: ''
+- name: 🇰🇷 韩国 (South Korea) 55 - xiaoyu
+  type: ss
+  server: 43.203.223.135
+  port: 8443
+  cipher: chacha20-ietf-poly1305
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  udp: true
+- name: 🇰🇷 韩国 (South Korea) 56 - xiaoyu
+  type: vmess
+  server: 140.238.2.250
+  port: 443
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 57 - xiaoyu
+  type: vless
+  server: 140.245.78.119
+  port: 8443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: senflarelink-node-4ov84o.pages.dev
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+- name: 🇰🇷 韩国 (South Korea) 58 - xiaoyu
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 59 - xiaoyu
+  type: vmess
+  server: 146.56.112.110
+  port: 8888
+  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 60 - xiaoyu
+  type: vmess
+  server: 146.56.112.110
+  port: 8888
+  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 61 - xiaoyu
+  type: vmess
+  server: 146.56.112.110
+  port: 8888
+  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 62 - xiaoyu
+  type: vmess
+  server: 129.154.61.196
+  port: 800
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 63 - xiaoyu
+  type: vmess
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: none
+- name: 🇰🇷 韩国 (South Korea) 64 - xiaoyu
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 65 - xiaoyu
+  type: vmess
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: 132.145.80.230
+- name: 🇰🇷 韩国 (South Korea) 66 - xiaoyu
+  type: vmess
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: 'null'
+- name: 🇰🇷 韩国 (South Korea) 67 - xiaoyu
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 68 - xiaoyu
+  type: vmess
+  server: 140.238.2.250
+  port: 443
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 69 - xiaoyu
+  type: vmess
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: kr02.a0a.xyz
+- name: 🇰🇷 韩国 (South Korea) 70 - xiaoyu
+  type: vmess
+  server: 129.154.61.196
+  port: 800
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 71 - xiaoyu
+  type: vmess
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: 132.145.80.230
+- name: 🇰🇷 韩国 (South Korea) 72 - xiaoyu
+  type: vmess
+  server: 140.238.2.250
+  port: 443
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 73 - xiaoyu
+  type: vless
+  server: 151.245.106.49
+  port: 2053
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇰🇷 韩国 (South Korea) 74 - xiaoyu
   type: vmess
   server: 129.154.61.196
   port: 800
@@ -409,6 +917,48 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 30 - xiaoyu
   - 🇰🇷 韩国 (South Korea) 31 - xiaoyu
   - 🇰🇷 韩国 (South Korea) 32 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 33 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 34 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 35 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 36 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 37 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 38 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 39 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 40 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 41 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 42 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 43 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 44 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 45 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 46 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 47 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 48 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 49 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 50 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 51 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 52 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 53 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 54 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 55 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 56 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 57 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 58 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 59 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 60 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 61 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 62 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 63 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 64 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 65 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 66 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 67 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 68 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 69 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 70 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 71 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 72 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 73 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 74 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -446,5 +996,47 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 30 - xiaoyu
   - 🇰🇷 韩国 (South Korea) 31 - xiaoyu
   - 🇰🇷 韩国 (South Korea) 32 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 33 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 34 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 35 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 36 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 37 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 38 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 39 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 40 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 41 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 42 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 43 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 44 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 45 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 46 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 47 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 48 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 49 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 50 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 51 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 52 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 53 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 54 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 55 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 56 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 57 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 58 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 59 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 60 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 61 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 62 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 63 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 64 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 65 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 66 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 67 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 68 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 69 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 70 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 71 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 72 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 73 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 74 - xiaoyu
 rules:
 - MATCH,PROXIES
