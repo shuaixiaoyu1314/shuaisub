@@ -6,16 +6,18 @@ log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - xiaoyu
   type: vless
-  server: 45.38.143.210
-  port: 30584
-  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
+  server: 185.237.219.224
+  port: 8443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
-  servername: m.vk.com
-  client-fingerprint: edge
+  servername: v5-4b5.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: v5-4b5.pages.dev
 - name: 🇱🇻 LV 02 - xiaoyu
   type: vless
   server: 45.38.143.210
@@ -27,7 +29,7 @@ proxies:
   reality-opts:
     public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
   servername: m.vk.com
-  client-fingerprint: chrome
+  client-fingerprint: edge
 - name: 🇱🇻 LV 03 - xiaoyu
   type: vless
   server: 45.38.143.210

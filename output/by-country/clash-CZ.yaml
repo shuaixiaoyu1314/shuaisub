@@ -6,61 +6,29 @@ log-level: info
 proxies:
 - name: 🇨🇿 CZ 01 - xiaoyu
   type: vless
-  server: 153.76.190.31
-  port: 2083
-  uuid: 351a6c8f-82cd-4f0e-a91b-d94a03878d3e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: speedtestmark.com
-  network: ws
-  ws-opts:
-    path: /vless-ws
-    headers:
-      Host: 153.76.190.31
-- name: 🇨🇿 CZ 02 - xiaoyu
-  type: vless
-  server: 162.159.152.4
+  server: 162.159.153.4
   port: 443
   uuid: f2a73750-3087-48ff-a763-1348c15dce68
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: rayan-007.maxima.dpdns.org
+  servername: rAyAn-007.mAxImA.DpDnS.OrG
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: rayan-007.maxima.dpdns.org
-- name: 🇨🇿 CZ 03 - xiaoyu
-  type: vless
-  server: leviko-nl0341.shopingggg.ir
-  port: 2083
-  uuid: 351a6c8f-82cd-4f0e-a91b-d94a03878d3e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: speedtestmark.com
-  network: ws
-  ws-opts:
-    path: /vless-ws
-    headers:
-      Host: leviko-nl0341.shopingggg.ir
+      Host: rAyAn-007.mAxImA.DpDnS.OrG
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇨🇿 CZ 01 - xiaoyu
-  - 🇨🇿 CZ 02 - xiaoyu
-  - 🇨🇿 CZ 03 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇨🇿 CZ 01 - xiaoyu
-  - 🇨🇿 CZ 02 - xiaoyu
-  - 🇨🇿 CZ 03 - xiaoyu
 rules:
 - MATCH,PROXIES

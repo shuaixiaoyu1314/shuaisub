@@ -6,19 +6,6 @@ log-level: info
 proxies:
 - name: 🇸🇦 SA 01 - xiaoyu
   type: vless
-  server: 149.104.94.148
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /platform128
-    headers:
-      Host: platform128.halalkhor.info
-- name: 🇸🇦 SA 02 - xiaoyu
-  type: vless
   server: 81.208.170.142
   port: 1500
   uuid: e332f028-d343-5b44-8016-b3130f39e133
@@ -35,13 +22,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇸🇦 SA 01 - xiaoyu
-  - 🇸🇦 SA 02 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇸🇦 SA 01 - xiaoyu
-  - 🇸🇦 SA 02 - xiaoyu
 rules:
 - MATCH,PROXIES

@@ -20,16 +20,18 @@ proxies:
       Host: v3-duz.pages.dev
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaoyu
   type: vless
-  server: 166.0.198.22
-  port: 443
-  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
+  server: 83.147.14.62
+  port: 8443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
-  servername: navi.bankrate.com
-  client-fingerprint: chrome
+  servername: v3-duz.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: v3-duz.pages.dev
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu
   type: vless
   server: 83.147.14.62
@@ -57,32 +59,6 @@ proxies:
     path: /adac6223
     headers:
       Host: 156.245.236.104
-- name: 🇹🇼 中国台湾 (Taiwan) 05 - xiaoyu
-  type: vless
-  server: 166.0.198.22
-  port: 443
-  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
-  servername: navi.bankrate.com
-  client-fingerprint: chrome
-- name: 🇹🇼 中国台湾 (Taiwan) 06 - xiaoyu
-  type: vless
-  server: 83.147.14.62
-  port: 8443
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v3-duz.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: v3-duz.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -92,8 +68,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02 - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 04 - xiaoyu
-  - 🇹🇼 中国台湾 (Taiwan) 05 - xiaoyu
-  - 🇹🇼 中国台湾 (Taiwan) 06 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -103,7 +77,5 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02 - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 04 - xiaoyu
-  - 🇹🇼 中国台湾 (Taiwan) 05 - xiaoyu
-  - 🇹🇼 中国台湾 (Taiwan) 06 - xiaoyu
 rules:
 - MATCH,PROXIES

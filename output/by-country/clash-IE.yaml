@@ -8,20 +8,6 @@ proxies:
   type: vless
   server: 5.157.30.3
   port: 8443
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v6-95o.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: v6-95o.pages.dev
-- name: 🇮🇪 IE 02 - xiaoyu
-  type: vless
-  server: 5.157.30.3
-  port: 8443
   uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
   udp: true
   tls: true
@@ -32,6 +18,20 @@ proxies:
     path: /docs
     headers:
       Host: vp6.1145678.xyz
+- name: 🇮🇪 IE 02 - xiaoyu
+  type: vless
+  server: 5.157.30.3
+  port: 8443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v6-95o.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: v6-95o.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select

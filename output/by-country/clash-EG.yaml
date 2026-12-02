@@ -6,13 +6,6 @@ log-level: info
 proxies:
 - name: 🇪🇬 EG 01 - xiaoyu
   type: ss
-  server: 38.54.59.78
-  port: 16676
-  cipher: aes-128-gcm
-  password: v83vO30WdrVRbuvuF2AzSreF5T2FPq9n
-  udp: true
-- name: 🇪🇬 EG 02 - xiaoyu
-  type: ss
   server: 38.54.59.102
   port: 443
   cipher: aes-256-gcm
@@ -24,13 +17,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇪🇬 EG 01 - xiaoyu
-  - 🇪🇬 EG 02 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇪🇬 EG 01 - xiaoyu
-  - 🇪🇬 EG 02 - xiaoyu
 rules:
 - MATCH,PROXIES
