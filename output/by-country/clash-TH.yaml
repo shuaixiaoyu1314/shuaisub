@@ -6,43 +6,29 @@ log-level: info
 proxies:
 - name: 🇹🇭 TH 01 - xiaoyu
   type: vless
-  server: 108.138.26.63
-  port: 80
-  uuid: 05f53797-bd04-4006-8a78-41c071e67837
+  server: 43.229.148.249
+  port: 443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: v5-4b5.pages.dev
   network: ws
   ws-opts:
-    path: /tikvpn2/
+    path: /
     headers:
-      Host: d27g7kjkk3cw22.cloudfront.net
-- name: 🇹🇭 TH 02 - xiaoyu
-  type: vless
-  server: 108.138.26.63
-  port: 80
-  uuid: 05f53797-bd04-4006-8a78-41c071e67837
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /tikvpn2/
-    headers:
-      Host: d27g7kjkk3cw22.cloudfront.net
+      Host: v5-4b5.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇭 TH 01 - xiaoyu
-  - 🇹🇭 TH 02 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇹🇭 TH 01 - xiaoyu
-  - 🇹🇭 TH 02 - xiaoyu
 rules:
 - MATCH,PROXIES

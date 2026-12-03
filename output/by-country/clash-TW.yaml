@@ -20,18 +20,17 @@ proxies:
       Host: v3-duz.pages.dev
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaoyu
   type: vless
-  server: 83.147.14.62
-  port: 8443
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  server: 156.245.236.104
+  port: 59317
+  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: v3-duz.pages.dev
   network: ws
   ws-opts:
-    path: /
+    path: /adac6223
     headers:
-      Host: v3-duz.pages.dev
+      Host: 156.245.236.104
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu
   type: vless
   server: 83.147.14.62
@@ -48,17 +47,18 @@ proxies:
       Host: v3-duz.pages.dev
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaoyu
   type: vless
-  server: 156.245.236.104
-  port: 59317
-  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
+  server: 83.147.14.62
+  port: 8443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: v3-duz.pages.dev
   network: ws
   ws-opts:
-    path: /adac6223
+    path: /
     headers:
-      Host: 156.245.236.104
+      Host: v3-duz.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select

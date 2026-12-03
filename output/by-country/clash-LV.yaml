@@ -6,18 +6,16 @@ log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - xiaoyu
   type: vless
-  server: 185.237.219.224
-  port: 8443
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  server: 45.38.143.210
+  port: 30584
+  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v5-4b5.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: v5-4b5.pages.dev
+  reality-opts:
+    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
+  servername: m.vk.com
+  client-fingerprint: firefox
 - name: 🇱🇻 LV 02 - xiaoyu
   type: vless
   server: 45.38.143.210
@@ -29,7 +27,7 @@ proxies:
   reality-opts:
     public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
   servername: m.vk.com
-  client-fingerprint: edge
+  client-fingerprint: chrome
 - name: 🇱🇻 LV 03 - xiaoyu
   type: vless
   server: 45.38.143.210
@@ -41,20 +39,8 @@ proxies:
   reality-opts:
     public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
   servername: m.vk.com
-  client-fingerprint: firefox
+  client-fingerprint: edge
 - name: 🇱🇻 LV 04 - xiaoyu
-  type: vless
-  server: 45.38.143.210
-  port: 30584
-  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
-  servername: m.vk.com
-  client-fingerprint: chrome
-- name: 🇱🇻 LV 05 - xiaoyu
   type: vless
   server: 45.38.143.210
   port: 30584
@@ -75,7 +61,6 @@ proxy-groups:
   - 🇱🇻 LV 02 - xiaoyu
   - 🇱🇻 LV 03 - xiaoyu
   - 🇱🇻 LV 04 - xiaoyu
-  - 🇱🇻 LV 05 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -85,6 +70,5 @@ proxy-groups:
   - 🇱🇻 LV 02 - xiaoyu
   - 🇱🇻 LV 03 - xiaoyu
   - 🇱🇻 LV 04 - xiaoyu
-  - 🇱🇻 LV 05 - xiaoyu
 rules:
 - MATCH,PROXIES

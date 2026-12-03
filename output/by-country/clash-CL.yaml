@@ -16,22 +16,7 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /arki?ed=2048
-    headers:
-      Host: ''
-- name: 🇨🇱 CL 02 - xiaoyu
-  type: vmess
-  server: 170.239.86.176
-  port: 40708
-  uuid: 53005ac8-eed1-4e32-8183-7152e099877a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /arki?ed=2048
+    path: /arki
     headers:
       Host: ''
 proxy-groups:
@@ -40,13 +25,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇨🇱 CL 01 - xiaoyu
-  - 🇨🇱 CL 02 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇨🇱 CL 01 - xiaoyu
-  - 🇨🇱 CL 02 - xiaoyu
 rules:
 - MATCH,PROXIES
