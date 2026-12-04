@@ -6,16 +6,35 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaoyu
   type: vless
-  server: 176.114.83.136
+  server: 5.23.53.44
   port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: qmhqtjkrnwqriwdqek.fcloudservices.site
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: baza221.wba-pn.ru
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaoyu
   type: vless
-  server: 195.206.235.232
+  server: baza221.wba-pn.ru
+  port: 443
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: baza221.wba-pn.ru
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaoyu
+  type: vless
+  server: 196.196.148.85
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
@@ -24,38 +43,22 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: random
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaoyu
-  type: vless
-  server: 147.45.175.81
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: wsru
-    headers:
-      Host: xsru2.freeddns.org
+  client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 04 - xiaoyu
   type: vless
-  server: xsru2.freeddns.org
+  server: 196.196.148.85
   port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru2.freeddns.org
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 05 - xiaoyu
   type: vless
-  server: 196.245.153.104
+  server: 196.196.148.85
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
@@ -67,7 +70,21 @@ proxies:
   client-fingerprint: chrome
 - name: 🇷🇺 俄罗斯 (Russia) 06 - xiaoyu
   type: vless
-  server: 201.8.64.254
+  server: baza221.wba-pn.ru
+  port: 443
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: baza221.wba-pn.ru
+- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaoyu
+  type: vless
+  server: 13.141.36.10
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
@@ -76,68 +93,15 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaoyu
-  type: vless
-  server: 176.114.83.137
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: rxzklqfbjuwnrhxrmk.fcloudservices.site
+  client-fingerprint: random
 - name: 🇷🇺 俄罗斯 (Russia) 08 - xiaoyu
-  type: vless
-  server: xsru2.freeddns.org
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru2.freeddns.org
 - name: 🇷🇺 俄罗斯 (Russia) 09 - xiaoyu
-  type: vless
-  server: 147.45.175.81
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: wsru
-    headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 10 - xiaoyu
-  type: vless
-  server: 147.45.175.81
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru1.ddnsfree.com
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru1.ddnsfree.com
-- name: 🇷🇺 俄罗斯 (Russia) 11 - xiaoyu
-  type: vless
-  server: 176.114.83.137
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: rxzklqfbjuwnrhxrmk.fcloudservices.site
-- name: 🇷🇺 俄罗斯 (Russia) 12 - xiaoyu
   type: vless
   server: 79.182.70.232
   port: 443
@@ -148,120 +112,142 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 13 - xiaoyu
+  client-fingerprint: random
+- name: 🇷🇺 俄罗斯 (Russia) 10 - xiaoyu
   type: vless
-  server: xsru2.freeddns.org
+  server: 196.196.148.85
   port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xsru2.freeddns.org
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 11 - xiaoyu
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: baza221.wba-pn.ru
   network: ws
   ws-opts:
-    path: /wsru
+    path: /
     headers:
-      Host: xsru2.freeddns.org
+      Host: 5.23.53.44
+- name: 🇷🇺 俄罗斯 (Russia) 12 - xiaoyu
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 5.23.53.44
+- name: 🇷🇺 俄罗斯 (Russia) 13 - xiaoyu
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk=
+  udp: true
 - name: 🇷🇺 俄罗斯 (Russia) 14 - xiaoyu
   type: vless
-  server: 147.45.175.81
+  server: baza221.wba-pn.ru
   port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xsru2.freeddns.org
+  servername: baza221.wba-pn.ru
   network: ws
   ws-opts:
-    path: wsru
+    path: /
     headers:
-      Host: xsru2.freeddns.org
+      Host: baza221.wba-pn.ru
 - name: 🇷🇺 俄罗斯 (Russia) 15 - xiaoyu
   type: vless
-  server: 147.45.175.81
+  server: 201.8.64.254
   port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xsru1.ddnsfree.com
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru1.ddnsfree.com
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 16 - xiaoyu
   type: vless
-  server: 176.114.83.137
+  server: 13.141.36.10
   port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: rxzklqfbjuwnrhxrmk.fcloudservices.site
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 17 - xiaoyu
   type: vless
-  server: xsru2.freeddns.org
-  port: 443
+  server: xinnusvpn.duckdns.org
+  port: 8443
   uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xsru2.freeddns.org
+  servername: xinnusvpn.duckdns.org
   network: ws
   ws-opts:
-    path: /wsru
+    path: /wsnl
     headers:
-      Host: xsru2.freeddns.org
+      Host: xinnusvpn.duckdns.org
 - name: 🇷🇺 俄罗斯 (Russia) 18 - xiaoyu
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 19 - xiaoyu
   type: vless
-  server: 176.57.215.54
-  port: 37508
-  uuid: ef02c262-77a0-429f-8b8f-9eb6ad18f8c0
+  server: 46.8.220.11
+  port: 443
+  uuid: ca416814-a49f-4994-8558-b0475df6b217
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: _Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8
-  servername: www.oracle.com
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 19 - xiaoyu
-  type: ss
-  server: 90.156.203.62
-  port: 5112
-  cipher: chacha20-ietf-poly1305
-  password: VVlAff77CnAU43Aoc5j15Y
-  udp: true
+    public-key: xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q
+  servername: tvsportslive.fr
+  client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 20 - xiaoyu
   type: vless
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 21 - xiaoyu
-  type: vless
-  server: xsru2.freeddns.org
-  port: 443
+  server: xinnusvpn.duckdns.org
+  port: 8443
   uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xsru2.freeddns.org
+  servername: xinnusvpn.duckdns.org
   network: ws
   ws-opts:
-    path: /wsru
+    path: /wsnl
     headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 22 - xiaoyu
+      Host: xinnusvpn.duckdns.org
+- name: 🇷🇺 俄罗斯 (Russia) 21 - xiaoyu
   type: vless
-  server: 195.206.235.232
+  server: 196.196.148.85
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
@@ -271,9 +257,23 @@ proxies:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
   servername: 5d0319t.nl7.h1clayd.click
   client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 22 - xiaoyu
+  type: vless
+  server: baza221.wba-pn.ru
+  port: 443
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: baza221.wba-pn.ru
 - name: 🇷🇺 俄罗斯 (Russia) 23 - xiaoyu
   type: vless
-  server: 196.196.148.85
+  server: 196.245.153.104
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
@@ -282,10 +282,10 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇷🇺 俄罗斯 (Russia) 24 - xiaoyu
   type: vless
-  server: 196.196.148.85
+  server: 201.8.64.254
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
@@ -294,8 +294,22 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇷🇺 俄罗斯 (Russia) 25 - xiaoyu
+  type: vless
+  server: xinnusvpn.duckdns.org
+  port: 8443
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xinnusvpn.duckdns.org
+  network: ws
+  ws-opts:
+    path: /wsnl
+    headers:
+      Host: xinnusvpn.duckdns.org
+- name: 🇷🇺 俄罗斯 (Russia) 26 - xiaoyu
   type: vless
   server: 164.37.224.51
   port: 443
@@ -307,627 +321,13 @@ proxies:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
   servername: 5d0319t.nl7.h1clayd.click
   client-fingerprint: random
-- name: 🇷🇺 俄罗斯 (Russia) 26 - xiaoyu
-  type: vless
-  server: 147.45.175.81
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru2.freeddns.org
 - name: 🇷🇺 俄罗斯 (Russia) 27 - xiaoyu
-  type: vless
-  server: 147.45.175.81
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 28 - xiaoyu
-  type: vless
-  server: 147.45.175.81
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: wsru
-    headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 29 - xiaoyu
-  type: vless
-  server: xsru2.freeddns.org
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 30 - xiaoyu
-  type: vless
-  server: 147.45.175.81
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 31 - xiaoyu
-  type: vless
-  server: xsru2.freeddns.org
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 32 - xiaoyu
-  type: vless
-  server: 147.45.175.81
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 33 - xiaoyu
-  type: vless
-  server: 5.23.53.44
-  port: 443
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: baza221.wba-pn.ru
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 5.23.53.44
-- name: 🇷🇺 俄罗斯 (Russia) 34 - xiaoyu
-  type: vless
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: random
-- name: 🇷🇺 俄罗斯 (Russia) 35 - xiaoyu
-  type: vless
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 36 - xiaoyu
-  type: vless
-  server: 5.23.53.44
-  port: 443
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: baza221.wba-pn.ru
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 5.23.53.44
-- name: 🇷🇺 俄罗斯 (Russia) 37 - xiaoyu
-  type: vless
-  server: 147.45.175.81
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 38 - xiaoyu
-  type: vless
-  server: 176.114.83.135
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: hhilnutrflfrukmlno.fcloudservices.site
-- name: 🇷🇺 俄罗斯 (Russia) 39 - xiaoyu
-  type: vless
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 40 - xiaoyu
-  type: vless
-  server: 147.45.175.81
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: wsru
-    headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 41 - xiaoyu
-  type: vless
-  server: 13.141.36.10
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 42 - xiaoyu
-  type: vless
-  server: 13.141.36.10
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 43 - xiaoyu
-  type: vless
-  server: 176.114.83.136
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: qmhqtjkrnwqriwdqek.fcloudservices.site
-- name: 🇷🇺 俄罗斯 (Russia) 44 - xiaoyu
-  type: vless
-  server: 147.45.175.81
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru1.ddnsfree.com
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru1.ddnsfree.com
-- name: 🇷🇺 俄罗斯 (Russia) 45 - xiaoyu
-  type: vless
-  server: 147.45.175.81
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru1.ddnsfree.com
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru1.ddnsfree.com
-- name: 🇷🇺 俄罗斯 (Russia) 46 - xiaoyu
-  type: vless
-  server: 147.45.175.81
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 47 - xiaoyu
-  type: vless
-  server: xsru2.freeddns.org
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 48 - xiaoyu
-  type: vless
-  server: baza221.wba-pn.ru
-  port: 443
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: baza221.wba-pn.ru
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: baza221.wba-pn.ru
-- name: 🇷🇺 俄罗斯 (Russia) 49 - xiaoyu
-  type: vless
-  server: xsru2.freeddns.org
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 50 - xiaoyu
-  type: vless
-  server: 5.23.53.44
-  port: 443
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: baza221.wba-pn.ru
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: baza221.wba-pn.ru
-- name: 🇷🇺 俄罗斯 (Russia) 51 - xiaoyu
-  type: vless
-  server: 147.45.175.81
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: wsru
-    headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 52 - xiaoyu
-  type: vless
-  server: 153.51.181.39
-  port: 8564
-  uuid: 45e72885-29f1-4c0c-9438-25bf94be843f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Gpdne8YtXBkJPh6lUnFJrJWTr6TKV5M4jPu6PmtMcD0
-  servername: www.kernel.org
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 53 - xiaoyu
-  type: vless
-  server: baza221.wba-pn.ru
-  port: 443
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: baza221.wba-pn.ru
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: baza221.wba-pn.ru
-- name: 🇷🇺 俄罗斯 (Russia) 54 - xiaoyu
-  type: vless
-  server: xsru2.freeddns.org
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 55 - xiaoyu
-  type: vless
-  server: 147.45.175.81
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru1.ddnsfree.com
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru1.ddnsfree.com
-- name: 🇷🇺 俄罗斯 (Russia) 56 - xiaoyu
-  type: vless
-  server: 147.45.175.81
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru1.ddnsfree.com
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru1.ddnsfree.com
-- name: 🇷🇺 俄罗斯 (Russia) 57 - xiaoyu
-  type: vless
-  server: 147.45.175.81
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: wsru
-    headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 58 - xiaoyu
-  type: vless
-  server: xsru2.freeddns.org
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 59 - xiaoyu
-  type: vless
-  server: 176.114.83.135
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: hhilnutrflfrukmlno.fcloudservices.site
-- name: 🇷🇺 俄罗斯 (Russia) 60 - xiaoyu
-  type: vless
-  server: 147.45.175.81
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru1.ddnsfree.com
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru1.ddnsfree.com
-- name: 🇷🇺 俄罗斯 (Russia) 61 - xiaoyu
-  type: vless
-  server: 79.182.70.232
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: random
-- name: 🇷🇺 俄罗斯 (Russia) 62 - xiaoyu
-  type: vless
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 63 - xiaoyu
-  type: vless
-  server: 201.8.64.254
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 64 - xiaoyu
-  type: vless
-  server: 5.23.53.44
-  port: 443
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: baza221.wba-pn.ru
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 5.23.53.44
-- name: 🇷🇺 俄罗斯 (Russia) 65 - xiaoyu
-  type: vless
-  server: xsru2.freeddns.org
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 66 - xiaoyu
-  type: vless
-  server: 13.141.36.10
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 67 - xiaoyu
-  type: vless
-  server: baza221.wba-pn.ru
-  port: 443
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: baza221.wba-pn.ru
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: baza221.wba-pn.ru
-- name: 🇷🇺 俄罗斯 (Russia) 68 - xiaoyu
-  type: vless
-  server: 13.141.36.10
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 69 - xiaoyu
-  type: vless
-  server: xsru2.freeddns.org
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 70 - xiaoyu
-  type: vless
-  server: 147.45.175.81
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 71 - xiaoyu
-  type: vless
-  server: xsru2.freeddns.org
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 72 - xiaoyu
-  type: vless
-  server: xsru2.freeddns.org
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru2.freeddns.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -960,51 +360,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 25 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 26 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 27 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 28 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 29 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 30 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 31 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 32 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 33 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 34 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 35 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 36 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 37 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 38 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 39 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 40 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 41 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 42 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 43 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 44 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 45 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 46 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 47 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 48 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 49 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 50 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 51 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 52 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 53 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 54 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 55 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 56 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 57 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 58 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 59 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 60 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 61 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 62 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 63 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 64 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 65 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 66 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 67 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 68 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 69 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 70 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 71 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 72 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -1037,50 +392,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 25 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 26 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 27 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 28 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 29 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 30 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 31 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 32 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 33 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 34 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 35 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 36 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 37 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 38 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 39 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 40 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 41 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 42 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 43 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 44 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 45 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 46 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 47 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 48 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 49 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 50 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 51 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 52 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 53 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 54 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 55 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 56 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 57 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 58 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 59 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 60 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 61 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 62 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 63 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 64 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 65 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 66 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 67 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 68 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 69 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 70 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 71 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 72 - xiaoyu
 rules:
 - MATCH,PROXIES

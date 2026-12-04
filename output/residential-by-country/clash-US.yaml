@@ -4,31 +4,26 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇲 AM 01 - xiaoyu
+- name: 🇺🇸 美国 (United States) 01 (家宽) - xiaoyu
   type: vless
-  server: 88.218.92.157
-  port: 8443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  server: 2.27.243.120
+  port: 443
+  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v2n4.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /resource/topicsfp=chrome
-    headers:
-      Host: v2n4.11676767.xyz
+  servername: germanyhetz.onlineblog.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇦🇲 AM 01 - xiaoyu
+  - 🇺🇸 美国 (United States) 01 (家宽) - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇲 AM 01 - xiaoyu
+  - 🇺🇸 美国 (United States) 01 (家宽) - xiaoyu
 rules:
 - MATCH,PROXIES

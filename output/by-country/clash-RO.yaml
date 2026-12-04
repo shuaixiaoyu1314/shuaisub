@@ -11,17 +11,26 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f
   udp: true
+- name: 🇷🇴 RO 02 - xiaoyu
+  type: ss
+  server: 82.152.132.211
+  port: 8044
+  cipher: chacha20-ietf-poly1305
+  password: iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇷🇴 RO 01 - xiaoyu
+  - 🇷🇴 RO 02 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇷🇴 RO 01 - xiaoyu
+  - 🇷🇴 RO 02 - xiaoyu
 rules:
 - MATCH,PROXIES
