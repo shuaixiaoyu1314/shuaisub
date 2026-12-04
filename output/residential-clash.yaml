@@ -4,7 +4,21 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇪 德国 (Germany) 01 (家宽) - xiaoyu
+- name: 🇹🇭 TH 01 (家宽) - xiaoyu
+  type: vless
+  server: 188.114.97.1
+  port: 443
+  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: orc.a56.me
+  network: ws
+  ws-opts:
+    path: /cdnws
+    headers:
+      Host: orc.a56.me
+- name: 🇩🇪 德国 (Germany) 02 (家宽) - xiaoyu
   type: vless
   server: 172.64.88.98
   port: 443
@@ -18,17 +32,40 @@ proxies:
     path: /vl/fbo164EXEqNcjQ9WdWcK?ed=2560
     headers:
       Host: 1v5vp5jsq611a5dsm.pages.dev
+- name: 🇰🇷 韩国 (South Korea) 03 (家宽) - xiaoyu
+  type: ss
+  server: 115.161.136.145
+  port: 10099
+  cipher: chacha20-ietf-poly1305
+  password: '12242'
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 04 (家宽) - xiaoyu
+  type: vmess
+  server: board-02.ddnskunlun.com
+  port: 11998
+  uuid: 4fa65799-694e-316b-b2d3-30c793777cbf
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 德国 (Germany) 01 (家宽) - xiaoyu
+  - 🇹🇭 TH 01 (家宽) - xiaoyu
+  - 🇩🇪 德国 (Germany) 02 (家宽) - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 03 (家宽) - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 04 (家宽) - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 (Germany) 01 (家宽) - xiaoyu
+  - 🇹🇭 TH 01 (家宽) - xiaoyu
+  - 🇩🇪 德国 (Germany) 02 (家宽) - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 03 (家宽) - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 04 (家宽) - xiaoyu
 rules:
 - MATCH,PROXIES

@@ -32,6 +32,20 @@ proxies:
     path: /sync
     headers:
       Host: smart-edge-424.arti98399-1905.workers.dev
+- name: 🇭🇺 HU 03 - xiaoyu
+  type: vless
+  server: 172.67.131.125
+  port: 2083
+  uuid: f418674e-f518-4318-8ff9-e10000000046
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: smart-edge-424.arti98399-1905.workers.dev
+  network: ws
+  ws-opts:
+    path: /sync
+    headers:
+      Host: smart-edge-424.arti98399-1905.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -39,6 +53,7 @@ proxy-groups:
   - AUTO
   - 🇭🇺 HU 01 - xiaoyu
   - 🇭🇺 HU 02 - xiaoyu
+  - 🇭🇺 HU 03 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -46,5 +61,6 @@ proxy-groups:
   proxies:
   - 🇭🇺 HU 01 - xiaoyu
   - 🇭🇺 HU 02 - xiaoyu
+  - 🇭🇺 HU 03 - xiaoyu
 rules:
 - MATCH,PROXIES

@@ -6,6 +6,19 @@ log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - xiaoyu
   type: vless
+  server: 156.245.236.104
+  port: 59317
+  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /adac6223
+    headers:
+      Host: 156.245.236.104
+- name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaoyu
+  type: vless
   server: 83.147.14.62
   port: 8443
   uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
@@ -18,19 +31,6 @@ proxies:
     path: /
     headers:
       Host: v3-duz.pages.dev
-- name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaoyu
-  type: vless
-  server: 156.245.236.104
-  port: 59317
-  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /adac6223
-    headers:
-      Host: 156.245.236.104
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu
   type: vless
   server: 83.147.14.62
@@ -56,7 +56,7 @@ proxies:
   servername: v3-duz.pages.dev
   network: ws
   ws-opts:
-    path: /
+    path: /fp=firefox
     headers:
       Host: v3-duz.pages.dev
 proxy-groups:
