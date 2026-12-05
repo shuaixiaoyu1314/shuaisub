@@ -32,34 +32,45 @@ proxies:
       Host: 45.144.234.157
 - name: 🇫🇮 FI 03 - xiaoyu
   type: vless
-  server: 196.196.204.137
-  port: 443
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  server: 84.22.150.39
+  port: 7443
+  uuid: 9d5cbb90-876b-448d-9874-27ab35bae6e7
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-  servername: 71b840t.de7.h1clayd.click
-  client-fingerprint: chrome
+  servername: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
 - name: 🇫🇮 FI 04 - xiaoyu
   type: vless
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  server: 77.232.140.7
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: hy.cksurge.ir
+  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/5a447647929ffp=chrome
+    headers:
+      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
 - name: 🇫🇮 FI 05 - xiaoyu
   type: vless
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  server: 45.144.234.157
+  port: 14430
+  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: hy.cksurge.ir
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 45.144.234.157
 - name: 🇫🇮 FI 06 - xiaoyu
   type: vless
   server: 45.144.234.157
@@ -74,6 +85,20 @@ proxies:
     headers:
       Host: 45.144.234.157
 - name: 🇫🇮 FI 07 - xiaoyu
+  type: vless
+  server: 77.232.140.7
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/5a447647929f
+    headers:
+      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
+- name: 🇫🇮 FI 08 - xiaoyu
   type: vless
   server: 45.144.234.157
   port: 14430
@@ -98,6 +123,7 @@ proxy-groups:
   - 🇫🇮 FI 05 - xiaoyu
   - 🇫🇮 FI 06 - xiaoyu
   - 🇫🇮 FI 07 - xiaoyu
+  - 🇫🇮 FI 08 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -110,5 +136,6 @@ proxy-groups:
   - 🇫🇮 FI 05 - xiaoyu
   - 🇫🇮 FI 06 - xiaoyu
   - 🇫🇮 FI 07 - xiaoyu
+  - 🇫🇮 FI 08 - xiaoyu
 rules:
 - MATCH,PROXIES

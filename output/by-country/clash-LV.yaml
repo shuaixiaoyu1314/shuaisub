@@ -15,7 +15,7 @@ proxies:
   reality-opts:
     public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
   servername: m.vk.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇱🇻 LV 02 - xiaoyu
   type: vless
   server: 45.38.143.210
@@ -27,7 +27,7 @@ proxies:
   reality-opts:
     public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
   servername: m.vk.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 - name: 🇱🇻 LV 03 - xiaoyu
   type: vless
   server: 45.38.143.210
@@ -40,6 +40,18 @@ proxies:
     public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
   servername: m.vk.com
   client-fingerprint: edge
+- name: 🇱🇻 LV 04 - xiaoyu
+  type: vless
+  server: 45.38.143.210
+  port: 30584
+  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
+  servername: m.vk.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -48,6 +60,7 @@ proxy-groups:
   - 🇱🇻 LV 01 - xiaoyu
   - 🇱🇻 LV 02 - xiaoyu
   - 🇱🇻 LV 03 - xiaoyu
+  - 🇱🇻 LV 04 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -56,5 +69,6 @@ proxy-groups:
   - 🇱🇻 LV 01 - xiaoyu
   - 🇱🇻 LV 02 - xiaoyu
   - 🇱🇻 LV 03 - xiaoyu
+  - 🇱🇻 LV 04 - xiaoyu
 rules:
 - MATCH,PROXIES
