@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaoyu
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaoyu
   type: vless
   server: 196.196.148.85
   port: 443
@@ -15,39 +22,8 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaoyu
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-  udp: true
+  client-fingerprint: random
 - name: 🇷🇺 俄罗斯 (Russia) 03 - xiaoyu
-  type: vless
-  server: 13.141.36.10
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: random
-- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaoyu
-  type: vless
-  server: 164.37.224.51
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: random
-- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaoyu
   type: vless
   server: 201.8.64.254
   port: 443
@@ -58,7 +34,28 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
   servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaoyu
+  type: vless
+  server: 196.245.153.104
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
   client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaoyu
+  type: vless
+  server: 176.114.83.147
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: okaqyrrjjtgvihuows.fcloudservices.site
 - name: 🇷🇺 俄罗斯 (Russia) 06 - xiaoyu
   type: vless
   server: 196.196.148.85
@@ -70,17 +67,24 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: random
+  client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 07 - xiaoyu
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  type: vless
+  server: xinnusvpn.duckdns.org
+  port: 8443
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xinnusvpn.duckdns.org
+  network: ws
+  ws-opts:
+    path: /wsnl
+    headers:
+      Host: xinnusvpn.duckdns.org
 - name: 🇷🇺 俄罗斯 (Russia) 08 - xiaoyu
   type: vless
-  server: 196.245.153.104
+  server: 196.196.148.85
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
@@ -92,31 +96,25 @@ proxies:
   client-fingerprint: chrome
 - name: 🇷🇺 俄罗斯 (Russia) 09 - xiaoyu
   type: vless
-  server: 201.8.64.254
+  server: 176.114.83.147
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 00000000-0000-0001-0000-000000000000
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
+  servername: okaqyrrjjtgvihuows.fcloudservices.site
 - name: 🇷🇺 俄罗斯 (Russia) 10 - xiaoyu
   type: vless
-  server: 196.196.148.85
+  server: 176.114.83.147
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 00000000-0000-0001-0000-000000000000
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
+  servername: okaqyrrjjtgvihuows.fcloudservices.site
 - name: 🇷🇺 俄罗斯 (Russia) 11 - xiaoyu
   type: vless
-  server: 13.141.36.10
+  server: 164.37.224.51
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
@@ -125,31 +123,31 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
+  client-fingerprint: random
 - name: 🇷🇺 俄罗斯 (Russia) 12 - xiaoyu
   type: ss
   server: 130.49.189.158
   port: 43558
   cipher: chacha20-ietf-poly1305
-  password: 0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw=
+  password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
   udp: true
 - name: 🇷🇺 俄罗斯 (Russia) 13 - xiaoyu
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 14 - xiaoyu
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk=
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 15 - xiaoyu
   type: vless
-  server: 13.141.36.10
+  server: baza221.wba-pn.ru
+  port: 443
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: baza221.wba-pn.ru
+- name: 🇷🇺 俄罗斯 (Russia) 14 - xiaoyu
+  type: vless
+  server: 79.182.70.232
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
@@ -158,7 +156,21 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
+  client-fingerprint: random
+- name: 🇷🇺 俄罗斯 (Russia) 15 - xiaoyu
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 5.23.53.44
 - name: 🇷🇺 俄罗斯 (Russia) 16 - xiaoyu
   type: vless
   server: 196.196.148.85
@@ -173,16 +185,13 @@ proxies:
   client-fingerprint: chrome
 - name: 🇷🇺 俄罗斯 (Russia) 17 - xiaoyu
   type: vless
-  server: 79.182.70.232
+  server: 176.114.83.145
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 00000000-0000-0001-0000-000000000000
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: random
+  servername: pahocvqbxnqezrxqgy.fcloudservices.site
 - name: 🇷🇺 俄罗斯 (Russia) 18 - xiaoyu
   type: vless
   server: 196.196.148.85
@@ -197,19 +206,21 @@ proxies:
   client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 19 - xiaoyu
   type: vless
-  server: 196.196.148.85
+  server: baza221.wba-pn.ru
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: baza221.wba-pn.ru
 - name: 🇷🇺 俄罗斯 (Russia) 20 - xiaoyu
   type: vless
-  server: 5.23.53.44
+  server: baza221.wba-pn.ru
   port: 443
   uuid: 62713f49-9138-410b-b249-7a53c843c5d2
   udp: true
@@ -237,6 +248,69 @@ proxies:
       Host: 5.23.53.44
 - name: 🇷🇺 俄罗斯 (Russia) 22 - xiaoyu
   type: vless
+  server: 5.23.53.44
+  port: 443
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: baza221.wba-pn.ru
+- name: 🇷🇺 俄罗斯 (Russia) 23 - xiaoyu
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 5.23.53.44
+- name: 🇷🇺 俄罗斯 (Russia) 24 - xiaoyu
+  type: vless
+  server: 176.114.83.145
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pahocvqbxnqezrxqgy.fcloudservices.site
+- name: 🇷🇺 俄罗斯 (Russia) 25 - xiaoyu
+  type: vless
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 26 - xiaoyu
+  type: vless
+  server: baza221.wba-pn.ru
+  port: 443
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: baza221.wba-pn.ru
+- name: 🇷🇺 俄罗斯 (Russia) 27 - xiaoyu
+  type: vless
   server: xinnusvpn.duckdns.org
   port: 8443
   uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
@@ -249,14 +323,21 @@ proxies:
     path: /wsnl
     headers:
       Host: xinnusvpn.duckdns.org
-- name: 🇷🇺 俄罗斯 (Russia) 23 - xiaoyu
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
+- name: 🇷🇺 俄罗斯 (Russia) 28 - xiaoyu
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
   udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 24 - xiaoyu
+  tls: true
+  skip-cert-verify: true
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 5.23.53.44
+- name: 🇷🇺 俄罗斯 (Russia) 29 - xiaoyu
   type: vless
   server: 196.196.148.85
   port: 443
@@ -267,10 +348,102 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 25 - xiaoyu
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 30 - xiaoyu
   type: vless
-  server: 195.206.235.232
+  server: 201.8.64.254
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 31 - xiaoyu
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 5.23.53.44
+- name: 🇷🇺 俄罗斯 (Russia) 32 - xiaoyu
+  type: vless
+  server: 79.182.70.232
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 33 - xiaoyu
+  type: vless
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 34 - xiaoyu
+  type: vless
+  server: 176.114.83.145
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pahocvqbxnqezrxqgy.fcloudservices.site
+- name: 🇷🇺 俄罗斯 (Russia) 35 - xiaoyu
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 36 - xiaoyu
+  type: vless
+  server: 5d0319t.nl7.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 37 - xiaoyu
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 5.23.53.44
+- name: 🇷🇺 俄罗斯 (Russia) 38 - xiaoyu
+  type: vless
+  server: 5d0319t.nl7.h1clayd.click
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
@@ -280,6 +453,51 @@ proxies:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
   servername: 5d0319t.nl7.h1clayd.click
   client-fingerprint: random
+- name: 🇷🇺 俄罗斯 (Russia) 39 - xiaoyu
+  type: vless
+  server: 13.141.36.10
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: random
+- name: 🇷🇺 俄罗斯 (Russia) 40 - xiaoyu
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 41 - xiaoyu
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 5.23.53.44
+- name: 🇷🇺 俄罗斯 (Russia) 42 - xiaoyu
+  type: vless
+  server: 5d0319t.nl7.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -310,6 +528,23 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 23 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 24 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 25 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 26 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 27 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 28 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 29 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 30 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 31 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 32 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 33 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 34 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 35 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 36 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 37 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 38 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 39 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 40 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 41 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 42 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -340,5 +575,22 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 23 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 24 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 25 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 26 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 27 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 28 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 29 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 30 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 31 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 32 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 33 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 34 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 35 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 36 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 37 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 38 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 39 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 40 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 41 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 42 - xiaoyu
 rules:
 - MATCH,PROXIES
