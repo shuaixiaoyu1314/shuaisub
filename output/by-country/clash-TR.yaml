@@ -12,17 +12,40 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
+  type: ss
+  server: 194.87.41.228
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: JU2q16VbzePsdasZEbPXWT
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
+  type: vless
+  server: 179e8ft.us3.nodegate.club
+  port: 443
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: RH8zY6GSVhUlK6Syor-YAuSEzXHsat_8qjjFU9Bj_Bo
+  servername: 179e8ft.us3.nodegate.club
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
 rules:
 - MATCH,PROXIES

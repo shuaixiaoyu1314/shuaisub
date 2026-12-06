@@ -1,0 +1,41 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇮🇷 IR 01 - xiaoyu
+  type: vless
+  server: v5p.sabermusic.ir
+  port: 443
+  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v5p.sabermusic.ir
+- name: 🇮🇷 IR 02 - xiaoyu
+  type: vmess
+  server: s12.ecotelnetwork.com
+  port: 44580
+  uuid: 1b4eea04-b2cd-44c2-b274-fff60b74a6d7
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇮🇷 IR 01 - xiaoyu
+  - 🇮🇷 IR 02 - xiaoyu
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇮🇷 IR 01 - xiaoyu
+  - 🇮🇷 IR 02 - xiaoyu
+rules:
+- MATCH,PROXIES
