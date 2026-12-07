@@ -1,0 +1,50 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇮🇪 IE 01 - xiaoyu
+  type: vless
+  server: 5.157.30.3
+  port: 8443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v6-95o.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: v6-95o.pages.dev
+- name: 🇮🇪 IE 02 - xiaoyu
+  type: vless
+  server: 162.159.160.131
+  port: 2087
+  uuid: 50414e45-4c5f-5a45-5553-e5e81d100220
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: g6zw28emu0as.pages.dev
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/e5e81d100220
+    headers:
+      Host: g6zw28emu0as.pages.dev
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇮🇪 IE 01 - xiaoyu
+  - 🇮🇪 IE 02 - xiaoyu
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇮🇪 IE 01 - xiaoyu
+  - 🇮🇪 IE 02 - xiaoyu
+rules:
+- MATCH,PROXIES

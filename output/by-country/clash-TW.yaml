@@ -6,29 +6,77 @@ log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - xiaoyu
   type: vless
-  server: tww.cf.877774.xyz
-  port: 443
-  uuid: 2c366360-0333-4738-9423-6d5b378e3594
+  server: 83.147.14.62
+  port: 8443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: tw1.bbusxxxh.top
+  servername: v3-duz.pages.dev
   network: ws
   ws-opts:
-    path: /images
+    path: /
     headers:
-      Host: tw1.bbusxxxh.top
+      Host: v3-duz.pages.dev
+- name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaoyu
+  type: vless
+  server: 83.147.14.62
+  port: 8443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v3-duz.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: v3-duz.pages.dev
+- name: 🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu
+  type: vless
+  server: 83.147.14.62
+  port: 8443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v3-duz.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: v3-duz.pages.dev
+- name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaoyu
+  type: vless
+  server: 83.147.14.62
+  port: 8443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v3-duz.pages.dev
+  network: ws
+  ws-opts:
+    path: /fp=firefox
+    headers:
+      Host: v3-duz.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇼 中国台湾 (Taiwan) 01 - xiaoyu
+  - 🇹🇼 中国台湾 (Taiwan) 02 - xiaoyu
+  - 🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu
+  - 🇹🇼 中国台湾 (Taiwan) 04 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇹🇼 中国台湾 (Taiwan) 01 - xiaoyu
+  - 🇹🇼 中国台湾 (Taiwan) 02 - xiaoyu
+  - 🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu
+  - 🇹🇼 中国台湾 (Taiwan) 04 - xiaoyu
 rules:
 - MATCH,PROXIES

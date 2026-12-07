@@ -30,7 +30,31 @@ proxies:
   reality-opts:
     public-key: RH8zY6GSVhUlK6Syor-YAuSEzXHsat_8qjjFU9Bj_Bo
   servername: 179e8ft.us3.nodegate.club
-  client-fingerprint: chrome
+  client-fingerprint: firefox
+- name: 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
+  type: vless
+  server: a8083et.de28.hopnode.icu
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM
+  servername: a8083et.de28.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
+  type: vless
+  server: a8083et.de28.hopnode.icu
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM
+  servername: a8083et.de28.hopnode.icu
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -39,6 +63,8 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -47,5 +73,7 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
 rules:
 - MATCH,PROXIES

@@ -6,27 +6,27 @@ log-level: info
 proxies:
 - name: 🇨🇾 CY 01 - xiaoyu
   type: vless
-  server: e89a95t.es4.nodegate.club
+  server: d0c101t.nl28.nodegate.club
   port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: iUKBATPLoOIEKrcfu55qEAIbp7mBKffOFtuE04H_rxM
-  servername: e89a95t.es4.nodegate.club
+    public-key: 2_itmOTpMV6mdf7neUmSvT1Joigr-LNfJlcnroDLSzw
+  servername: d0c101t.nl28.nodegate.club
   client-fingerprint: chrome
 - name: 🇨🇾 CY 02 - xiaoyu
   type: vless
-  server: ea22e7t.es4.nodegate.club
+  server: bdc5a0t.lt3.h1clayd.click
   port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8
-  servername: ea22e7t.es4.nodegate.club
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+  servername: bdc5a0t.lt3.h1clayd.click
   client-fingerprint: firefox
 - name: 🇨🇾 CY 03 - xiaoyu
   type: vless
@@ -39,31 +39,47 @@ proxies:
   reality-opts:
     public-key: iUKBATPLoOIEKrcfu55qEAIbp7mBKffOFtuE04H_rxM
   servername: e89a95t.es4.nodegate.club
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇨🇾 CY 04 - xiaoyu
   type: vless
-  server: d0c101t.nl28.nodegate.club
+  server: 45.15.179.54
   port: 443
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: 2_itmOTpMV6mdf7neUmSvT1Joigr-LNfJlcnroDLSzw
-  servername: d0c101t.nl28.nodegate.club
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+  servername: bdc5a0t.lt4.h1clayd.click
   client-fingerprint: firefox
 - name: 🇨🇾 CY 05 - xiaoyu
   type: vless
-  server: d0c101t.nl28.nodegate.club
+  server: 213.111.177.107
   port: 443
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: 2_itmOTpMV6mdf7neUmSvT1Joigr-LNfJlcnroDLSzw
-  servername: d0c101t.nl28.nodegate.club
-  client-fingerprint: chrome
+  servername: vlso5.1d.mom
+  network: ws
+  ws-opts:
+    path: /socks5=888:888@hkip.1d.mom:1080
+    headers:
+      Host: vlso5.1d.mom
+- name: 🇨🇾 CY 06 - xiaoyu
+  type: vless
+  server: 213.111.177.107
+  port: 443
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: vlso5.1d.mom
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vlso5.1d.mom
 proxy-groups:
 - name: PROXIES
   type: select
@@ -74,6 +90,7 @@ proxy-groups:
   - 🇨🇾 CY 03 - xiaoyu
   - 🇨🇾 CY 04 - xiaoyu
   - 🇨🇾 CY 05 - xiaoyu
+  - 🇨🇾 CY 06 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -84,5 +101,6 @@ proxy-groups:
   - 🇨🇾 CY 03 - xiaoyu
   - 🇨🇾 CY 04 - xiaoyu
   - 🇨🇾 CY 05 - xiaoyu
+  - 🇨🇾 CY 06 - xiaoyu
 rules:
 - MATCH,PROXIES

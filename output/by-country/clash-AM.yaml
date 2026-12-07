@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaoyu
+- name: 🇦🇲 AM 01 - xiaoyu
   type: vless
-  server: tww.cf.877774.xyz
-  port: 443
-  uuid: 2c366360-0333-4738-9423-6d5b378e3594
+  server: 88.218.92.157
+  port: 8443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: tw1.bbusxxxh.top
+  servername: v2n4.11676767.xyz
   network: ws
   ws-opts:
-    path: /images
+    path: /resource/topicsfp=chrome
     headers:
-      Host: tw1.bbusxxxh.top
+      Host: v2n4.11676767.xyz
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaoyu
+  - 🇦🇲 AM 01 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaoyu
+  - 🇦🇲 AM 01 - xiaoyu
 rules:
 - MATCH,PROXIES

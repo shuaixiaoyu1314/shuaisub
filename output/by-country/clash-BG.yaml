@@ -20,20 +20,34 @@ proxies:
       Host: mirror.plumstatic.com
 - name: 🇧🇬 BG 02 - xiaoyu
   type: vless
-  server: mirror.plumstatic.com
+  server: assets2.plumstatic.com
   port: 443
   uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: mirror.plumstatic.com
+  servername: assets2.plumstatic.com
   network: ws
   ws-opts:
     path: /ws
     headers:
-      Host: mirror.plumstatic.com
+      Host: assets2.plumstatic.com
 - name: 🇧🇬 BG 03 - xiaoyu
   type: vless
+  server: assets2.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: assets2.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: assets2.plumstatic.com
+- name: 🇧🇬 BG 04 - xiaoyu
+  type: vless
   server: mirror.plumstatic.com
   port: 443
   uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
@@ -46,34 +60,20 @@ proxies:
     path: /ws
     headers:
       Host: mirror.plumstatic.com
-- name: 🇧🇬 BG 04 - xiaoyu
-  type: vless
-  server: assets2.plumstatic.com
-  port: 443
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: assets2.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: assets2.plumstatic.com
 - name: 🇧🇬 BG 05 - xiaoyu
   type: vless
-  server: assets2.plumstatic.com
+  server: mirror.plumstatic.com
   port: 443
   uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: assets2.plumstatic.com
+  servername: mirror.plumstatic.com
   network: ws
   ws-opts:
     path: /ws
     headers:
-      Host: assets2.plumstatic.com
+      Host: mirror.plumstatic.com
 proxy-groups:
 - name: PROXIES
   type: select
