@@ -5,17 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - xiaoyu
-  type: vmess
-  server: 151.241.19.41
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 02 - xiaoyu
   type: vless
   server: uae.unixzone.us
   port: 22573
@@ -28,7 +17,7 @@ proxies:
     path: /
     headers:
       Host: uae.unixzone.us
-- name: 🇦🇪 阿联酋 (UAE) 03 - xiaoyu
+- name: 🇦🇪 阿联酋 (UAE) 02 - xiaoyu
   type: vmess
   server: 151.241.19.41
   port: 1270
@@ -38,28 +27,36 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇦🇪 阿联酋 (UAE) 04 - xiaoyu
-  type: ss
-  server: 89.125.151.127
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 2RXtncRmxOCPnNJvr9E2Ko
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 05 - xiaoyu
-  type: vmess
-  server: 151.241.19.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 06 - xiaoyu
+- name: 🇦🇪 阿联酋 (UAE) 03 - xiaoyu
   type: vless
-  server: 84.235.244.108
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
+- name: 🇦🇪 阿联酋 (UAE) 04 - xiaoyu
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
+- name: 🇦🇪 阿联酋 (UAE) 05 - xiaoyu
+  type: vless
+  server: uae.unixzone.us
   port: 22573
   uuid: 39947382-3212-41c9-bc3a-589574ac8b23
   udp: true
@@ -70,7 +67,7 @@ proxies:
     path: /
     headers:
       Host: uae.unixzone.us
-- name: 🇦🇪 阿联酋 (UAE) 07 - xiaoyu
+- name: 🇦🇪 阿联酋 (UAE) 06 - xiaoyu
   type: vless
   server: blob.plumstatic.com
   port: 443
@@ -84,6 +81,19 @@ proxies:
     path: /ws
     headers:
       Host: blob.plumstatic.com
+- name: 🇦🇪 阿联酋 (UAE) 07 - xiaoyu
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 08 - xiaoyu
   type: vless
   server: 95.174.68.188
@@ -99,25 +109,57 @@ proxies:
       Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 09 - xiaoyu
   type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  server: 84.235.244.108
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /vless
+    path: /
     headers:
-      Host: 95.174.68.188
+      Host: uae.unixzone.us
 - name: 🇦🇪 阿联酋 (UAE) 10 - xiaoyu
-  type: ss
-  server: 151.241.19.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: uae.unixzone.us
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
   udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
 - name: 🇦🇪 阿联酋 (UAE) 11 - xiaoyu
+  type: vless
+  server: 84.235.244.108
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
+- name: 🇦🇪 阿联酋 (UAE) 12 - xiaoyu
+  type: vless
+  server: 84.235.244.108
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
+- name: 🇦🇪 阿联酋 (UAE) 13 - xiaoyu
   type: vmess
   server: 151.241.19.44
   port: 1270
@@ -127,8 +169,41 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 12 - xiaoyu
+  servername: xmfhlpy.com
+- name: 🇦🇪 阿联酋 (UAE) 14 - xiaoyu
+  type: vless
+  server: uae.unixzone.us
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
+- name: 🇦🇪 阿联酋 (UAE) 15 - xiaoyu
+  type: vless
+  server: uae.unixzone.us
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
+- name: 🇦🇪 阿联酋 (UAE) 16 - xiaoyu
+  type: ss
+  server: 151.241.19.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 17 - xiaoyu
   type: vmess
   server: 151.241.19.41
   port: 1270
@@ -139,40 +214,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇦🇪 阿联酋 (UAE) 13 - xiaoyu
-  type: ss
-  server: 151.241.19.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇪 阿联酋 (UAE) 18 - xiaoyu
+  type: vmess
+  server: 151.241.19.41
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇦🇪 阿联酋 (UAE) 14 - xiaoyu
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 15 - xiaoyu
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 16 - xiaoyu
+  servername: xmfhlpy.com
+- name: 🇦🇪 阿联酋 (UAE) 19 - xiaoyu
   type: vmess
   server: 151.241.19.44
   port: 1270
@@ -183,71 +236,26 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 17 - xiaoyu
-  type: vless
-  server: 84.235.244.108
-  port: 22573
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: uae.unixzone.us
-- name: 🇦🇪 阿联酋 (UAE) 18 - xiaoyu
-  type: vless
-  server: 84.235.244.108
-  port: 22573
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: uae.unixzone.us
-- name: 🇦🇪 阿联酋 (UAE) 19 - xiaoyu
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 20 - xiaoyu
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  type: ss
+  server: 89.125.151.127
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 2RXtncRmxOCPnNJvr9E2Ko
   udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 21 - xiaoyu
   type: vless
-  server: uae.unixzone.us
-  port: 22573
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /
+    path: /vless
     headers:
-      Host: uae.unixzone.us
+      Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 22 - xiaoyu
   type: vmess
   server: 151.241.19.44
@@ -258,7 +266,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇦🇪 阿联酋 (UAE) 23 - xiaoyu
   type: vmess
   server: 151.241.19.44
@@ -269,23 +277,17 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇦🇪 阿联酋 (UAE) 24 - xiaoyu
-  type: vless
-  server: uae.unixzone.us
-  port: 22573
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  type: ss
+  server: 151.241.19.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: uae.unixzone.us
 - name: 🇦🇪 阿联酋 (UAE) 25 - xiaoyu
   type: vless
-  server: 84.235.244.108
+  server: uae.unixzone.us
   port: 22573
   uuid: 39947382-3212-41c9-bc3a-589574ac8b23
   udp: true
@@ -298,43 +300,45 @@ proxies:
       Host: uae.unixzone.us
 - name: 🇦🇪 阿联酋 (UAE) 26 - xiaoyu
   type: vless
-  server: static.plumstatic.com
+  server: blob.plumstatic.com
   port: 443
   uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: static.plumstatic.com
+  servername: blob.plumstatic.com
   network: ws
   ws-opts:
     path: /ws
     headers:
-      Host: static.plumstatic.com
+      Host: blob.plumstatic.com
 - name: 🇦🇪 阿联酋 (UAE) 27 - xiaoyu
   type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  server: 84.235.244.108
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /vless
+    path: /
     headers:
-      Host: 95.174.68.188
+      Host: uae.unixzone.us
 - name: 🇦🇪 阿联酋 (UAE) 28 - xiaoyu
-  type: vless
-  server: 217.60.147.54
-  port: 443
-  uuid: c92f130b-7679-49eb-9473-8b6fea5dd0cf
+  type: vmess
+  server: 151.241.19.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 217.60.147.54
+  servername: ''
 - name: 🇦🇪 阿联酋 (UAE) 29 - xiaoyu
   type: ss
-  server: 151.241.19.29
+  server: 151.241.19.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -353,17 +357,6 @@ proxies:
     headers:
       Host: uae.unixzone.us
 - name: 🇦🇪 阿联酋 (UAE) 31 - xiaoyu
-  type: vmess
-  server: 151.241.19.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 32 - xiaoyu
   type: vless
   server: uae.unixzone.us
   port: 22573
@@ -376,22 +369,9 @@ proxies:
     path: /
     headers:
       Host: uae.unixzone.us
-- name: 🇦🇪 阿联酋 (UAE) 33 - xiaoyu
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 34 - xiaoyu
+- name: 🇦🇪 阿联酋 (UAE) 32 - xiaoyu
   type: vmess
-  server: 151.241.19.41
+  server: 151.241.19.44
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -400,6 +380,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇦🇪 阿联酋 (UAE) 33 - xiaoyu
+  type: vmess
+  server: 151.241.19.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇪 阿联酋 (UAE) 34 - xiaoyu
+  type: vless
+  server: static.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: static.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: static.plumstatic.com
 - name: 🇦🇪 阿联酋 (UAE) 35 - xiaoyu
   type: vless
   server: uae.unixzone.us
@@ -415,7 +420,7 @@ proxies:
       Host: uae.unixzone.us
 - name: 🇦🇪 阿联酋 (UAE) 36 - xiaoyu
   type: vless
-  server: 84.235.244.108
+  server: uae.unixzone.us
   port: 22573
   uuid: 39947382-3212-41c9-bc3a-589574ac8b23
   udp: true
@@ -427,26 +432,59 @@ proxies:
     headers:
       Host: uae.unixzone.us
 - name: 🇦🇪 阿联酋 (UAE) 37 - xiaoyu
-  type: ss
-  server: 151.241.19.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.241.19.41
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇦🇪 阿联酋 (UAE) 38 - xiaoyu
+  type: vmess
+  server: 151.241.19.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇪 阿联酋 (UAE) 39 - xiaoyu
+  type: vmess
+  server: 151.241.19.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇪 阿联酋 (UAE) 40 - xiaoyu
   type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  server: 84.235.244.108
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /vless
+    path: /
     headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 39 - xiaoyu
+      Host: uae.unixzone.us
+- name: 🇦🇪 阿联酋 (UAE) 41 - xiaoyu
+  type: ss
+  server: 89.125.151.127
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 2RXtncRmxOCPnNJvr9E2Ko
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 42 - xiaoyu
   type: vless
   server: uae.unixzone.us
   port: 22573
@@ -459,18 +497,40 @@ proxies:
     path: /
     headers:
       Host: uae.unixzone.us
-- name: 🇦🇪 阿联酋 (UAE) 40 - xiaoyu
-  type: vmess
-  server: 151.241.19.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇦🇪 阿联酋 (UAE) 43 - xiaoyu
+  type: ss
+  server: 151.241.19.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
+- name: 🇦🇪 阿联酋 (UAE) 44 - xiaoyu
+  type: vless
+  server: 84.235.244.108
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  udp: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 41 - xiaoyu
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
+- name: 🇦🇪 阿联酋 (UAE) 45 - xiaoyu
+  type: vless
+  server: 84.235.244.108
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
+- name: 🇦🇪 阿联酋 (UAE) 46 - xiaoyu
   type: vless
   server: static.plumstatic.com
   port: 443
@@ -484,7 +544,27 @@ proxies:
     path: /ws
     headers:
       Host: static.plumstatic.com
-- name: 🇦🇪 阿联酋 (UAE) 42 - xiaoyu
+- name: 🇦🇪 阿联酋 (UAE) 47 - xiaoyu
+  type: vmess
+  server: 151.241.19.41
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇪 阿联酋 (UAE) 48 - xiaoyu
+  type: vless
+  server: 217.60.147.54
+  port: 443
+  uuid: c92f130b-7679-49eb-9473-8b6fea5dd0cf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 217.60.147.54
+- name: 🇦🇪 阿联酋 (UAE) 49 - xiaoyu
   type: vmess
   server: 151.241.19.44
   port: 1270
@@ -494,8 +574,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 43 - xiaoyu
+  servername: xmfhlpy.com
+- name: 🇦🇪 阿联酋 (UAE) 50 - xiaoyu
+  type: vless
+  server: static.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: static.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: static.plumstatic.com
+- name: 🇦🇪 阿联酋 (UAE) 51 - xiaoyu
   type: vless
   server: 84.235.244.108
   port: 22573
@@ -508,58 +602,20 @@ proxies:
     path: /
     headers:
       Host: uae.unixzone.us
-- name: 🇦🇪 阿联酋 (UAE) 44 - xiaoyu
+- name: 🇦🇪 阿联酋 (UAE) 52 - xiaoyu
   type: vless
-  server: uae.unixzone.us
-  port: 22573
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /
+    path: /vless
     headers:
-      Host: uae.unixzone.us
-- name: 🇦🇪 阿联酋 (UAE) 45 - xiaoyu
-  type: vless
-  server: uae.unixzone.us
-  port: 22573
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: uae.unixzone.us
-- name: 🇦🇪 阿联酋 (UAE) 46 - xiaoyu
-  type: vless
-  server: blob.plumstatic.com
-  port: 443
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: blob.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: blob.plumstatic.com
-- name: 🇦🇪 阿联酋 (UAE) 47 - xiaoyu
-  type: vmess
-  server: 151.241.19.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 48 - xiaoyu
+      Host: 95.174.68.188
+- name: 🇦🇪 阿联酋 (UAE) 53 - xiaoyu
   type: vmess
   server: 151.241.19.41
   port: 1270
@@ -570,7 +626,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 49 - xiaoyu
+- name: 🇦🇪 阿联酋 (UAE) 54 - xiaoyu
   type: vmess
   server: 151.241.19.44
   port: 1270
@@ -581,7 +637,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 50 - xiaoyu
+- name: 🇦🇪 阿联酋 (UAE) 55 - xiaoyu
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
+- name: 🇦🇪 阿联酋 (UAE) 56 - xiaoyu
   type: vless
   server: uae.unixzone.us
   port: 22573
@@ -594,7 +663,7 @@ proxies:
     path: /
     headers:
       Host: uae.unixzone.us
-- name: 🇦🇪 阿联酋 (UAE) 51 - xiaoyu
+- name: 🇦🇪 阿联酋 (UAE) 57 - xiaoyu
   type: vmess
   server: 151.241.19.44
   port: 1270
@@ -605,6 +674,59 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇦🇪 阿联酋 (UAE) 58 - xiaoyu
+  type: vless
+  server: uae.unixzone.us
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
+- name: 🇦🇪 阿联酋 (UAE) 59 - xiaoyu
+  type: vless
+  server: static.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: static.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: static.plumstatic.com
+- name: 🇦🇪 阿联酋 (UAE) 60 - xiaoyu
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
+- name: 🇦🇪 阿联酋 (UAE) 61 - xiaoyu
+  type: vless
+  server: uae.unixzone.us
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
 proxy-groups:
 - name: PROXIES
   type: select
@@ -661,6 +783,16 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 49 - xiaoyu
   - 🇦🇪 阿联酋 (UAE) 50 - xiaoyu
   - 🇦🇪 阿联酋 (UAE) 51 - xiaoyu
+  - 🇦🇪 阿联酋 (UAE) 52 - xiaoyu
+  - 🇦🇪 阿联酋 (UAE) 53 - xiaoyu
+  - 🇦🇪 阿联酋 (UAE) 54 - xiaoyu
+  - 🇦🇪 阿联酋 (UAE) 55 - xiaoyu
+  - 🇦🇪 阿联酋 (UAE) 56 - xiaoyu
+  - 🇦🇪 阿联酋 (UAE) 57 - xiaoyu
+  - 🇦🇪 阿联酋 (UAE) 58 - xiaoyu
+  - 🇦🇪 阿联酋 (UAE) 59 - xiaoyu
+  - 🇦🇪 阿联酋 (UAE) 60 - xiaoyu
+  - 🇦🇪 阿联酋 (UAE) 61 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -717,5 +849,15 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 49 - xiaoyu
   - 🇦🇪 阿联酋 (UAE) 50 - xiaoyu
   - 🇦🇪 阿联酋 (UAE) 51 - xiaoyu
+  - 🇦🇪 阿联酋 (UAE) 52 - xiaoyu
+  - 🇦🇪 阿联酋 (UAE) 53 - xiaoyu
+  - 🇦🇪 阿联酋 (UAE) 54 - xiaoyu
+  - 🇦🇪 阿联酋 (UAE) 55 - xiaoyu
+  - 🇦🇪 阿联酋 (UAE) 56 - xiaoyu
+  - 🇦🇪 阿联酋 (UAE) 57 - xiaoyu
+  - 🇦🇪 阿联酋 (UAE) 58 - xiaoyu
+  - 🇦🇪 阿联酋 (UAE) 59 - xiaoyu
+  - 🇦🇪 阿联酋 (UAE) 60 - xiaoyu
+  - 🇦🇪 阿联酋 (UAE) 61 - xiaoyu
 rules:
 - MATCH,PROXIES
