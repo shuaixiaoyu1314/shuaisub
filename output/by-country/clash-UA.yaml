@@ -5,19 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 UA 01 - xiaoyu
-  type: vless
-  server: 139.100.213.31
-  port: 443
-  uuid: 6f34a071-9a87-0082-b01a-4b5a5c95e552
+  type: ss
+  server: 185.164.175.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: shmyak-game.com
-  network: ws
-  ws-opts:
-    path: /ws-d3dce97ffc67ffae781a6122
-    headers:
-      Host: shmyak-game.com
 proxy-groups:
 - name: PROXIES
   type: select

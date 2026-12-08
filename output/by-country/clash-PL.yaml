@@ -5,22 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - xiaoyu
-  type: vless
-  server: 48.103.230.97
-  port: 443
-  uuid: 618f55cd-951d-411e-aa0f-ef8adc64930b
+  type: ss
+  server: 51.83.225.123
+  port: 1080
+  cipher: aes-256-gcm
+  password: tQEAA77-kx0ciqh-3lu_pIlD
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 2IMVHcjYyFCNk0mtww3is-f99FnNDy-v4T5texukaDQ
-  servername: f660d0t.pl11.hopnode.icu
-  client-fingerprint: firefox
 - name: 🇵🇱 PL 02 - xiaoyu
   type: vless
-  server: 144.31.171.1
+  server: 144.31.171.12
   port: 443
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
@@ -44,75 +39,6 @@ proxies:
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 05 - xiaoyu
-  type: vmess
-  server: 51.83.225.123
-  port: 8443
-  uuid: cd4ffcc0-c1cc-4ffe-843d-202abc332dbe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇵🇱 PL 06 - xiaoyu
-  type: ss
-  server: 51.83.225.123
-  port: 1080
-  cipher: aes-256-gcm
-  password: tQEAA77-kx0ciqh-3lu_pIlD
-  udp: true
-- name: 🇵🇱 PL 07 - xiaoyu
-  type: vless
-  server: 45.92.143.22
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-  servername: 95e489t.pl17.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇵🇱 PL 08 - xiaoyu
-  type: vless
-  server: 144.31.171.12
-  port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 09 - xiaoyu
-  type: vless
-  server: 95e489t.pl17.hopnode.icu
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-  servername: 95e489t.pl17.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇵🇱 PL 10 - xiaoyu
-  type: vless
-  server: 144.31.171.12
-  port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 11 - xiaoyu
-  type: vmess
-  server: 51.83.225.123
-  port: 8443
-  uuid: cd4ffcc0-c1cc-4ffe-843d-202abc332dbe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇵🇱 PL 12 - xiaoyu
   type: vless
   server: 45.92.143.22
   port: 443
@@ -124,7 +50,16 @@ proxies:
     public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
   servername: 95e489t.pl17.hopnode.icu
   client-fingerprint: chrome
-- name: 🇵🇱 PL 13 - xiaoyu
+- name: 🇵🇱 PL 06 - xiaoyu
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 07 - xiaoyu
   type: vless
   server: 144.31.171.1
   port: 443
@@ -133,9 +68,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 14 - xiaoyu
+- name: 🇵🇱 PL 08 - xiaoyu
   type: vless
-  server: 95e489t.pl17.hopnode.icu
+  server: 45.92.143.22
   port: 443
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   udp: true
@@ -144,26 +79,28 @@ proxies:
   reality-opts:
     public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
   servername: 95e489t.pl17.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇵🇱 PL 15 - xiaoyu
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  client-fingerprint: firefox
+- name: 🇵🇱 PL 09 - xiaoyu
+  type: vmess
+  server: 51.83.225.123
+  port: 8443
+  uuid: cd4ffcc0-c1cc-4ffe-843d-202abc332dbe
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 16 - xiaoyu
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+- name: 🇵🇱 PL 10 - xiaoyu
+  type: vmess
+  server: 51.83.225.123
+  port: 8443
+  uuid: cd4ffcc0-c1cc-4ffe-843d-202abc332dbe
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 17 - xiaoyu
+- name: 🇵🇱 PL 11 - xiaoyu
   type: vless
   server: 144.31.171.12
   port: 443
@@ -172,30 +109,15 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 18 - xiaoyu
+- name: 🇵🇱 PL 12 - xiaoyu
   type: vless
-  server: 95e489t.pl17.hopnode.icu
+  server: 144.31.171.12
   port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-  servername: 95e489t.pl17.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇵🇱 PL 19 - xiaoyu
-  type: vless
-  server: 95e489t.pl17.hopnode.icu
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-  servername: 95e489t.pl17.hopnode.icu
-  client-fingerprint: chrome
+  servername: pl2.omgcloud.ru
 proxy-groups:
 - name: PROXIES
   type: select
@@ -213,13 +135,6 @@ proxy-groups:
   - 🇵🇱 PL 10 - xiaoyu
   - 🇵🇱 PL 11 - xiaoyu
   - 🇵🇱 PL 12 - xiaoyu
-  - 🇵🇱 PL 13 - xiaoyu
-  - 🇵🇱 PL 14 - xiaoyu
-  - 🇵🇱 PL 15 - xiaoyu
-  - 🇵🇱 PL 16 - xiaoyu
-  - 🇵🇱 PL 17 - xiaoyu
-  - 🇵🇱 PL 18 - xiaoyu
-  - 🇵🇱 PL 19 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -237,12 +152,5 @@ proxy-groups:
   - 🇵🇱 PL 10 - xiaoyu
   - 🇵🇱 PL 11 - xiaoyu
   - 🇵🇱 PL 12 - xiaoyu
-  - 🇵🇱 PL 13 - xiaoyu
-  - 🇵🇱 PL 14 - xiaoyu
-  - 🇵🇱 PL 15 - xiaoyu
-  - 🇵🇱 PL 16 - xiaoyu
-  - 🇵🇱 PL 17 - xiaoyu
-  - 🇵🇱 PL 18 - xiaoyu
-  - 🇵🇱 PL 19 - xiaoyu
 rules:
 - MATCH,PROXIES
