@@ -15,6 +15,30 @@ proxies:
   reality-opts:
     public-key: yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI
   servername: www.speedtest.net
+  client-fingerprint: random
+- name: 🇨🇿 CZ 02 - xiaoyu
+  type: vless
+  server: 95.182.80.144
+  port: 8443
+  uuid: 2db97b2a-8ce7-484c-99b2-51d96e563937
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI
+  servername: www.speedtest.net
+  client-fingerprint: chrome
+- name: 🇨🇿 CZ 03 - xiaoyu
+  type: vless
+  server: 95.182.80.144
+  port: 8443
+  uuid: 2db97b2a-8ce7-484c-99b2-51d96e563937
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI
+  servername: www.speedtest.net
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
@@ -22,11 +46,15 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇨🇿 CZ 01 - xiaoyu
+  - 🇨🇿 CZ 02 - xiaoyu
+  - 🇨🇿 CZ 03 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇨🇿 CZ 01 - xiaoyu
+  - 🇨🇿 CZ 02 - xiaoyu
+  - 🇨🇿 CZ 03 - xiaoyu
 rules:
 - MATCH,PROXIES
