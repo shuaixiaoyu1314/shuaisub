@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
   type: vless
-  server: direct-turkey.gamecenter-apple.info
+  server: 78.135.73.190
   port: 443
   uuid: 4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18
   udp: true
@@ -21,7 +21,7 @@ proxies:
 - name: 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
   type: vless
   server: 188.132.174.237
-  port: 44309
+  port: 55164
   uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
   udp: true
   tls: false
@@ -47,7 +47,7 @@ proxies:
   ws-opts:
     path: /2PDrNF7CCXQrRUSXflJ1Mw3l
     headers:
-      Host: 78.135.73.190
+      Host: direct-turkey.gamecenter-apple.info
 - name: 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
   type: vless
   server: 78.135.73.190
@@ -63,6 +63,51 @@ proxies:
     headers:
       Host: direct-turkey.gamecenter-apple.info
 - name: 🇹🇷 土耳其 (Turkey) 06 - xiaoyu
+  type: ss
+  server: 107.161.174.215
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 07 - xiaoyu
+  type: vless
+  server: 78.135.73.190
+  port: 443
+  uuid: 4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: direct-turkey.gamecenter-apple.info
+  network: ws
+  ws-opts:
+    path: /2PDrNF7CCXQrRUSXflJ1Mw3l
+    headers:
+      Host: 78.135.73.190
+- name: 🇹🇷 土耳其 (Turkey) 08 - xiaoyu
+  type: vless
+  server: b2f3fet.tr2.safetunn.shop
+  port: 443
+  uuid: d3f69409-2298-4d9f-adf1-c90812f0bffa
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE
+  servername: b2f3fet.tr2.safetunn.shop
+  client-fingerprint: firefox
+- name: 🇹🇷 土耳其 (Turkey) 09 - xiaoyu
+  type: vless
+  server: b2f3fet.tr2.safetunn.shop
+  port: 443
+  uuid: d3f69409-2298-4d9f-adf1-c90812f0bffa
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE
+  servername: b2f3fet.tr2.safetunn.shop
+  client-fingerprint: firefox
+- name: 🇹🇷 土耳其 (Turkey) 10 - xiaoyu
   type: vless
   server: 78.135.73.190
   port: 443
@@ -76,7 +121,28 @@ proxies:
     path: /2PDrNF7CCXQrRUSXflJ1Mw3l
     headers:
       Host: direct-turkey.gamecenter-apple.info
-- name: 🇹🇷 土耳其 (Turkey) 07 - xiaoyu
+- name: 🇹🇷 土耳其 (Turkey) 11 - xiaoyu
+  type: vless
+  server: 78.135.73.190
+  port: 443
+  uuid: 4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: direct-turkey.gamecenter-apple.info
+  network: ws
+  ws-opts:
+    path: /2PDrNF7CCXQrRUSXflJ1Mw3l
+    headers:
+      Host: 78.135.73.190
+- name: 🇹🇷 土耳其 (Turkey) 12 - xiaoyu
+  type: ss
+  server: tr.subscriptionservice.ir
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 13 - xiaoyu
   type: vless
   server: 78.135.73.190
   port: 443
@@ -102,6 +168,12 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 06 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 07 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 08 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 09 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 10 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 11 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 12 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 13 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -114,5 +186,11 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 06 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 07 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 08 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 09 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 10 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 11 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 12 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 13 - xiaoyu
 rules:
 - MATCH,PROXIES
