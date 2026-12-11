@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇱🇹 LT 01 - xiaoyu
   type: vless
-  server: 45.15.179.54
+  server: bdc5a0t.lt4.h1clayd.click
   port: 443
   uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   udp: true
@@ -15,44 +15,8 @@ proxies:
   reality-opts:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
   servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: random
+  client-fingerprint: firefox
 - name: 🇱🇹 LT 02 - xiaoyu
-  type: vless
-  server: 45.15.179.54
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-  servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇱🇹 LT 03 - xiaoyu
-  type: vless
-  server: bdc5a0t.lt3.h1clayd.click
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-  servername: bdc5a0t.lt3.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇱🇹 LT 04 - xiaoyu
-  type: vless
-  server: bdc5a0t.lt3.h1clayd.click
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-  servername: bdc5a0t.lt3.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇱🇹 LT 05 - xiaoyu
   type: vless
   server: 45.15.179.54
   port: 443
@@ -71,9 +35,6 @@ proxy-groups:
   - AUTO
   - 🇱🇹 LT 01 - xiaoyu
   - 🇱🇹 LT 02 - xiaoyu
-  - 🇱🇹 LT 03 - xiaoyu
-  - 🇱🇹 LT 04 - xiaoyu
-  - 🇱🇹 LT 05 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -81,8 +42,5 @@ proxy-groups:
   proxies:
   - 🇱🇹 LT 01 - xiaoyu
   - 🇱🇹 LT 02 - xiaoyu
-  - 🇱🇹 LT 03 - xiaoyu
-  - 🇱🇹 LT 04 - xiaoyu
-  - 🇱🇹 LT 05 - xiaoyu
 rules:
 - MATCH,PROXIES

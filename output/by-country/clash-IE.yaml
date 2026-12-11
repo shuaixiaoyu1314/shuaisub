@@ -4,24 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇯 TJ 01 - xiaoyu
+- name: 🇮🇪 IE 01 - xiaoyu
   type: ss
-  server: 16.192.160.83
-  port: 21656
-  cipher: 2022-blake3-aes-256-gcm
-  password: sQZmP/odcgBN4wWgtUaKZ/aLjyRx4SarOFWNIRk7yhU=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw=
+  server: 34.252.184.64
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇯 TJ 01 - xiaoyu
+  - 🇮🇪 IE 01 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇯 TJ 01 - xiaoyu
+  - 🇮🇪 IE 01 - xiaoyu
 rules:
 - MATCH,PROXIES
