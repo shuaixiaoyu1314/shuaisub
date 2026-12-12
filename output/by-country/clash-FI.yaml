@@ -6,15 +6,15 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - xiaoyu
   type: vless
-  server: 84.75.64.57
+  server: 164.5.225.144
   port: 443
-  uuid: bb64b41e-e4f8-4ebd-a83d-310fb5543068
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: DdqsZ4b8RxJZDLRrHM6tk5uWTGgUzJ7FvutGA-aUFgc
-  servername: 6ae0866f.fi23.hopnode.icu
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+  servername: 55661dt.nl9.hopnode.icu
   client-fingerprint: firefox
 - name: 🇫🇮 FI 02 - xiaoyu
   type: ss
@@ -25,56 +25,13 @@ proxies:
   udp: true
 - name: 🇫🇮 FI 03 - xiaoyu
   type: vless
-  server: 84.75.64.57
-  port: 443
-  uuid: bb64b41e-e4f8-4ebd-a83d-310fb5543068
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: DdqsZ4b8RxJZDLRrHM6tk5uWTGgUzJ7FvutGA-aUFgc
-  servername: 6ae0866f.fi23.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇫🇮 FI 04 - xiaoyu
-  type: vless
-  server: 95.216.27.15
-  port: 2054
-  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-  servername: www.google.com
-  client-fingerprint: chrome
-- name: 🇫🇮 FI 05 - xiaoyu
-  type: vless
-  server: 164.5.225.125
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-  servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇫🇮 FI 06 - xiaoyu
-  type: vless
   server: 65.109.182.74
   port: 8585
   uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇫🇮 FI 07 - xiaoyu
-  type: ss
-  server: leviko-fi9955.shopingggg.ir
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
-- name: 🇫🇮 FI 08 - xiaoyu
+- name: 🇫🇮 FI 04 - xiaoyu
   type: vless
   server: 164.5.225.125
   port: 443
@@ -85,31 +42,7 @@ proxies:
   reality-opts:
     public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
   servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇫🇮 FI 09 - xiaoyu
-  type: vless
-  server: 95.216.27.15
-  port: 2054
-  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-  servername: www.google.com
   client-fingerprint: chrome
-- name: 🇫🇮 FI 10 - xiaoyu
-  type: vless
-  server: 6ae0866f.fi23.hopnode.icu
-  port: 443
-  uuid: bb64b41e-e4f8-4ebd-a83d-310fb5543068
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: DdqsZ4b8RxJZDLRrHM6tk5uWTGgUzJ7FvutGA-aUFgc
-  servername: 6ae0866f.fi23.hopnode.icu
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -119,12 +52,6 @@ proxy-groups:
   - 🇫🇮 FI 02 - xiaoyu
   - 🇫🇮 FI 03 - xiaoyu
   - 🇫🇮 FI 04 - xiaoyu
-  - 🇫🇮 FI 05 - xiaoyu
-  - 🇫🇮 FI 06 - xiaoyu
-  - 🇫🇮 FI 07 - xiaoyu
-  - 🇫🇮 FI 08 - xiaoyu
-  - 🇫🇮 FI 09 - xiaoyu
-  - 🇫🇮 FI 10 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -134,11 +61,5 @@ proxy-groups:
   - 🇫🇮 FI 02 - xiaoyu
   - 🇫🇮 FI 03 - xiaoyu
   - 🇫🇮 FI 04 - xiaoyu
-  - 🇫🇮 FI 05 - xiaoyu
-  - 🇫🇮 FI 06 - xiaoyu
-  - 🇫🇮 FI 07 - xiaoyu
-  - 🇫🇮 FI 08 - xiaoyu
-  - 🇫🇮 FI 09 - xiaoyu
-  - 🇫🇮 FI 10 - xiaoyu
 rules:
 - MATCH,PROXIES

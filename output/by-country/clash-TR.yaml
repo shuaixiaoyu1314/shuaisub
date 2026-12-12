@@ -5,59 +5,11 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
-  type: vless
-  server: b2f3fet.tr2.safetunn.shop
-  port: 443
-  uuid: d3f69409-2298-4d9f-adf1-c90812f0bffa
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE
-  servername: b2f3fet.tr2.safetunn.shop
-  client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
-  type: vless
-  server: b2f3fet.tr2.safetunn.shop
-  port: 443
-  uuid: d3f69409-2298-4d9f-adf1-c90812f0bffa
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE
-  servername: b2f3fet.tr2.safetunn.shop
-  client-fingerprint: firefox
-- name: 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
-  type: vless
-  server: b2f3fet.tr2.safetunn.shop
-  port: 443
-  uuid: d3f69409-2298-4d9f-adf1-c90812f0bffa
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE
-  servername: b2f3fet.tr2.safetunn.shop
-  client-fingerprint: firefox
-- name: 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
-  type: vless
-  server: b2f3fet.tr2.safetunn.shop
-  port: 443
-  uuid: d3f69409-2298-4d9f-adf1-c90812f0bffa
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE
-  servername: b2f3fet.tr2.safetunn.shop
-  client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
   type: ss
   server: tr.subscriptionservice.ir
   port: 2089
   cipher: chacha20-ietf-poly1305
-  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
   udp: true
 proxy-groups:
 - name: PROXIES
@@ -65,19 +17,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
-  - 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
-  - 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
-  - 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
-  - 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
-  - 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
-  - 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
-  - 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
-  - 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
 rules:
 - MATCH,PROXIES
