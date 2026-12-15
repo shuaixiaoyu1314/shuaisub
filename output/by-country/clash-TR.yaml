@@ -5,6 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
+  type: vless
+  server: 188.132.174.92
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v1n3.11676767.xyz
+  network: ws
+  ws-opts:
+    path: /picture/lessons
+    headers:
+      Host: v1n3.11676767.xyz
+- name: 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
   type: vmess
   server: 155.103.70.195
   port: 26779
@@ -14,13 +28,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
-  type: ss
-  server: trtn.fusetea.ir
-  port: 4050
-  cipher: chacha20-ietf-poly1305
-  password: -f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8
-  udp: true
 - name: 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
   type: vmess
   server: 155.103.70.195
@@ -61,13 +68,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇹🇷 土耳其 (Turkey) 07 - xiaoyu
-  type: ss
-  server: 206.1.96.242
-  port: 4050
-  cipher: chacha20-ietf-poly1305
-  password: -f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -79,7 +79,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 06 - xiaoyu
-  - 🇹🇷 土耳其 (Turkey) 07 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -91,6 +90,5 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 06 - xiaoyu
-  - 🇹🇷 土耳其 (Turkey) 07 - xiaoyu
 rules:
 - MATCH,PROXIES

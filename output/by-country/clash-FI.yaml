@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - xiaoyu
   type: vless
-  server: notes128.gazette.help
+  server: 37.139.40.128
   port: 443
   uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
   udp: true
@@ -20,6 +20,28 @@ proxies:
       Host: notes128.gazette.help
 - name: 🇫🇮 FI 02 - xiaoyu
   type: vless
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇮 FI 03 - xiaoyu
+  type: vless
+  server: notes128.gazette.help
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: notes128.gazette.help
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
+- name: 🇫🇮 FI 04 - xiaoyu
+  type: vless
   server: 37.139.40.128
   port: 443
   uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
@@ -31,26 +53,7 @@ proxies:
   ws-opts:
     path: /api/notes/v128-fi
     headers:
-      Host: 37.139.40.128
-- name: 🇫🇮 FI 03 - xiaoyu
-  type: vless
-  server: 95.216.27.15
-  port: 2054
-  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-  servername: www.google.com
-  client-fingerprint: firefox
-- name: 🇫🇮 FI 04 - xiaoyu
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
+      Host: notes128.gazette.help
 - name: 🇫🇮 FI 05 - xiaoyu
   type: vless
   server: 65.109.182.74
@@ -60,28 +63,33 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇫🇮 FI 06 - xiaoyu
-  type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇫🇮 FI 07 - xiaoyu
-  type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇫🇮 FI 08 - xiaoyu
   type: ss
   server: 213.176.92.148
   port: 40647
   cipher: aes-256-gcm
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
   udp: true
+- name: 🇫🇮 FI 07 - xiaoyu
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
+- name: 🇫🇮 FI 08 - xiaoyu
+  type: vless
+  server: notes128.gazette.help
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: notes128.gazette.help
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
 - name: 🇫🇮 FI 09 - xiaoyu
   type: vless
   server: notes128.gazette.help
@@ -106,7 +114,7 @@ proxies:
   skip-cert-verify: true
 - name: 🇫🇮 FI 11 - xiaoyu
   type: vless
-  server: notes128.gazette.help
+  server: 37.139.40.128
   port: 443
   uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
   udp: true
@@ -120,12 +128,18 @@ proxies:
       Host: notes128.gazette.help
 - name: 🇫🇮 FI 12 - xiaoyu
   type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  server: notes128.gazette.help
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: notes128.gazette.help
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
 - name: 🇫🇮 FI 13 - xiaoyu
   type: vless
   server: 95.216.27.15
@@ -137,15 +151,19 @@ proxies:
   reality-opts:
     public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
   servername: www.google.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇫🇮 FI 14 - xiaoyu
   type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  server: 95.216.27.15
+  port: 2054
+  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  reality-opts:
+    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
+  servername: www.google.com
+  client-fingerprint: chrome
 - name: 🇫🇮 FI 15 - xiaoyu
   type: vless
   server: 37.139.40.128
@@ -159,7 +177,93 @@ proxies:
   ws-opts:
     path: /api/notes/v128-fi
     headers:
+      Host: 37.139.40.128
+- name: 🇫🇮 FI 16 - xiaoyu
+  type: vless
+  server: 185.230.143.204
+  port: 8443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v1n3.11676767.xyz
+  network: ws
+  ws-opts:
+    path: /picture/lessons
+    headers:
+      Host: v1n3.11676767.xyz
+- name: 🇫🇮 FI 17 - xiaoyu
+  type: vless
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇮 FI 18 - xiaoyu
+  type: vless
+  server: notes128.gazette.help
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: notes128.gazette.help
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
       Host: notes128.gazette.help
+- name: 🇫🇮 FI 19 - xiaoyu
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: notes128.gazette.help
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
+- name: 🇫🇮 FI 20 - xiaoyu
+  type: vless
+  server: notes128.gazette.help
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: notes128.gazette.help
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
+- name: 🇫🇮 FI 21 - xiaoyu
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: notes128.gazette.help
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
+- name: 🇫🇮 FI 22 - xiaoyu
+  type: vless
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  udp: true
+  tls: false
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -180,6 +284,13 @@ proxy-groups:
   - 🇫🇮 FI 13 - xiaoyu
   - 🇫🇮 FI 14 - xiaoyu
   - 🇫🇮 FI 15 - xiaoyu
+  - 🇫🇮 FI 16 - xiaoyu
+  - 🇫🇮 FI 17 - xiaoyu
+  - 🇫🇮 FI 18 - xiaoyu
+  - 🇫🇮 FI 19 - xiaoyu
+  - 🇫🇮 FI 20 - xiaoyu
+  - 🇫🇮 FI 21 - xiaoyu
+  - 🇫🇮 FI 22 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -200,5 +311,12 @@ proxy-groups:
   - 🇫🇮 FI 13 - xiaoyu
   - 🇫🇮 FI 14 - xiaoyu
   - 🇫🇮 FI 15 - xiaoyu
+  - 🇫🇮 FI 16 - xiaoyu
+  - 🇫🇮 FI 17 - xiaoyu
+  - 🇫🇮 FI 18 - xiaoyu
+  - 🇫🇮 FI 19 - xiaoyu
+  - 🇫🇮 FI 20 - xiaoyu
+  - 🇫🇮 FI 21 - xiaoyu
+  - 🇫🇮 FI 22 - xiaoyu
 rules:
 - MATCH,PROXIES

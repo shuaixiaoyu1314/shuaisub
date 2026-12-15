@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇵🇷 PR 01 - xiaoyu
+- name: 🇲🇩 MD 01 - xiaoyu
   type: vless
-  server: 62.72.166.255
+  server: 193.36.38.135
   port: 443
-  uuid: 50414e45-4c5f-5a45-5553-548f3d923efa
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: j8zyajexutxs.gdzliieyu01s.workers.dev
+  servername: v1n3.11676767.xyz
   network: ws
   ws-opts:
-    path: /stream/PANEL_ZEUS/548f3d923efa/loc-0
+    path: /go.php/products
     headers:
-      Host: j8zyajexutxs.gdzliieyu01s.workers.dev
+      Host: v1n3.11676767.xyz
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇵🇷 PR 01 - xiaoyu
+  - 🇲🇩 MD 01 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇷 PR 01 - xiaoyu
+  - 🇲🇩 MD 01 - xiaoyu
 rules:
 - MATCH,PROXIES

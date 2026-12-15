@@ -1,0 +1,50 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇨🇾 CY 01 - xiaoyu
+  type: vless
+  server: 194.76.146.25
+  port: 443
+  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: app-base-njw3ky.pages.dev
+  network: ws
+  ws-opts:
+    path: /ws?ip=194.76.146.25:443fp=chrome
+    headers:
+      Host: app-base-njw3ky.pages.dev
+- name: 🇨🇾 CY 02 - xiaoyu
+  type: vless
+  server: 213.7.187.34
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v1n3.11676767.xyz
+  network: ws
+  ws-opts:
+    path: /picture/lessons
+    headers:
+      Host: v1n3.11676767.xyz
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇨🇾 CY 01 - xiaoyu
+  - 🇨🇾 CY 02 - xiaoyu
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇨🇾 CY 01 - xiaoyu
+  - 🇨🇾 CY 02 - xiaoyu
+rules:
+- MATCH,PROXIES

@@ -1,0 +1,34 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇪🇬 EG 01 - xiaoyu
+  type: vless
+  server: 62.72.166.255
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-548f3d923efa
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: j8zyajexutxs.gdzliieyu01s.workers.dev
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/548f3d923efa/loc-0
+    headers:
+      Host: j8zyajexutxs.gdzliieyu01s.workers.dev
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇪🇬 EG 01 - xiaoyu
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇪🇬 EG 01 - xiaoyu
+rules:
+- MATCH,PROXIES
