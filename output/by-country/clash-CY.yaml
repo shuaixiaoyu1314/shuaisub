@@ -6,20 +6,6 @@ log-level: info
 proxies:
 - name: 🇨🇾 CY 01 - xiaoyu
   type: vless
-  server: 194.76.146.25
-  port: 443
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: app-base-njw3ky.pages.dev
-  network: ws
-  ws-opts:
-    path: /ws?ip=194.76.146.25:443fp=chrome
-    headers:
-      Host: app-base-njw3ky.pages.dev
-- name: 🇨🇾 CY 02 - xiaoyu
-  type: vless
   server: 213.7.187.34
   port: 443
   uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
@@ -32,6 +18,34 @@ proxies:
     path: /picture/lessons
     headers:
       Host: v1n3.11676767.xyz
+- name: 🇨🇾 CY 02 - xiaoyu
+  type: vless
+  server: 213.111.177.107
+  port: 443
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: vlso5.1d.mom
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: vlso5.1d.mom
+- name: 🇨🇾 CY 03 - xiaoyu
+  type: vless
+  server: 194.76.146.25
+  port: 443
+  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: app-base-njw3ky.pages.dev
+  network: ws
+  ws-opts:
+    path: /ws?ip=194.76.146.25:443fp=chrome
+    headers:
+      Host: app-base-njw3ky.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -39,6 +53,7 @@ proxy-groups:
   - AUTO
   - 🇨🇾 CY 01 - xiaoyu
   - 🇨🇾 CY 02 - xiaoyu
+  - 🇨🇾 CY 03 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -46,5 +61,6 @@ proxy-groups:
   proxies:
   - 🇨🇾 CY 01 - xiaoyu
   - 🇨🇾 CY 02 - xiaoyu
+  - 🇨🇾 CY 03 - xiaoyu
 rules:
 - MATCH,PROXIES

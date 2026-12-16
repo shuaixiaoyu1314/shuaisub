@@ -4,7 +4,33 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 (Japan) 01 (家宽) - xiaoyu
+- name: 🇺🇸 美国 (United States) 01 (家宽) - xiaoyu
+  type: vless
+  server: 104.18.41.157
+  port: 443
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jghj-4yv.pages.dev
+  network: ws
+  ws-opts:
+    path: /novels/stars/star/proxyip=ProxyIP.US.CMLiussss.net
+    headers:
+      Host: jghj-4yv.pages.dev
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaoyu
+  type: vless
+  server: 210.0.244.253
+  port: 443
+  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
+  servername: cloudflare.com
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 03 (家宽) - xiaoyu
   type: vless
   server: 35.212.159.236
   port: 59098
@@ -16,34 +42,6 @@ proxies:
     public-key: 4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4
   servername: www.tesla.com
   client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 02 (家宽) - xiaoyu
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: rAyAn-007.mAxImA.DpDnS.OrG
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: rAyAn-007.mAxImA.DpDnS.OrG
-- name: 🇺🇸 美国 (United States) 03 (家宽) - xiaoyu
-  type: vless
-  server: 185.193.29.123
-  port: 443
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: notls.lukongtou.eu.org
-  network: ws
-  ws-opts:
-    path: Telegram-WangCai2🇨🇳
-    headers:
-      Host: notls.lukongtou.eu.org
 - name: 🇺🇸 美国 (United States) 04 (家宽) - xiaoyu
   type: vless
   server: 2.27.243.120
@@ -53,23 +51,39 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: germanyhetz.onlineblog.ir
+- name: 🇰🇷 韩国 (South Korea) 05 (家宽) - xiaoyu
+  type: vless
+  server: saas.sin.fan
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v2n4.11676767.xyz
+  network: ws
+  ws-opts:
+    path: /help/community/video/TkZDG0RVE1kPREsSEQ8YEEBHSEpZUwhIFF4WRBIIFUkVRQQQRhNYEFASC0FbR1ZETQ9cXUZAQ1laV0cXFBJEXFBQB1UGA1BSAkpYElFeVhQDWV0SQwEWQlpGWRoNA1cUAxk=
+    headers:
+      Host: v2n4.11676767.xyz
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 (Japan) 01 (家宽) - xiaoyu
-  - 🇳🇱 荷兰 (Netherlands) 02 (家宽) - xiaoyu
-  - 🇺🇸 美国 (United States) 03 (家宽) - xiaoyu
+  - 🇺🇸 美国 (United States) 01 (家宽) - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaoyu
+  - 🇯🇵 日本 (Japan) 03 (家宽) - xiaoyu
   - 🇺🇸 美国 (United States) 04 (家宽) - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 05 (家宽) - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 (Japan) 01 (家宽) - xiaoyu
-  - 🇳🇱 荷兰 (Netherlands) 02 (家宽) - xiaoyu
-  - 🇺🇸 美国 (United States) 03 (家宽) - xiaoyu
+  - 🇺🇸 美国 (United States) 01 (家宽) - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaoyu
+  - 🇯🇵 日本 (Japan) 03 (家宽) - xiaoyu
   - 🇺🇸 美国 (United States) 04 (家宽) - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 05 (家宽) - xiaoyu
 rules:
 - MATCH,PROXIES
