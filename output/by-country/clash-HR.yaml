@@ -6,12 +6,19 @@ log-level: info
 proxies:
 - name: 🇭🇷 HR 01 - xiaoyu
   type: ss
-  server: 82.47.142.9
+  server: leviko-hr8386.shopingggg.ir
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇭🇷 HR 02 - xiaoyu
+  type: ss
+  server: 82.47.142.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇭🇷 HR 03 - xiaoyu
   type: vmess
   server: 82.47.142.6
   port: 11371
@@ -22,13 +29,35 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇭🇷 HR 03 - xiaoyu
+- name: 🇭🇷 HR 04 - xiaoyu
   type: ss
   server: 82.47.142.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇭🇷 HR 05 - xiaoyu
+  type: vmess
+  server: 82.47.142.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.47.142.6
+- name: 🇭🇷 HR 06 - xiaoyu
+  type: vmess
+  server: 82.47.142.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.47.142.6
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +66,9 @@ proxy-groups:
   - 🇭🇷 HR 01 - xiaoyu
   - 🇭🇷 HR 02 - xiaoyu
   - 🇭🇷 HR 03 - xiaoyu
+  - 🇭🇷 HR 04 - xiaoyu
+  - 🇭🇷 HR 05 - xiaoyu
+  - 🇭🇷 HR 06 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -45,5 +77,8 @@ proxy-groups:
   - 🇭🇷 HR 01 - xiaoyu
   - 🇭🇷 HR 02 - xiaoyu
   - 🇭🇷 HR 03 - xiaoyu
+  - 🇭🇷 HR 04 - xiaoyu
+  - 🇭🇷 HR 05 - xiaoyu
+  - 🇭🇷 HR 06 - xiaoyu
 rules:
 - MATCH,PROXIES

@@ -5,19 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇩 MD 01 - xiaoyu
-  type: vless
-  server: 193.36.38.135
-  port: 443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  type: ss
+  server: 158.173.196.73
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /go.php/products
-    headers:
-      Host: v1n3.11676767.xyz
 - name: 🇲🇩 MD 02 - xiaoyu
   type: vmess
   server: 158.173.196.72
@@ -37,12 +30,38 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇲🇩 MD 04 - xiaoyu
-  type: ss
-  server: 158.173.196.73
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 158.173.196.72
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇩 MD 05 - xiaoyu
+  type: vmess
+  server: 158.173.196.72
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇩 MD 06 - xiaoyu
+  type: vmess
+  server: 158.173.196.72
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -52,6 +71,8 @@ proxy-groups:
   - 🇲🇩 MD 02 - xiaoyu
   - 🇲🇩 MD 03 - xiaoyu
   - 🇲🇩 MD 04 - xiaoyu
+  - 🇲🇩 MD 05 - xiaoyu
+  - 🇲🇩 MD 06 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -61,5 +82,7 @@ proxy-groups:
   - 🇲🇩 MD 02 - xiaoyu
   - 🇲🇩 MD 03 - xiaoyu
   - 🇲🇩 MD 04 - xiaoyu
+  - 🇲🇩 MD 05 - xiaoyu
+  - 🇲🇩 MD 06 - xiaoyu
 rules:
 - MATCH,PROXIES
