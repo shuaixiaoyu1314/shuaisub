@@ -6,26 +6,19 @@ log-level: info
 proxies:
 - name: 🇦🇷 AR 01 - xiaoyu
   type: ss
-  server: 89.40.166.9
+  server: 149.22.83.129
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇷 AR 02 - xiaoyu
   type: ss
-  server: 149.22.83.129
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇷 AR 03 - xiaoyu
-  type: ss
   server: 89.40.166.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇷 AR 04 - xiaoyu
+- name: 🇦🇷 AR 03 - xiaoyu
   type: ss
   server: 149.22.83.129
   port: 19999
@@ -40,7 +33,6 @@ proxy-groups:
   - 🇦🇷 AR 01 - xiaoyu
   - 🇦🇷 AR 02 - xiaoyu
   - 🇦🇷 AR 03 - xiaoyu
-  - 🇦🇷 AR 04 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -49,6 +41,5 @@ proxy-groups:
   - 🇦🇷 AR 01 - xiaoyu
   - 🇦🇷 AR 02 - xiaoyu
   - 🇦🇷 AR 03 - xiaoyu
-  - 🇦🇷 AR 04 - xiaoyu
 rules:
 - MATCH,PROXIES

@@ -5,6 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 UA 01 - xiaoyu
+  type: ss
+  server: 178.94.237.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 02 - xiaoyu
+  type: ss
+  server: 178.94.237.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 03 - xiaoyu
+  type: ss
+  server: 194.38.23.137
+  port: 51348
+  cipher: chacha20-ietf-poly1305
+  password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
+  udp: true
+- name: 🇺🇦 UA 04 - xiaoyu
   type: vless
   server: 91.196.163.185
   port: 443
@@ -17,28 +38,7 @@ proxies:
   ws-opts:
     path: /cdn-cgi/ws
     headers:
-      Host: 91.196.163.185
-- name: 🇺🇦 UA 02 - xiaoyu
-  type: ss
-  server: 194.38.23.137
-  port: 51348
-  cipher: chacha20-ietf-poly1305
-  password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
-  udp: true
-- name: 🇺🇦 UA 03 - xiaoyu
-  type: ss
-  server: 194.38.23.137
-  port: 51348
-  cipher: chacha20-ietf-poly1305
-  password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
-  udp: true
-- name: 🇺🇦 UA 04 - xiaoyu
-  type: ss
-  server: 178.94.237.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+      Host: uk1.connectsuite.org
 - name: 🇺🇦 UA 05 - xiaoyu
   type: vless
   server: 91.196.163.185
@@ -60,6 +60,20 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇺🇦 UA 07 - xiaoyu
+  type: vless
+  server: 91.196.163.185
+  port: 443
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: uk1.connectsuite.org
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      Host: 91.196.163.185
 proxy-groups:
 - name: PROXIES
   type: select
@@ -71,6 +85,7 @@ proxy-groups:
   - 🇺🇦 UA 04 - xiaoyu
   - 🇺🇦 UA 05 - xiaoyu
   - 🇺🇦 UA 06 - xiaoyu
+  - 🇺🇦 UA 07 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -82,5 +97,6 @@ proxy-groups:
   - 🇺🇦 UA 04 - xiaoyu
   - 🇺🇦 UA 05 - xiaoyu
   - 🇺🇦 UA 06 - xiaoyu
+  - 🇺🇦 UA 07 - xiaoyu
 rules:
 - MATCH,PROXIES

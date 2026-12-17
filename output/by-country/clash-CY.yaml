@@ -6,20 +6,6 @@ log-level: info
 proxies:
 - name: 🇨🇾 CY 01 - xiaoyu
   type: vless
-  server: 194.76.146.25
-  port: 443
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: app-base-njw3ky.pages.dev
-  network: ws
-  ws-opts:
-    path: /ws?ip=194.76.146.25:443fp=chrome
-    headers:
-      Host: app-base-njw3ky.pages.dev
-- name: 🇨🇾 CY 02 - xiaoyu
-  type: vless
   server: 213.111.177.107
   port: 443
   uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
@@ -38,13 +24,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇨🇾 CY 01 - xiaoyu
-  - 🇨🇾 CY 02 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇨🇾 CY 01 - xiaoyu
-  - 🇨🇾 CY 02 - xiaoyu
 rules:
 - MATCH,PROXIES
