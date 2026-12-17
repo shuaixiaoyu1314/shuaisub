@@ -5,12 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - xiaoyu
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  type: vless
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
   udp: true
+  tls: false
+  skip-cert-verify: true
 - name: 🇫🇮 FI 02 - xiaoyu
   type: vless
   server: 65.109.182.74
@@ -20,6 +21,13 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇫🇮 FI 03 - xiaoyu
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
+- name: 🇫🇮 FI 04 - xiaoyu
   type: vless
   server: 65.109.182.74
   port: 8585
@@ -27,20 +35,16 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇫🇮 FI 04 - xiaoyu
-  type: vless
-  server: 95.216.27.15
-  port: 2054
-  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-  servername: www.google.com
-  client-fingerprint: chrome
 - name: 🇫🇮 FI 05 - xiaoyu
   type: vless
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇮 FI 06 - xiaoyu
+  type: vless
   server: 95.216.27.15
   port: 2054
   uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
@@ -51,20 +55,6 @@ proxies:
     public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
   servername: www.google.com
   client-fingerprint: chrome
-- name: 🇫🇮 FI 06 - xiaoyu
-  type: vless
-  server: walletcentral.newbuzideas.org
-  port: 443
-  uuid: 3245bd1b-dad2-4148-9a23-faa461089239
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: walletcentral.newbuzideas.org
-  network: ws
-  ws-opts:
-    path: /media/ws/
-    headers:
-      Host: walletcentral.newbuzideas.org
 - name: 🇫🇮 FI 07 - xiaoyu
   type: vless
   server: 95.216.27.15
@@ -95,25 +85,19 @@ proxies:
   skip-cert-verify: true
 - name: 🇫🇮 FI 10 - xiaoyu
   type: vless
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: hy.cksurge.ir
 - name: 🇫🇮 FI 11 - xiaoyu
-  type: vless
-  server: 95.216.27.15
-  port: 2054
-  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-  servername: www.google.com
-  client-fingerprint: chrome
 - name: 🇫🇮 FI 12 - xiaoyu
   type: vless
   server: 65.109.182.74
@@ -124,47 +108,19 @@ proxies:
   skip-cert-verify: true
 - name: 🇫🇮 FI 13 - xiaoyu
   type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  server: 95.216.27.15
+  port: 2054
+  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  reality-opts:
+    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
+  servername: www.google.com
+  client-fingerprint: chrome
 - name: 🇫🇮 FI 14 - xiaoyu
   type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇫🇮 FI 15 - xiaoyu
-  type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇫🇮 FI 16 - xiaoyu
-  type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇫🇮 FI 17 - xiaoyu
-  type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇫🇮 FI 18 - xiaoyu
-  type: vless
-  server: 164.5.225.144
+  server: 164.5.225.125
   port: 443
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   udp: true
@@ -173,23 +129,22 @@ proxies:
   reality-opts:
     public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
   servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇫🇮 FI 19 - xiaoyu
+  client-fingerprint: chrome
+- name: 🇫🇮 FI 15 - xiaoyu
   type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  server: trx.tools
+  port: 443
+  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-- name: 🇫🇮 FI 20 - xiaoyu
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
-- name: 🇫🇮 FI 21 - xiaoyu
+  servername: trx.tools
+  network: ws
+  ws-opts:
+    path: /api/v2/partner-ddg/
+    headers:
+      Host: s677777.autokupol.ru
+- name: 🇫🇮 FI 16 - xiaoyu
   type: vless
   server: 95.216.27.15
   port: 2054
@@ -201,6 +156,59 @@ proxies:
     public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
   servername: www.google.com
   client-fingerprint: chrome
+- name: 🇫🇮 FI 17 - xiaoyu
+  type: vless
+  server: 77.232.140.7
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/5a447647929ffp=chrome
+    headers:
+      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
+- name: 🇫🇮 FI 18 - xiaoyu
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/5a447647929f
+    headers:
+      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
+- name: 🇫🇮 FI 19 - xiaoyu
+  type: vless
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇮 FI 20 - xiaoyu
+  type: vless
+  server: 46.62.152.237
+  port: 8009
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: hy.cksurge.ir
+- name: 🇫🇮 FI 21 - xiaoyu
+  type: vless
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  udp: true
+  tls: false
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
