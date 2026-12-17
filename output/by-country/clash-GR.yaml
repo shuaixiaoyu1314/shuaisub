@@ -5,28 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇷 GR 01 - xiaoyu
-  type: vmess
-  server: 82.47.179.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇷 GR 02 - xiaoyu
-  type: vmess
-  server: 82.47.179.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.47.179.24
-- name: 🇬🇷 GR 03 - xiaoyu
   type: vless
   server: 95.81.123.150
   port: 8443
@@ -38,7 +16,7 @@ proxies:
     public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
   servername: make-academy.ru
   client-fingerprint: firefox
-- name: 🇬🇷 GR 04 - xiaoyu
+- name: 🇬🇷 GR 02 - xiaoyu
   type: vless
   server: 95.81.123.150
   port: 8443
@@ -49,7 +27,29 @@ proxies:
   reality-opts:
     public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
   servername: make-academy.ru
-  client-fingerprint: random
+  client-fingerprint: firefox
+- name: 🇬🇷 GR 03 - xiaoyu
+  type: vmess
+  server: 82.47.179.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇷 GR 04 - xiaoyu
+  type: vmess
+  server: 82.47.179.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.47.179.24
 - name: 🇬🇷 GR 05 - xiaoyu
   type: vless
   server: 95.81.123.150
@@ -61,19 +61,7 @@ proxies:
   reality-opts:
     public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
   servername: make-academy.ru
-  client-fingerprint: firefox
-- name: 🇬🇷 GR 06 - xiaoyu
-  type: vless
-  server: 95.81.123.150
-  port: 8443
-  uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
-  servername: make-academy.ru
-  client-fingerprint: chrome
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -84,7 +72,6 @@ proxy-groups:
   - 🇬🇷 GR 03 - xiaoyu
   - 🇬🇷 GR 04 - xiaoyu
   - 🇬🇷 GR 05 - xiaoyu
-  - 🇬🇷 GR 06 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -95,6 +82,5 @@ proxy-groups:
   - 🇬🇷 GR 03 - xiaoyu
   - 🇬🇷 GR 04 - xiaoyu
   - 🇬🇷 GR 05 - xiaoyu
-  - 🇬🇷 GR 06 - xiaoyu
 rules:
 - MATCH,PROXIES

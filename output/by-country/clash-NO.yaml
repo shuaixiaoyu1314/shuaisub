@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.40.51.15
+  servername: ''
 - name: 🇳🇴 NO 03 - xiaoyu
   type: vmess
   server: 82.40.51.17
@@ -38,9 +38,27 @@ proxies:
   skip-cert-verify: true
   servername: 82.40.51.17
 - name: 🇳🇴 NO 04 - xiaoyu
+  type: ss
+  server: 82.40.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇴 NO 05 - xiaoyu
   type: vmess
   server: 82.40.51.15
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇳🇴 NO 06 - xiaoyu
+  type: vmess
+  server: 217.79.117.20
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -57,6 +75,8 @@ proxy-groups:
   - 🇳🇴 NO 02 - xiaoyu
   - 🇳🇴 NO 03 - xiaoyu
   - 🇳🇴 NO 04 - xiaoyu
+  - 🇳🇴 NO 05 - xiaoyu
+  - 🇳🇴 NO 06 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -66,5 +86,7 @@ proxy-groups:
   - 🇳🇴 NO 02 - xiaoyu
   - 🇳🇴 NO 03 - xiaoyu
   - 🇳🇴 NO 04 - xiaoyu
+  - 🇳🇴 NO 05 - xiaoyu
+  - 🇳🇴 NO 06 - xiaoyu
 rules:
 - MATCH,PROXIES

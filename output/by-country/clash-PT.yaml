@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 185.222.203.8
 - name: 🇵🇹 PT 02 - xiaoyu
   type: vmess
   server: 185.222.203.6
@@ -25,10 +25,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇵🇹 PT 03 - xiaoyu
   type: ss
-  server: 185.231.233.146
+  server: 185.222.203.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -54,7 +54,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
+- name: 🇵🇹 PT 06 - xiaoyu
+  type: ss
+  server: 185.231.233.146
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -65,6 +72,7 @@ proxy-groups:
   - 🇵🇹 PT 03 - xiaoyu
   - 🇵🇹 PT 04 - xiaoyu
   - 🇵🇹 PT 05 - xiaoyu
+  - 🇵🇹 PT 06 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -75,5 +83,6 @@ proxy-groups:
   - 🇵🇹 PT 03 - xiaoyu
   - 🇵🇹 PT 04 - xiaoyu
   - 🇵🇹 PT 05 - xiaoyu
+  - 🇵🇹 PT 06 - xiaoyu
 rules:
 - MATCH,PROXIES

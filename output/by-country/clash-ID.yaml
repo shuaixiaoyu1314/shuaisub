@@ -5,33 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇩 ID 01 - xiaoyu
-  type: vless
-  server: kozel.cc.cd
-  port: 443
-  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: kozel.cc.cd
-  network: ws
-  ws-opts:
-    path: /118.151.222.66=17317
-    headers:
-      Host: kozel.cc.cd
+  servername: ''
 - name: 🇮🇩 ID 02 - xiaoyu
-  type: vless
-  server: 104.21.9.150
-  port: 443
-  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: kozel.cc.cd
-  network: ws
-  ws-opts:
-    path: /118.151.222.66=17317fp=chrome
-    headers:
-      Host: kozel.cc.cd
+  servername: ''
 - name: 🇮🇩 ID 03 - xiaoyu
   type: vmess
   server: 87.229.48.6
@@ -119,7 +113,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇮🇩 ID 11 - xiaoyu
   type: vmess
   server: 87.229.48.6
@@ -130,29 +124,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 12 - xiaoyu
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 13 - xiaoyu
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -169,8 +141,6 @@ proxy-groups:
   - 🇮🇩 ID 09 - xiaoyu
   - 🇮🇩 ID 10 - xiaoyu
   - 🇮🇩 ID 11 - xiaoyu
-  - 🇮🇩 ID 12 - xiaoyu
-  - 🇮🇩 ID 13 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -187,7 +157,5 @@ proxy-groups:
   - 🇮🇩 ID 09 - xiaoyu
   - 🇮🇩 ID 10 - xiaoyu
   - 🇮🇩 ID 11 - xiaoyu
-  - 🇮🇩 ID 12 - xiaoyu
-  - 🇮🇩 ID 13 - xiaoyu
 rules:
 - MATCH,PROXIES
