@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - xiaoyu
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
-- name: 🇫🇮 FI 02 - xiaoyu
   type: vless
   server: 65.109.182.74
   port: 8585
@@ -19,6 +12,13 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇫🇮 FI 02 - xiaoyu
+  type: ss
+  server: 107.149.35.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇫🇮 FI 03 - xiaoyu
   type: vless
   server: 65.109.182.74
@@ -28,20 +28,24 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇫🇮 FI 04 - xiaoyu
-  type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇫🇮 FI 05 - xiaoyu
   type: ss
-  server: 213.176.92.148
-  port: 40647
+  server: 107.149.35.18
+  port: 19999
   cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇫🇮 FI 05 - xiaoyu
+  type: vless
+  server: 164.5.225.125
+  port: 443
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: chrome
 - name: 🇫🇮 FI 06 - xiaoyu
   type: vless
   server: 65.109.182.74
@@ -51,21 +55,23 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇫🇮 FI 07 - xiaoyu
-  type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  type: vmess
+  server: 107.149.35.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇫🇮 FI 08 - xiaoyu
-  type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
   udp: true
-  tls: false
-  skip-cert-verify: true
 - name: 🇫🇮 FI 09 - xiaoyu
   type: vless
   server: 65.109.182.74
@@ -75,12 +81,17 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇫🇮 FI 10 - xiaoyu
-  type: ss
-  server: 107.149.35.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: c53d64t.fi17.mirabelt.icu
+  port: 443
+  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
   udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: LuOw6zy9Q-yubP35IyR8hYLemzdOJja0GyNJ7BnrchY
+  servername: c53d64t.fi17.mirabelt.icu
+  client-fingerprint: firefox
 - name: 🇫🇮 FI 11 - xiaoyu
   type: vmess
   server: 107.149.35.15
@@ -93,25 +104,27 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇫🇮 FI 12 - xiaoyu
-  type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇫🇮 FI 13 - xiaoyu
-  type: vless
-  server: c53d64t.fi17.mirabelt.icu
-  port: 443
-  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
+  type: vmess
+  server: 107.149.35.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: LuOw6zy9Q-yubP35IyR8hYLemzdOJja0GyNJ7BnrchY
-  servername: c53d64t.fi17.mirabelt.icu
-  client-fingerprint: firefox
+  servername: ''
+- name: 🇫🇮 FI 13 - xiaoyu
+  type: vmess
+  server: 107.149.35.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇫🇮 FI 14 - xiaoyu
   type: vless
   server: 65.109.182.74
@@ -129,8 +142,113 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇫🇮 FI 16 - xiaoyu
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
+- name: 🇫🇮 FI 17 - xiaoyu
   type: vless
-  server: 82.41.162.83
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇮 FI 18 - xiaoyu
+  type: vless
+  server: c53d64t.fi17.mirabelt.icu
+  port: 443
+  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: LuOw6zy9Q-yubP35IyR8hYLemzdOJja0GyNJ7BnrchY
+  servername: c53d64t.fi17.mirabelt.icu
+  client-fingerprint: firefox
+- name: 🇫🇮 FI 19 - xiaoyu
+  type: vless
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇮 FI 20 - xiaoyu
+  type: vless
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇮 FI 21 - xiaoyu
+  type: vless
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇮 FI 22 - xiaoyu
+  type: vmess
+  server: 107.149.35.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇮 FI 23 - xiaoyu
+  type: vless
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇮 FI 24 - xiaoyu
+  type: vmess
+  server: 107.149.35.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: /?telegram---npv_ir---npv_ir---npv_ir---npv_ir---npv_ir
+- name: 🇫🇮 FI 25 - xiaoyu
+  type: vless
+  server: 82.24.154.90
+  port: 443
+  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: LuOw6zy9Q-yubP35IyR8hYLemzdOJja0GyNJ7BnrchY
+  servername: c53d64t.fi17.mirabelt.icu
+  client-fingerprint: firefox
+- name: 🇫🇮 FI 26 - xiaoyu
+  type: vless
+  server: 109.66.98.77
+  port: 443
+  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: LuOw6zy9Q-yubP35IyR8hYLemzdOJja0GyNJ7BnrchY
+  servername: c53d64t.fi17.mirabelt.icu
+  client-fingerprint: firefox
+- name: 🇫🇮 FI 27 - xiaoyu
+  type: vless
+  server: c53d64t.fi17.mirabelt.icu
   port: 443
   uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
   udp: true
@@ -161,6 +279,17 @@ proxy-groups:
   - 🇫🇮 FI 14 - xiaoyu
   - 🇫🇮 FI 15 - xiaoyu
   - 🇫🇮 FI 16 - xiaoyu
+  - 🇫🇮 FI 17 - xiaoyu
+  - 🇫🇮 FI 18 - xiaoyu
+  - 🇫🇮 FI 19 - xiaoyu
+  - 🇫🇮 FI 20 - xiaoyu
+  - 🇫🇮 FI 21 - xiaoyu
+  - 🇫🇮 FI 22 - xiaoyu
+  - 🇫🇮 FI 23 - xiaoyu
+  - 🇫🇮 FI 24 - xiaoyu
+  - 🇫🇮 FI 25 - xiaoyu
+  - 🇫🇮 FI 26 - xiaoyu
+  - 🇫🇮 FI 27 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -182,5 +311,16 @@ proxy-groups:
   - 🇫🇮 FI 14 - xiaoyu
   - 🇫🇮 FI 15 - xiaoyu
   - 🇫🇮 FI 16 - xiaoyu
+  - 🇫🇮 FI 17 - xiaoyu
+  - 🇫🇮 FI 18 - xiaoyu
+  - 🇫🇮 FI 19 - xiaoyu
+  - 🇫🇮 FI 20 - xiaoyu
+  - 🇫🇮 FI 21 - xiaoyu
+  - 🇫🇮 FI 22 - xiaoyu
+  - 🇫🇮 FI 23 - xiaoyu
+  - 🇫🇮 FI 24 - xiaoyu
+  - 🇫🇮 FI 25 - xiaoyu
+  - 🇫🇮 FI 26 - xiaoyu
+  - 🇫🇮 FI 27 - xiaoyu
 rules:
 - MATCH,PROXIES

@@ -14,6 +14,72 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇴 CO 02 - xiaoyu
+  type: vmess
+  server: 78.105.114.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇴 CO 03 - xiaoyu
+  type: vmess
+  server: 78.105.114.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇴 CO 04 - xiaoyu
+  type: vmess
+  server: 78.105.114.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇴 CO 05 - xiaoyu
+  type: vmess
+  server: 78.105.114.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇴 CO 06 - xiaoyu
+  type: vmess
+  server: 78.105.114.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇴 CO 07 - xiaoyu
+  type: vmess
+  server: 78.105.114.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: 78.105.114.15
 proxy-groups:
 - name: PROXIES
@@ -21,11 +87,23 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇨🇴 CO 01 - xiaoyu
+  - 🇨🇴 CO 02 - xiaoyu
+  - 🇨🇴 CO 03 - xiaoyu
+  - 🇨🇴 CO 04 - xiaoyu
+  - 🇨🇴 CO 05 - xiaoyu
+  - 🇨🇴 CO 06 - xiaoyu
+  - 🇨🇴 CO 07 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇨🇴 CO 01 - xiaoyu
+  - 🇨🇴 CO 02 - xiaoyu
+  - 🇨🇴 CO 03 - xiaoyu
+  - 🇨🇴 CO 04 - xiaoyu
+  - 🇨🇴 CO 05 - xiaoyu
+  - 🇨🇴 CO 06 - xiaoyu
+  - 🇨🇴 CO 07 - xiaoyu
 rules:
 - MATCH,PROXIES
