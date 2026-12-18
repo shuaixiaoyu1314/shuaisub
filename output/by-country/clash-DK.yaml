@@ -70,6 +70,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇩🇰 DK 07 - xiaoyu
+  type: vmess
+  server: 149.88.109.2
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -81,6 +92,7 @@ proxy-groups:
   - 🇩🇰 DK 04 - xiaoyu
   - 🇩🇰 DK 05 - xiaoyu
   - 🇩🇰 DK 06 - xiaoyu
+  - 🇩🇰 DK 07 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -92,5 +104,6 @@ proxy-groups:
   - 🇩🇰 DK 04 - xiaoyu
   - 🇩🇰 DK 05 - xiaoyu
   - 🇩🇰 DK 06 - xiaoyu
+  - 🇩🇰 DK 07 - xiaoyu
 rules:
 - MATCH,PROXIES
