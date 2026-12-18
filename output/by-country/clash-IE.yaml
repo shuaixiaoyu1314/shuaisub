@@ -6,19 +6,19 @@ log-level: info
 proxies:
 - name: 🇮🇪 IE 01 - xiaoyu
   type: vmess
-  server: 149.34.243.244
-  port: 1270
+  server: 151.245.149.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 151.245.149.15
 - name: 🇮🇪 IE 02 - xiaoyu
   type: vmess
-  server: 151.245.149.15
-  port: 11371
+  server: 149.34.243.244
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -54,18 +54,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇪 IE 06 - xiaoyu
-  type: ss
-  server: 168.63.59.158
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: EBR89GTXOv0eyVUx
+  type: vmess
+  server: 149.34.243.244
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇮🇪 IE 07 - xiaoyu
   type: vmess
-  server: 151.245.149.15
-  port: 11371
+  server: 149.34.243.244
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -83,8 +87,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇪 IE 09 - xiaoyu
+  type: ss
+  server: 151.245.149.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇪 IE 10 - xiaoyu
   type: vmess
   server: 151.245.149.15
   port: 11371
@@ -95,21 +106,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇪 IE 10 - xiaoyu
-  type: vmess
-  server: 149.34.243.244
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇮🇪 IE 11 - xiaoyu
   type: vmess
-  server: 149.34.243.244
-  port: 1270
+  server: 151.245.149.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -127,11 +127,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 151.245.149.15
 - name: 🇮🇪 IE 13 - xiaoyu
   type: vmess
-  server: 149.34.243.244
-  port: 1270
+  server: 151.245.149.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -160,36 +160,33 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇪 IE 16 - xiaoyu
   type: vmess
-  server: 151.245.149.15
-  port: 11371
+  server: 149.34.243.244
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.245.149.15
+  servername: xmfhlpy.com
 - name: 🇮🇪 IE 17 - xiaoyu
-  type: ss
-  server: 151.245.149.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇪 IE 18 - xiaoyu
-  type: ss
-  server: 168.63.59.158
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: EBR89GTXOv0eyVUx
-  udp: true
-- name: 🇮🇪 IE 19 - xiaoyu
   type: vmess
   server: 149.34.243.244
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇪 IE 18 - xiaoyu
+  type: vmess
+  server: 151.245.149.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -220,7 +217,6 @@ proxy-groups:
   - 🇮🇪 IE 16 - xiaoyu
   - 🇮🇪 IE 17 - xiaoyu
   - 🇮🇪 IE 18 - xiaoyu
-  - 🇮🇪 IE 19 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -244,6 +240,5 @@ proxy-groups:
   - 🇮🇪 IE 16 - xiaoyu
   - 🇮🇪 IE 17 - xiaoyu
   - 🇮🇪 IE 18 - xiaoyu
-  - 🇮🇪 IE 19 - xiaoyu
 rules:
 - MATCH,PROXIES
