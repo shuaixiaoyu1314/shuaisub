@@ -5,33 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇩 ID 01 - xiaoyu
-  type: vless
-  server: kozel.cc.cd
-  port: 443
-  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: kozel.cc.cd
-  network: ws
-  ws-opts:
-    path: /118.151.222.66=17317
-    headers:
-      Host: kozel.cc.cd
+  servername: ''
 - name: 🇮🇩 ID 02 - xiaoyu
-  type: vless
-  server: 43.229.254.71
-  port: 443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /picture/lessons
-    headers:
-      Host: v1n3.11676767.xyz
+  servername: ''
 - name: 🇮🇩 ID 03 - xiaoyu
   type: vmess
   server: 87.229.48.6
@@ -75,7 +69,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 07 - xiaoyu
   type: vmess
   server: 87.229.48.6
@@ -108,7 +102,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
 - name: 🇮🇩 ID 10 - xiaoyu
   type: vmess
   server: 87.229.48.6
@@ -119,7 +113,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇩 ID 11 - xiaoyu
   type: vmess
   server: 87.229.48.6
@@ -130,7 +124,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇮🇩 ID 12 - xiaoyu
   type: vmess
   server: 87.229.48.6
@@ -163,19 +157,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 15 - xiaoyu
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 16 - xiaoyu
   type: vmess
   server: 87.229.48.6
   port: 11371
@@ -206,7 +189,6 @@ proxy-groups:
   - 🇮🇩 ID 13 - xiaoyu
   - 🇮🇩 ID 14 - xiaoyu
   - 🇮🇩 ID 15 - xiaoyu
-  - 🇮🇩 ID 16 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -227,6 +209,5 @@ proxy-groups:
   - 🇮🇩 ID 13 - xiaoyu
   - 🇮🇩 ID 14 - xiaoyu
   - 🇮🇩 ID 15 - xiaoyu
-  - 🇮🇩 ID 16 - xiaoyu
 rules:
 - MATCH,PROXIES

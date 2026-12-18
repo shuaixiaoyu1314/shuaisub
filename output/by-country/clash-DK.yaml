@@ -38,19 +38,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇩🇰 DK 04 - xiaoyu
-  type: vless
-  server: 193.180.209.28
-  port: 443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  type: vmess
+  server: 149.88.109.2
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /go.php/products
-    headers:
-      Host: v1n3.11676767.xyz
+  servername: ''
 - name: 🇩🇰 DK 05 - xiaoyu
   type: vmess
   server: 149.88.109.2
@@ -73,28 +70,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇩🇰 DK 07 - xiaoyu
-  type: vmess
-  server: 149.88.109.2
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇰 DK 08 - xiaoyu
-  type: vmess
-  server: 149.88.109.2
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -106,8 +81,6 @@ proxy-groups:
   - 🇩🇰 DK 04 - xiaoyu
   - 🇩🇰 DK 05 - xiaoyu
   - 🇩🇰 DK 06 - xiaoyu
-  - 🇩🇰 DK 07 - xiaoyu
-  - 🇩🇰 DK 08 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -119,7 +92,5 @@ proxy-groups:
   - 🇩🇰 DK 04 - xiaoyu
   - 🇩🇰 DK 05 - xiaoyu
   - 🇩🇰 DK 06 - xiaoyu
-  - 🇩🇰 DK 07 - xiaoyu
-  - 🇩🇰 DK 08 - xiaoyu
 rules:
 - MATCH,PROXIES
