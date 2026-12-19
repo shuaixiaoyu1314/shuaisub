@@ -1,0 +1,34 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇳🇱 荷兰 (Netherlands) 01 (家宽) - xiaoyu
+  type: vless
+  server: www.speedtest.net
+  port: 443
+  uuid: 2b985fc4-7112-4165-af5f-a94ccaabe5f7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: super-union-c1de.tyjdt4yy.workers.dev
+  network: ws
+  ws-opts:
+    path: ?ed=2048
+    headers:
+      Host: super-union-c1de.tyjdt4yy.workers.dev
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇳🇱 荷兰 (Netherlands) 01 (家宽) - xiaoyu
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇳🇱 荷兰 (Netherlands) 01 (家宽) - xiaoyu
+rules:
+- MATCH,PROXIES
