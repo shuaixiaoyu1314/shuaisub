@@ -4,65 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇻🇳 VN 01 (家宽) - xiaoyu
-  type: ss
-  server: 171.244.3.121
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国 (United States) 02 (家宽) - xiaoyu
-  type: vless
-  server: saas.sin.fan
-  port: 443
-  uuid: 649781be-b5c8-431d-ba29-b535542d102c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 8a4cf836.ys1.ccwu.cc
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 8a4cf836.ys1.ccwu.cc
-- name: 🇳🇱 荷兰 (Netherlands) 03 (家宽) - xiaoyu
-  type: vless
-  server: www.speedtest.net
-  port: 443
-  uuid: 2b985fc4-7112-4165-af5f-a94ccaabe5f7
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: super-union-c1de.tyjdt4yy.workers.dev
-  network: ws
-  ws-opts:
-    path: ?ed=2048
-    headers:
-      Host: super-union-c1de.tyjdt4yy.workers.dev
-- name: 🇺🇸 美国 (United States) 04 (家宽) - xiaoyu
-  type: vless
-  server: 172.67.76.35
-  port: 443
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jghj-4yv.pages.dev
-  network: ws
-  ws-opts:
-    path: /redirect.html/proxyip=ProxyIP.US.CMLiussss.net
-    headers:
-      Host: jghj-4yv.pages.dev
-- name: 🇺🇸 美国 (United States) 05 (家宽) - xiaoyu
-  type: vless
-  server: 2.27.243.120
-  port: 443
-  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: germanyhetz.onlineblog.ir
-- name: 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaoyu
+- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaoyu
   type: vless
   server: 210.0.244.253
   port: 443
@@ -73,28 +15,47 @@ proxies:
   reality-opts:
     public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 (United States) 02 (家宽) - xiaoyu
+  type: vless
+  server: 2.27.243.120
+  port: 443
+  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: germanyhetz.onlineblog.ir
+- name: 🇻🇳 VN 03 (家宽) - xiaoyu
+  type: ss
+  server: 171.244.3.121
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇰🇷 韩国 (South Korea) 04 (家宽) - xiaoyu
+  type: ss
+  server: 115.161.136.145
+  port: 10099
+  cipher: chacha20-ietf-poly1305
+  password: '12242'
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇻🇳 VN 01 (家宽) - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaoyu
   - 🇺🇸 美国 (United States) 02 (家宽) - xiaoyu
-  - 🇳🇱 荷兰 (Netherlands) 03 (家宽) - xiaoyu
-  - 🇺🇸 美国 (United States) 04 (家宽) - xiaoyu
-  - 🇺🇸 美国 (United States) 05 (家宽) - xiaoyu
-  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaoyu
+  - 🇻🇳 VN 03 (家宽) - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 04 (家宽) - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇻🇳 VN 01 (家宽) - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaoyu
   - 🇺🇸 美国 (United States) 02 (家宽) - xiaoyu
-  - 🇳🇱 荷兰 (Netherlands) 03 (家宽) - xiaoyu
-  - 🇺🇸 美国 (United States) 04 (家宽) - xiaoyu
-  - 🇺🇸 美国 (United States) 05 (家宽) - xiaoyu
-  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaoyu
+  - 🇻🇳 VN 03 (家宽) - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 04 (家宽) - xiaoyu
 rules:
 - MATCH,PROXIES
