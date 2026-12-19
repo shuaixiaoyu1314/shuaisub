@@ -6,6 +6,42 @@ log-level: info
 proxies:
 - name: 🇸🇨 SC 01 - xiaoyu
   type: vless
+  server: 196.242.10.27
+  port: 443
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+  servername: 8d3887t.nl25.h1clayd.shop
+  client-fingerprint: chrome
+- name: 🇸🇨 SC 02 - xiaoyu
+  type: vless
+  server: 196.242.10.27
+  port: 443
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+  servername: 8d3887t.nl25.h1clayd.shop
+  client-fingerprint: chrome
+- name: 🇸🇨 SC 03 - xiaoyu
+  type: vless
+  server: 196.242.10.27
+  port: 443
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+  servername: 8d3887t.nl25.h1clayd.shop
+  client-fingerprint: firefox
+- name: 🇸🇨 SC 04 - xiaoyu
+  type: vless
   server: 45.145.56.45
   port: 443
   uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
@@ -13,7 +49,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 45.145.56.78
-- name: 🇸🇨 SC 02 - xiaoyu
+- name: 🇸🇨 SC 05 - xiaoyu
+  type: vless
+  server: 45.145.56.45
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.145.56.78
+- name: 🇸🇨 SC 06 - xiaoyu
   type: vless
   server: 45.145.56.45
   port: 443
@@ -29,6 +74,10 @@ proxy-groups:
   - AUTO
   - 🇸🇨 SC 01 - xiaoyu
   - 🇸🇨 SC 02 - xiaoyu
+  - 🇸🇨 SC 03 - xiaoyu
+  - 🇸🇨 SC 04 - xiaoyu
+  - 🇸🇨 SC 05 - xiaoyu
+  - 🇸🇨 SC 06 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -36,5 +85,9 @@ proxy-groups:
   proxies:
   - 🇸🇨 SC 01 - xiaoyu
   - 🇸🇨 SC 02 - xiaoyu
+  - 🇸🇨 SC 03 - xiaoyu
+  - 🇸🇨 SC 04 - xiaoyu
+  - 🇸🇨 SC 05 - xiaoyu
+  - 🇸🇨 SC 06 - xiaoyu
 rules:
 - MATCH,PROXIES
