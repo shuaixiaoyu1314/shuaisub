@@ -5,13 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 UA 01 - xiaoyu
+  type: vless
+  server: 91.196.163.185
+  port: 443
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: uk1.connectsuite.org
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      Host: uk1.connectsuite.org
+- name: 🇺🇦 UA 02 - xiaoyu
   type: ss
   server: 178.94.237.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇦 UA 02 - xiaoyu
+- name: 🇺🇦 UA 03 - xiaoyu
   type: vless
   server: 87.76.154.28
   port: 57231
@@ -19,13 +33,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇺🇦 UA 03 - xiaoyu
-  type: ss
-  server: 178.94.237.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇺🇦 UA 04 - xiaoyu
   type: ss
   server: 194.38.23.137
@@ -40,6 +47,49 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇺🇦 UA 06 - xiaoyu
+  type: ss
+  server: 178.94.237.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 07 - xiaoyu
+  type: vless
+  server: 173.242.63.235
+  port: 8443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: vp4.1145678.xyz
+  network: ws
+  ws-opts:
+    path: /wenku/comics
+    headers:
+      Host: vp4.1145678.xyz
+- name: 🇺🇦 UA 08 - xiaoyu
+  type: vmess
+  server: 178.94.237.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇺🇦 UA 09 - xiaoyu
+  type: vmess
+  server: 178.94.237.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -50,6 +100,10 @@ proxy-groups:
   - 🇺🇦 UA 03 - xiaoyu
   - 🇺🇦 UA 04 - xiaoyu
   - 🇺🇦 UA 05 - xiaoyu
+  - 🇺🇦 UA 06 - xiaoyu
+  - 🇺🇦 UA 07 - xiaoyu
+  - 🇺🇦 UA 08 - xiaoyu
+  - 🇺🇦 UA 09 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -60,5 +114,9 @@ proxy-groups:
   - 🇺🇦 UA 03 - xiaoyu
   - 🇺🇦 UA 04 - xiaoyu
   - 🇺🇦 UA 05 - xiaoyu
+  - 🇺🇦 UA 06 - xiaoyu
+  - 🇺🇦 UA 07 - xiaoyu
+  - 🇺🇦 UA 08 - xiaoyu
+  - 🇺🇦 UA 09 - xiaoyu
 rules:
 - MATCH,PROXIES
