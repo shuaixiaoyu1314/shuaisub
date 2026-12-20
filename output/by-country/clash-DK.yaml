@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇩🇰 DK 01 - xiaoyu
   type: vmess
-  server: 149.88.109.2
-  port: 1270
+  server: 31.77.118.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -28,19 +28,8 @@ proxies:
   servername: ''
 - name: 🇩🇰 DK 03 - xiaoyu
   type: vmess
-  server: 31.77.118.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇩🇰 DK 04 - xiaoyu
-  type: vmess
-  server: 31.77.118.6
-  port: 11371
+  server: 149.88.109.2
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -48,18 +37,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇩🇰 DK 05 - xiaoyu
-  type: vmess
-  server: 31.77.118.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇩🇰 DK 06 - xiaoyu
+- name: 🇩🇰 DK 04 - xiaoyu
   type: vmess
   server: 149.88.109.2
   port: 1270
@@ -70,6 +48,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇩🇰 DK 05 - xiaoyu
+  type: vmess
+  server: 149.88.109.2
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇰 DK 06 - xiaoyu
+  type: vmess
+  server: 31.77.118.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇩🇰 DK 07 - xiaoyu
   type: vmess
   server: 149.88.109.2
@@ -82,17 +82,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇩🇰 DK 08 - xiaoyu
-  type: vmess
-  server: 149.88.109.2
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇰 DK 09 - xiaoyu
   type: vmess
   server: 149.88.109.2
   port: 1270
@@ -116,7 +105,6 @@ proxy-groups:
   - 🇩🇰 DK 06 - xiaoyu
   - 🇩🇰 DK 07 - xiaoyu
   - 🇩🇰 DK 08 - xiaoyu
-  - 🇩🇰 DK 09 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -130,6 +118,5 @@ proxy-groups:
   - 🇩🇰 DK 06 - xiaoyu
   - 🇩🇰 DK 07 - xiaoyu
   - 🇩🇰 DK 08 - xiaoyu
-  - 🇩🇰 DK 09 - xiaoyu
 rules:
 - MATCH,PROXIES
