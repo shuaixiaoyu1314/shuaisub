@@ -6,19 +6,19 @@ log-level: info
 proxies:
 - name: 🇵🇭 PH 01 - xiaoyu
   type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇵🇭 PH 02 - xiaoyu
   type: vmess
-  server: 217.119.143.8
-  port: 11371
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇵🇭 PH 04 - xiaoyu
   type: vmess
   server: 217.119.143.10
@@ -58,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 217.119.143.10
 - name: 🇵🇭 PH 06 - xiaoyu
   type: vmess
   server: 217.119.143.10
@@ -113,8 +113,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇵🇭 PH 11 - xiaoyu
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇵🇭 PH 12 - xiaoyu
   type: vmess
   server: 217.119.143.8
   port: 11371
@@ -125,28 +136,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇭 PH 12 - xiaoyu
-  type: vmess
-  server: 217.119.143.10
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇵🇭 PH 13 - xiaoyu
   type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 217.119.143.8
 - name: 🇵🇭 PH 14 - xiaoyu
   type: vmess
   server: 217.119.143.10
@@ -162,6 +162,28 @@ proxies:
   type: vmess
   server: 217.119.143.10
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇭 PH 16 - xiaoyu
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇵🇭 PH 17 - xiaoyu
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -189,6 +211,8 @@ proxy-groups:
   - 🇵🇭 PH 13 - xiaoyu
   - 🇵🇭 PH 14 - xiaoyu
   - 🇵🇭 PH 15 - xiaoyu
+  - 🇵🇭 PH 16 - xiaoyu
+  - 🇵🇭 PH 17 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -209,5 +233,7 @@ proxy-groups:
   - 🇵🇭 PH 13 - xiaoyu
   - 🇵🇭 PH 14 - xiaoyu
   - 🇵🇭 PH 15 - xiaoyu
+  - 🇵🇭 PH 16 - xiaoyu
+  - 🇵🇭 PH 17 - xiaoyu
 rules:
 - MATCH,PROXIES
