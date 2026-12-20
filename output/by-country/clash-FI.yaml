@@ -5,24 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - xiaoyu
-  type: ss
-  server: 107.149.35.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇮 FI 02 - xiaoyu
-  type: vmess
-  server: 107.149.35.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇮 FI 03 - xiaoyu
   type: vmess
   server: 107.149.35.6
   port: 11371
@@ -33,16 +15,32 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇫🇮 FI 02 - xiaoyu
+  type: vless
+  server: 46.62.152.237
+  port: 8009
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: hy.cksurge.ir
+- name: 🇫🇮 FI 03 - xiaoyu
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
 - name: 🇫🇮 FI 04 - xiaoyu
   type: ss
-  server: 107.149.35.18
-  port: 19999
+  server: 213.176.92.148
+  port: 40647
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
   udp: true
 - name: 🇫🇮 FI 05 - xiaoyu
   type: vmess
-  server: 107.149.35.6
+  server: 107.149.35.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -52,25 +50,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇫🇮 FI 06 - xiaoyu
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
-- name: 🇫🇮 FI 07 - xiaoyu
-  type: vless
-  server: 164.5.225.125
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-  servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: random
-- name: 🇫🇮 FI 08 - xiaoyu
   type: vmess
   server: 107.149.35.15
   port: 11371
@@ -80,7 +59,25 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: /?telegram---npv_ir---npv_ir---npv_ir---npv_ir---npv_ir
+  servername: ''
+- name: 🇫🇮 FI 07 - xiaoyu
+  type: vmess
+  server: 107.149.35.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇮 FI 08 - xiaoyu
+  type: ss
+  server: 107.149.35.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇫🇮 FI 09 - xiaoyu
   type: vmess
   server: 107.149.35.15
@@ -94,25 +91,6 @@ proxies:
   servername: ''
 - name: 🇫🇮 FI 10 - xiaoyu
   type: vless
-  server: 164.5.225.144
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-  servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇫🇮 FI 11 - xiaoyu
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
-- name: 🇫🇮 FI 12 - xiaoyu
-  type: vless
   server: 164.5.225.125
   port: 443
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
@@ -122,7 +100,25 @@ proxies:
   reality-opts:
     public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
   servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: firefox
+  client-fingerprint: chrome
+- name: 🇫🇮 FI 11 - xiaoyu
+  type: vmess
+  server: 107.149.35.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇮 FI 12 - xiaoyu
+  type: ss
+  server: 107.149.35.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇫🇮 FI 13 - xiaoyu
   type: vmess
   server: 107.149.35.15
@@ -133,21 +129,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: /?telegram---npv_ir---npv_ir---npv_ir---npv_ir---npv_ir
 - name: 🇫🇮 FI 14 - xiaoyu
-  type: vmess
-  server: 107.149.35.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇮 FI 15 - xiaoyu
   type: vless
-  server: 164.5.225.144
+  server: 164.5.225.125
   port: 443
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   udp: true
@@ -156,7 +141,18 @@ proxies:
   reality-opts:
     public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
   servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: chrome
+  client-fingerprint: random
+- name: 🇫🇮 FI 15 - xiaoyu
+  type: vmess
+  server: 107.149.35.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
