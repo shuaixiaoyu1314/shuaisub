@@ -5,31 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 EE 01 - xiaoyu
-  type: vmess
-  server: 158.173.197.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇪🇪 EE 02 - xiaoyu
-  type: ss
-  server: 158.173.197.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇪 EE 03 - xiaoyu
   type: ss
   server: 5.253.176.70
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇪🇪 EE 04 - xiaoyu
+- name: 🇪🇪 EE 02 - xiaoyu
   type: vmess
   server: 158.173.197.6
   port: 11371
@@ -40,7 +22,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇪🇪 EE 05 - xiaoyu
+- name: 🇪🇪 EE 03 - xiaoyu
   type: vmess
   server: 158.173.197.15
   port: 11371
@@ -51,7 +33,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇪🇪 EE 06 - xiaoyu
+- name: 🇪🇪 EE 04 - xiaoyu
   type: vless
   server: 79.182.72.116
   port: 443
@@ -62,14 +44,37 @@ proxies:
   reality-opts:
     public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
   servername: 4cbbbbt.nl28.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇪🇪 EE 07 - xiaoyu
+  client-fingerprint: firefox
+- name: 🇪🇪 EE 05 - xiaoyu
   type: ss
-  server: leviko-ee6815.shopingggg.ir
+  server: 158.173.197.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇪🇪 EE 06 - xiaoyu
+  type: vmess
+  server: 158.173.197.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇪🇪 EE 07 - xiaoyu
+  type: vless
+  server: 79.182.72.116
+  port: 443
+  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
+  servername: 4cbbbbt.nl28.hopnode.icu
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
