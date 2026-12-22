@@ -6,6 +6,20 @@ log-level: info
 proxies:
 - name: 🇦🇲 AM 01 - xiaoyu
   type: vless
+  server: 77.91.68.117
+  port: 443
+  uuid: 5e610f80-fc6a-479d-8621-b672355b96a1
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cf-1rm.pages.dev
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: cf-1rm.pages.dev
+- name: 🇦🇲 AM 02 - xiaoyu
+  type: vless
   server: 88.218.92.157
   port: 8443
   uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
@@ -18,7 +32,21 @@ proxies:
     path: /
     headers:
       Host: v2n4.11676767.xyz
-- name: 🇦🇲 AM 02 - xiaoyu
+- name: 🇦🇲 AM 03 - xiaoyu
+  type: vless
+  server: 93.115.240.120
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: vp4.1145678.xyz
+  network: ws
+  ws-opts:
+    path: /wenku/comics
+    headers:
+      Host: vp4.1145678.xyz
+- name: 🇦🇲 AM 04 - xiaoyu
   type: vless
   server: 88.218.92.157
   port: 8443
@@ -32,6 +60,20 @@ proxies:
     path: /resource/topicsfp=chrome
     headers:
       Host: v2n4.11676767.xyz
+- name: 🇦🇲 AM 05 - xiaoyu
+  type: vless
+  server: 93.115.240.120
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: vp4.1145678.xyz
+  network: ws
+  ws-opts:
+    path: /wenku/comicsfp=firefox
+    headers:
+      Host: vp4.1145678.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -39,6 +81,9 @@ proxy-groups:
   - AUTO
   - 🇦🇲 AM 01 - xiaoyu
   - 🇦🇲 AM 02 - xiaoyu
+  - 🇦🇲 AM 03 - xiaoyu
+  - 🇦🇲 AM 04 - xiaoyu
+  - 🇦🇲 AM 05 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -46,5 +91,8 @@ proxy-groups:
   proxies:
   - 🇦🇲 AM 01 - xiaoyu
   - 🇦🇲 AM 02 - xiaoyu
+  - 🇦🇲 AM 03 - xiaoyu
+  - 🇦🇲 AM 04 - xiaoyu
+  - 🇦🇲 AM 05 - xiaoyu
 rules:
 - MATCH,PROXIES

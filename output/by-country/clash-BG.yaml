@@ -6,26 +6,26 @@ log-level: info
 proxies:
 - name: 🇧🇬 BG 01 - xiaoyu
   type: vmess
-  server: 82.22.99.6
-  port: 11371
+  server: 82.22.99.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.22.99.8
 - name: 🇧🇬 BG 02 - xiaoyu
   type: vmess
-  server: 82.22.99.6
-  port: 11371
+  server: 82.22.99.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.22.99.17
 - name: 🇧🇬 BG 03 - xiaoyu
   type: vmess
   server: 82.22.99.6
@@ -49,35 +49,20 @@ proxies:
   skip-cert-verify: true
   servername: 82.22.99.17
 - name: 🇧🇬 BG 05 - xiaoyu
-  type: vmess
-  server: 82.22.99.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 217.217.235.15
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: v1n3.11676767.xyz
+  network: ws
+  ws-opts:
+    path: /picture/lessons
+    headers:
+      Host: v1n3.11676767.xyz
 - name: 🇧🇬 BG 06 - xiaoyu
-  type: ss
-  server: 82.22.99.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇬 BG 07 - xiaoyu
-  type: vmess
-  server: 82.22.99.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇧🇬 BG 08 - xiaoyu
   type: vmess
   server: 82.22.99.15
   port: 11371
@@ -88,6 +73,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇧🇬 BG 07 - xiaoyu
+  type: vmess
+  server: 82.22.99.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇬 BG 08 - xiaoyu
+  type: ss
+  server: 82.22.99.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇧🇬 BG 09 - xiaoyu
   type: vmess
   server: 82.22.99.6
@@ -112,50 +115,6 @@ proxies:
   servername: ''
 - name: 🇧🇬 BG 11 - xiaoyu
   type: vmess
-  server: 82.22.99.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.22.99.15
-- name: 🇧🇬 BG 12 - xiaoyu
-  type: vmess
-  server: 82.22.99.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.22.99.17
-- name: 🇧🇬 BG 13 - xiaoyu
-  type: vmess
-  server: 82.22.99.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇬 BG 14 - xiaoyu
-  type: vmess
-  server: 82.22.99.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇬 BG 15 - xiaoyu
-  type: vmess
   server: 82.22.99.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -165,18 +124,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇬 BG 16 - xiaoyu
+- name: 🇧🇬 BG 12 - xiaoyu
   type: vmess
-  server: 82.22.99.17
-  port: 1270
+  server: 82.22.99.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.22.99.17
-- name: 🇧🇬 BG 17 - xiaoyu
+  servername: None
+- name: 🇧🇬 BG 13 - xiaoyu
   type: vmess
   server: 82.22.99.6
   port: 11371
@@ -187,9 +146,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇧🇬 BG 18 - xiaoyu
+- name: 🇧🇬 BG 14 - xiaoyu
   type: vmess
-  server: leviko-bg2234.shopingggg.ir
+  server: 82.22.99.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.22.99.15
+- name: 🇧🇬 BG 15 - xiaoyu
+  type: vmess
+  server: 82.22.99.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.22.99.17
+- name: 🇧🇬 BG 16 - xiaoyu
+  type: vmess
+  server: 82.22.99.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -198,7 +179,40 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇧🇬 BG 17 - xiaoyu
+  type: vmess
+  server: 82.22.99.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇬 BG 18 - xiaoyu
+  type: vmess
+  server: 82.22.99.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇧🇬 BG 19 - xiaoyu
+  type: vmess
+  server: 82.22.99.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.22.99.15
+- name: 🇧🇬 BG 20 - xiaoyu
   type: vmess
   server: 82.22.99.6
   port: 11371
@@ -233,6 +247,7 @@ proxy-groups:
   - 🇧🇬 BG 17 - xiaoyu
   - 🇧🇬 BG 18 - xiaoyu
   - 🇧🇬 BG 19 - xiaoyu
+  - 🇧🇬 BG 20 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -257,5 +272,6 @@ proxy-groups:
   - 🇧🇬 BG 17 - xiaoyu
   - 🇧🇬 BG 18 - xiaoyu
   - 🇧🇬 BG 19 - xiaoyu
+  - 🇧🇬 BG 20 - xiaoyu
 rules:
 - MATCH,PROXIES
