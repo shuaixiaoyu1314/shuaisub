@@ -25,18 +25,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇬🇷 GR 03 - xiaoyu
   type: vmess
-  server: 82.47.179.24
-  port: 11371
+  server: 82.47.179.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.47.179.17
 - name: 🇬🇷 GR 04 - xiaoyu
   type: vmess
   server: 82.47.179.24
@@ -58,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.47.179.24
+  servername: ''
 - name: 🇬🇷 GR 06 - xiaoyu
   type: vmess
   server: 82.47.179.24
@@ -69,7 +69,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.47.179.24
 - name: 🇬🇷 GR 07 - xiaoyu
   type: vmess
   server: 82.47.179.24
@@ -102,6 +102,17 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: 82.47.179.24
+- name: 🇬🇷 GR 10 - xiaoyu
+  type: vmess
+  server: 82.47.179.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: ''
 proxy-groups:
 - name: PROXIES
@@ -117,6 +128,7 @@ proxy-groups:
   - 🇬🇷 GR 07 - xiaoyu
   - 🇬🇷 GR 08 - xiaoyu
   - 🇬🇷 GR 09 - xiaoyu
+  - 🇬🇷 GR 10 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -131,5 +143,6 @@ proxy-groups:
   - 🇬🇷 GR 07 - xiaoyu
   - 🇬🇷 GR 08 - xiaoyu
   - 🇬🇷 GR 09 - xiaoyu
+  - 🇬🇷 GR 10 - xiaoyu
 rules:
 - MATCH,PROXIES
