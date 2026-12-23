@@ -4,16 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (家宽) - xiaoyu
-  type: vless
-  server: 2.27.243.120
-  port: 443
-  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: germanyhetz.onlineblog.ir
-- name: 🇻🇳 VN 02 (家宽) - xiaoyu
+- name: 🇻🇳 VN 01 (家宽) - xiaoyu
   type: ss
   server: 171.244.3.121
   port: 19999
@@ -25,14 +16,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (家宽) - xiaoyu
-  - 🇻🇳 VN 02 (家宽) - xiaoyu
+  - 🇻🇳 VN 01 (家宽) - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (家宽) - xiaoyu
-  - 🇻🇳 VN 02 (家宽) - xiaoyu
+  - 🇻🇳 VN 01 (家宽) - xiaoyu
 rules:
 - MATCH,PROXIES
