@@ -5,49 +5,48 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇾 MY 01 - xiaoyu
-  type: vmess
-  server: 47.250.135.244
-  port: 10000
-  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇲🇾 MY 02 - xiaoyu
-  type: vmess
-  server: 47.250.135.244
-  port: 10000
-  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇲🇾 MY 03 - xiaoyu
-  type: vmess
-  server: 47.250.135.244
-  port: 10000
-  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇲🇾 MY 04 - xiaoyu
   type: ss
   server: 152.233.3.33
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇾 MY 02 - xiaoyu
+  type: vmess
+  server: 152.233.3.33
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇾 MY 03 - xiaoyu
+  type: ss
+  server: 151.244.14.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇾 MY 04 - xiaoyu
+  type: ss
+  server: 151.244.14.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇲🇾 MY 05 - xiaoyu
-  type: ss
+  type: vmess
   server: 152.233.3.33
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇲🇾 MY 06 - xiaoyu
   type: vmess
   server: 47.250.135.244
@@ -69,15 +68,12 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇲🇾 MY 08 - xiaoyu
-  type: vmess
-  server: 47.250.135.244
-  port: 10000
-  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 152.233.3.33
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
-  skip-cert-verify: true
 - name: 🇲🇾 MY 09 - xiaoyu
   type: vmess
   server: 47.250.135.244
@@ -90,16 +86,22 @@ proxies:
   skip-cert-verify: true
 - name: 🇲🇾 MY 10 - xiaoyu
   type: vmess
-  server: 152.233.3.33
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 47.250.135.244
+  port: 10000
+  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
 - name: 🇲🇾 MY 11 - xiaoyu
+  type: ss
+  server: 151.244.14.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇾 MY 12 - xiaoyu
   type: vmess
   server: 47.250.135.244
   port: 10000
@@ -109,28 +111,16 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇲🇾 MY 12 - xiaoyu
-  type: vmess
-  server: 152.233.3.33
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇲🇾 MY 13 - xiaoyu
   type: vmess
-  server: 152.233.3.33
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 47.250.135.244
+  port: 10000
+  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
 - name: 🇲🇾 MY 14 - xiaoyu
   type: vmess
   server: 47.250.135.244
@@ -142,6 +132,28 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇲🇾 MY 15 - xiaoyu
+  type: vmess
+  server: 152.233.3.33
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇾 MY 16 - xiaoyu
+  type: vmess
+  server: 152.233.3.33
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇾 MY 17 - xiaoyu
   type: vmess
   server: 47.250.135.244
   port: 10000
@@ -171,6 +183,8 @@ proxy-groups:
   - 🇲🇾 MY 13 - xiaoyu
   - 🇲🇾 MY 14 - xiaoyu
   - 🇲🇾 MY 15 - xiaoyu
+  - 🇲🇾 MY 16 - xiaoyu
+  - 🇲🇾 MY 17 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -191,5 +205,7 @@ proxy-groups:
   - 🇲🇾 MY 13 - xiaoyu
   - 🇲🇾 MY 14 - xiaoyu
   - 🇲🇾 MY 15 - xiaoyu
+  - 🇲🇾 MY 16 - xiaoyu
+  - 🇲🇾 MY 17 - xiaoyu
 rules:
 - MATCH,PROXIES

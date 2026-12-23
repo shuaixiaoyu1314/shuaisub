@@ -14,37 +14,26 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇷🇸 RS 02 - xiaoyu
   type: vmess
-  server: 87.86.210.15
-  port: 11371
+  server: 87.86.210.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 87.86.210.8
 - name: 🇷🇸 RS 03 - xiaoyu
-  type: vmess
-  server: 87.86.210.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇷🇸 RS 04 - xiaoyu
   type: ss
   server: 87.86.210.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇷🇸 RS 05 - xiaoyu
+- name: 🇷🇸 RS 04 - xiaoyu
   type: vmess
   server: 87.86.210.17
   port: 1270
@@ -54,7 +43,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
+- name: 🇷🇸 RS 05 - xiaoyu
+  type: vmess
+  server: 87.86.210.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.86.210.15
 - name: 🇷🇸 RS 06 - xiaoyu
   type: vmess
   server: 87.86.210.8
@@ -67,13 +67,6 @@ proxies:
   skip-cert-verify: true
   servername: 87.86.210.8
 - name: 🇷🇸 RS 07 - xiaoyu
-  type: ss
-  server: 87.86.210.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇷🇸 RS 08 - xiaoyu
   type: vmess
   server: 87.86.210.15
   port: 11371
@@ -84,7 +77,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇷🇸 RS 09 - xiaoyu
+- name: 🇷🇸 RS 08 - xiaoyu
   type: vmess
   server: 87.86.210.17
   port: 1270
@@ -95,17 +88,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇷🇸 RS 10 - xiaoyu
+- name: 🇷🇸 RS 09 - xiaoyu
   type: vmess
-  server: 87.86.210.8
-  port: 1270
+  server: 87.86.210.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.86.210.8
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -120,7 +113,6 @@ proxy-groups:
   - 🇷🇸 RS 07 - xiaoyu
   - 🇷🇸 RS 08 - xiaoyu
   - 🇷🇸 RS 09 - xiaoyu
-  - 🇷🇸 RS 10 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -135,6 +127,5 @@ proxy-groups:
   - 🇷🇸 RS 07 - xiaoyu
   - 🇷🇸 RS 08 - xiaoyu
   - 🇷🇸 RS 09 - xiaoyu
-  - 🇷🇸 RS 10 - xiaoyu
 rules:
 - MATCH,PROXIES
