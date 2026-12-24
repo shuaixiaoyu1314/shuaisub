@@ -5,16 +5,9 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇿🇦 ZA 01 - xiaoyu
-  type: ss
-  server: 102.37.156.224
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-  udp: true
-- name: 🇿🇦 ZA 02 - xiaoyu
   type: vmess
-  server: 217.217.207.8
-  port: 1270
+  server: 217.217.207.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -22,6 +15,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇿🇦 ZA 02 - xiaoyu
+  type: ss
+  server: 102.37.156.224
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  udp: true
 - name: 🇿🇦 ZA 03 - xiaoyu
   type: vmess
   server: 217.217.207.8
@@ -32,8 +32,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇿🇦 ZA 04 - xiaoyu
+  type: vless
+  server: 139.84.242.103
+  port: 443
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: vlso5.1d.mom
+  network: ws
+  ws-opts:
+    path: /socks5=888:888
+    headers:
+      Host: vlso5.1d.mom
+- name: 🇿🇦 ZA 05 - xiaoyu
   type: vmess
   server: 217.217.207.15
   port: 11371
@@ -43,14 +57,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 217.217.207.15
-- name: 🇿🇦 ZA 05 - xiaoyu
-  type: ss
-  server: 217.217.207.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: None
 - name: 🇿🇦 ZA 06 - xiaoyu
   type: vmess
   server: 217.217.207.8
@@ -63,12 +70,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇿🇦 ZA 07 - xiaoyu
-  type: ss
-  server: 217.217.207.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 217.217.207.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇿🇦 ZA 08 - xiaoyu
   type: vmess
   server: 217.217.207.8
@@ -82,16 +93,27 @@ proxies:
   servername: ''
 - name: 🇿🇦 ZA 09 - xiaoyu
   type: vmess
-  server: 217.217.207.6
-  port: 11371
+  server: 217.217.207.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇿🇦 ZA 10 - xiaoyu
+  type: vmess
+  server: 217.217.207.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 217.217.207.17
+- name: 🇿🇦 ZA 11 - xiaoyu
   type: vmess
   server: 217.217.207.8
   port: 1270
@@ -102,17 +124,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇿🇦 ZA 11 - xiaoyu
-  type: vmess
-  server: 217.217.207.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 217.217.207.15
 - name: 🇿🇦 ZA 12 - xiaoyu
   type: vmess
   server: 217.217.207.8
@@ -123,29 +134,32 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇿🇦 ZA 13 - xiaoyu
-  type: vmess
-  server: 217.217.207.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 139.84.242.103
+  port: 443
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: vlso5.1d.mom
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vlso5.1d.mom
 - name: 🇿🇦 ZA 14 - xiaoyu
   type: vmess
-  server: 217.217.207.8
-  port: 1270
+  server: 217.217.207.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 217.217.207.15
 - name: 🇿🇦 ZA 15 - xiaoyu
   type: vmess
   server: 217.217.207.8
@@ -156,7 +170,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇿🇦 ZA 16 - xiaoyu
   type: vmess
   server: 217.217.207.17
@@ -168,6 +182,42 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 217.217.207.17
+- name: 🇿🇦 ZA 17 - xiaoyu
+  type: ss
+  server: 217.217.207.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇿🇦 ZA 18 - xiaoyu
+  type: ss
+  server: 217.217.207.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇿🇦 ZA 19 - xiaoyu
+  type: vmess
+  server: 217.217.207.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇿🇦 ZA 20 - xiaoyu
+  type: vmess
+  server: 217.217.207.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -189,6 +239,10 @@ proxy-groups:
   - 🇿🇦 ZA 14 - xiaoyu
   - 🇿🇦 ZA 15 - xiaoyu
   - 🇿🇦 ZA 16 - xiaoyu
+  - 🇿🇦 ZA 17 - xiaoyu
+  - 🇿🇦 ZA 18 - xiaoyu
+  - 🇿🇦 ZA 19 - xiaoyu
+  - 🇿🇦 ZA 20 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -210,5 +264,9 @@ proxy-groups:
   - 🇿🇦 ZA 14 - xiaoyu
   - 🇿🇦 ZA 15 - xiaoyu
   - 🇿🇦 ZA 16 - xiaoyu
+  - 🇿🇦 ZA 17 - xiaoyu
+  - 🇿🇦 ZA 18 - xiaoyu
+  - 🇿🇦 ZA 19 - xiaoyu
+  - 🇿🇦 ZA 20 - xiaoyu
 rules:
 - MATCH,PROXIES

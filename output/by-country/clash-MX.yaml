@@ -5,6 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇽 MX 01 - xiaoyu
+  type: ss
+  server: 151.242.20.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 02 - xiaoyu
+  type: ss
+  server: 151.242.20.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 03 - xiaoyu
   type: vmess
   server: 151.242.20.15
   port: 11371
@@ -14,8 +28,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇲🇽 MX 02 - xiaoyu
+  servername: None
+- name: 🇲🇽 MX 04 - xiaoyu
+  type: vmess
+  server: 151.242.20.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇲🇽 MX 05 - xiaoyu
   type: vmess
   server: 151.242.20.24
   port: 11371
@@ -26,7 +51,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇽 MX 03 - xiaoyu
+- name: 🇲🇽 MX 06 - xiaoyu
   type: vmess
   server: 151.242.20.33
   port: 11371
@@ -37,14 +62,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.242.20.33
-- name: 🇲🇽 MX 04 - xiaoyu
+- name: 🇲🇽 MX 07 - xiaoyu
   type: ss
   server: 151.242.20.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇲🇽 MX 05 - xiaoyu
+- name: 🇲🇽 MX 08 - xiaoyu
+  type: ss
+  server: 151.242.20.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 09 - xiaoyu
   type: vmess
   server: 151.242.20.15
   port: 11371
@@ -55,21 +87,87 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.242.20.15
-- name: 🇲🇽 MX 06 - xiaoyu
+- name: 🇲🇽 MX 10 - xiaoyu
+  type: vmess
+  server: 151.242.20.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇲🇽 MX 11 - xiaoyu
+  type: vmess
+  server: 151.242.20.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇲🇽 MX 12 - xiaoyu
+  type: ss
+  server: 151.242.20.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 13 - xiaoyu
+  type: vmess
+  server: 151.242.20.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇲🇽 MX 14 - xiaoyu
+  type: vmess
+  server: 151.242.20.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇲🇽 MX 15 - xiaoyu
+  type: vmess
+  server: 151.242.20.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇽 MX 16 - xiaoyu
+  type: vmess
+  server: 151.242.20.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇽 MX 17 - xiaoyu
   type: ss
   server: 151.242.20.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇲🇽 MX 07 - xiaoyu
-  type: ss
-  server: 151.242.20.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 08 - xiaoyu
+- name: 🇲🇽 MX 18 - xiaoyu
   type: vmess
   server: 151.242.20.24
   port: 11371
@@ -80,7 +178,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.242.20.24
-- name: 🇲🇽 MX 09 - xiaoyu
+- name: 🇲🇽 MX 19 - xiaoyu
   type: vmess
   server: 151.242.20.8
   port: 1270
@@ -91,7 +189,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.242.20.8
-- name: 🇲🇽 MX 10 - xiaoyu
+- name: 🇲🇽 MX 20 - xiaoyu
   type: vmess
   server: 151.242.20.8
   port: 1270
@@ -102,7 +200,40 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.242.20.8
-- name: 🇲🇽 MX 11 - xiaoyu
+- name: 🇲🇽 MX 21 - xiaoyu
+  type: vmess
+  server: 151.242.20.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇽 MX 22 - xiaoyu
+  type: vmess
+  server: 151.242.20.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.20.24
+- name: 🇲🇽 MX 23 - xiaoyu
+  type: vmess
+  server: 151.242.20.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.20.15
+- name: 🇲🇽 MX 24 - xiaoyu
   type: vmess
   server: 151.242.20.17
   port: 1270
@@ -112,22 +243,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.20.17
-- name: 🇲🇽 MX 12 - xiaoyu
-  type: ss
-  server: 151.242.20.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  servername: xmfhlpy.com
+- name: 🇲🇽 MX 25 - xiaoyu
+  type: vmess
+  server: 151.242.20.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇲🇽 MX 13 - xiaoyu
-  type: ss
-  server: 151.242.20.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 14 - xiaoyu
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇲🇽 MX 26 - xiaoyu
   type: vmess
   server: 151.242.20.33
   port: 11371
@@ -137,19 +265,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.20.33
-- name: 🇲🇽 MX 15 - xiaoyu
-  type: vmess
-  server: 151.242.20.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇲🇽 MX 16 - xiaoyu
+  servername: xmfhlpy.com
+- name: 🇲🇽 MX 27 - xiaoyu
   type: vmess
   server: 151.242.20.8
   port: 1270
@@ -160,68 +277,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.242.20.8
-- name: 🇲🇽 MX 17 - xiaoyu
-  type: vmess
-  server: 151.242.20.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇲🇽 MX 18 - xiaoyu
-  type: ss
-  server: 151.242.20.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 19 - xiaoyu
-  type: vmess
-  server: 151.242.20.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇲🇽 MX 20 - xiaoyu
-  type: vmess
-  server: 151.242.20.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.20.35
-- name: 🇲🇽 MX 21 - xiaoyu
-  type: vmess
-  server: 151.242.20.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.20.33
-- name: 🇲🇽 MX 22 - xiaoyu
-  type: vmess
-  server: 151.242.20.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -249,6 +304,11 @@ proxy-groups:
   - 🇲🇽 MX 20 - xiaoyu
   - 🇲🇽 MX 21 - xiaoyu
   - 🇲🇽 MX 22 - xiaoyu
+  - 🇲🇽 MX 23 - xiaoyu
+  - 🇲🇽 MX 24 - xiaoyu
+  - 🇲🇽 MX 25 - xiaoyu
+  - 🇲🇽 MX 26 - xiaoyu
+  - 🇲🇽 MX 27 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -276,5 +336,10 @@ proxy-groups:
   - 🇲🇽 MX 20 - xiaoyu
   - 🇲🇽 MX 21 - xiaoyu
   - 🇲🇽 MX 22 - xiaoyu
+  - 🇲🇽 MX 23 - xiaoyu
+  - 🇲🇽 MX 24 - xiaoyu
+  - 🇲🇽 MX 25 - xiaoyu
+  - 🇲🇽 MX 26 - xiaoyu
+  - 🇲🇽 MX 27 - xiaoyu
 rules:
 - MATCH,PROXIES
