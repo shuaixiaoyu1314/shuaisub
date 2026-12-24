@@ -6,28 +6,28 @@ log-level: info
 proxies:
 - name: 🇪🇪 EE 01 - xiaoyu
   type: ss
-  server: 158.173.197.9
+  server: 158.173.197.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇪🇪 EE 02 - xiaoyu
   type: ss
-  server: 5.253.176.70
+  server: leviko-ee6815.shopingggg.ir
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇪🇪 EE 03 - xiaoyu
   type: ss
-  server: 158.173.197.18
+  server: 158.173.197.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇪🇪 EE 04 - xiaoyu
   type: vmess
-  server: 158.173.197.17
+  server: 158.173.197.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -35,11 +35,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇪🇪 EE 05 - xiaoyu
   type: vmess
-  server: 158.173.197.6
-  port: 11371
+  server: 158.173.197.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -60,7 +60,7 @@ proxies:
   servername: ''
 - name: 🇪🇪 EE 07 - xiaoyu
   type: vmess
-  server: 158.173.197.15
+  server: 158.173.197.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -70,13 +70,29 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇪🇪 EE 08 - xiaoyu
-  type: ss
-  server: leviko-ee6815.shopingggg.ir
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 158.173.197.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇪🇪 EE 09 - xiaoyu
+  type: vless
+  server: 79.182.72.114
+  port: 443
+  uuid: 2fd63417-41cd-49a4-837f-19b897ac218f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 5hszw5Zq3YTt9rTkwP-5Qar08BHJvxukV_GwcgxLJm4
+  servername: 52ca57t.fi25.corvelin.icu
+  client-fingerprint: chrome
+- name: 🇪🇪 EE 10 - xiaoyu
   type: vmess
   server: 158.173.197.17
   port: 1270
@@ -87,7 +103,33 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇪🇪 EE 10 - xiaoyu
+- name: 🇪🇪 EE 11 - xiaoyu
+  type: ss
+  server: 5.253.176.70
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇪 EE 12 - xiaoyu
+  type: vless
+  server: 79.182.72.116
+  port: 443
+  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
+  servername: 4cbbbbt.nl28.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇪🇪 EE 13 - xiaoyu
+  type: ss
+  server: 158.173.197.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇪 EE 14 - xiaoyu
   type: vmess
   server: 158.173.197.8
   port: 1270
@@ -98,17 +140,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 158.173.197.8
-- name: 🇪🇪 EE 11 - xiaoyu
-  type: vmess
-  server: 158.173.197.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -125,6 +156,9 @@ proxy-groups:
   - 🇪🇪 EE 09 - xiaoyu
   - 🇪🇪 EE 10 - xiaoyu
   - 🇪🇪 EE 11 - xiaoyu
+  - 🇪🇪 EE 12 - xiaoyu
+  - 🇪🇪 EE 13 - xiaoyu
+  - 🇪🇪 EE 14 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -141,5 +175,8 @@ proxy-groups:
   - 🇪🇪 EE 09 - xiaoyu
   - 🇪🇪 EE 10 - xiaoyu
   - 🇪🇪 EE 11 - xiaoyu
+  - 🇪🇪 EE 12 - xiaoyu
+  - 🇪🇪 EE 13 - xiaoyu
+  - 🇪🇪 EE 14 - xiaoyu
 rules:
 - MATCH,PROXIES
