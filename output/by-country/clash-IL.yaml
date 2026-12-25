@@ -27,6 +27,17 @@ proxies:
   udp: true
 - name: 🇮🇱 IL 04 - xiaoyu
   type: vmess
+  server: 169.150.248.97
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇱 IL 05 - xiaoyu
+  type: vmess
   server: 79.176.255.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -35,18 +46,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 79.176.255.6
-- name: 🇮🇱 IL 05 - xiaoyu
-  type: vmess
-  server: 169.150.248.97
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇮🇱 IL 06 - xiaoyu
   type: ss
   server: 79.176.255.9
@@ -55,28 +55,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇱 IL 07 - xiaoyu
-  type: vmess
-  server: 79.176.255.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇮🇱 IL 08 - xiaoyu
-  type: vmess
+  type: ss
   server: 169.150.248.97
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇱 IL 09 - xiaoyu
+- name: 🇮🇱 IL 08 - xiaoyu
   type: vmess
   server: 79.176.255.15
   port: 11371
@@ -87,13 +72,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 79.176.255.15
-- name: 🇮🇱 IL 10 - xiaoyu
-  type: ss
+- name: 🇮🇱 IL 09 - xiaoyu
+  type: vmess
   server: 169.150.248.97
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇱 IL 10 - xiaoyu
+  type: vmess
+  server: 79.176.255.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
