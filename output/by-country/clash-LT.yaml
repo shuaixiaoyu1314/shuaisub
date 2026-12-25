@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇱🇹 LT 01 - xiaoyu
   type: vmess
-  server: 87.86.208.15
-  port: 11371
+  server: 87.86.208.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -16,34 +16,30 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇹 LT 02 - xiaoyu
-  type: vmess
-  server: 87.86.208.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇹 LT 03 - xiaoyu
-  type: vmess
-  server: 87.86.208.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇹 LT 04 - xiaoyu
   type: ss
   server: 87.86.208.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇱🇹 LT 03 - xiaoyu
+  type: ss
+  server: 87.86.208.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇱🇹 LT 04 - xiaoyu
+  type: vmess
+  server: 87.86.208.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇱🇹 LT 05 - xiaoyu
   type: vmess
   server: 87.86.208.15
@@ -54,7 +50,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇱🇹 LT 06 - xiaoyu
   type: vmess
   server: 87.86.208.15
@@ -67,19 +63,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇹 LT 07 - xiaoyu
-  type: vless
-  server: 5.199.173.195
-  port: 443
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  type: vmess
+  server: 87.86.208.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v4-77j.pages.dev
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: v4-77j.pages.dev
+  servername: xmfhlpy.com
 - name: 🇱🇹 LT 08 - xiaoyu
   type: vmess
   server: 87.86.208.15
@@ -93,31 +86,6 @@ proxies:
   servername: ''
 - name: 🇱🇹 LT 09 - xiaoyu
   type: vmess
-  server: 87.86.208.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.86.208.8
-- name: 🇱🇹 LT 10 - xiaoyu
-  type: vless
-  server: 5.199.173.195
-  port: 443
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v4-77j.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: v4-77j.pages.dev
-- name: 🇱🇹 LT 11 - xiaoyu
-  type: vmess
   server: 87.86.208.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -127,9 +95,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇱🇹 LT 10 - xiaoyu
+  type: vmess
+  server: 87.86.208.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.86.208.6
+- name: 🇱🇹 LT 11 - xiaoyu
+  type: vmess
+  server: 87.86.208.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.86.208.6
 - name: 🇱🇹 LT 12 - xiaoyu
   type: vmess
-  server: 87.86.208.15
+  server: 87.86.208.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -139,13 +129,28 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇹 LT 13 - xiaoyu
-  type: ss
-  server: 87.86.208.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 87.86.208.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇱🇹 LT 14 - xiaoyu
+  type: vmess
+  server: 87.86.208.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇹 LT 15 - xiaoyu
   type: vmess
   server: 87.86.208.8
   port: 1270
@@ -156,42 +161,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇹 LT 15 - xiaoyu
-  type: vless
-  server: 45.88.183.55
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-  servername: bdc5a0t.lt3.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇱🇹 LT 16 - xiaoyu
-  type: vless
-  server: bdc5a0t.lt4.h1clayd.click
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-  servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇱🇹 LT 17 - xiaoyu
-  type: vless
-  server: 45.88.183.55
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-  servername: bdc5a0t.lt3.h1clayd.click
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -212,8 +181,6 @@ proxy-groups:
   - 🇱🇹 LT 13 - xiaoyu
   - 🇱🇹 LT 14 - xiaoyu
   - 🇱🇹 LT 15 - xiaoyu
-  - 🇱🇹 LT 16 - xiaoyu
-  - 🇱🇹 LT 17 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -234,7 +201,5 @@ proxy-groups:
   - 🇱🇹 LT 13 - xiaoyu
   - 🇱🇹 LT 14 - xiaoyu
   - 🇱🇹 LT 15 - xiaoyu
-  - 🇱🇹 LT 16 - xiaoyu
-  - 🇱🇹 LT 17 - xiaoyu
 rules:
 - MATCH,PROXIES
