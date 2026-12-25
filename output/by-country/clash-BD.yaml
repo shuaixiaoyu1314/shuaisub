@@ -5,8 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇩 BD 01 - xiaoyu
+  type: ss
+  server: 155.117.215.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇩 BD 02 - xiaoyu
   type: vmess
-  server: 155.117.215.17
+  server: 155.117.215.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,22 +21,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇧🇩 BD 02 - xiaoyu
-  type: vmess
-  server: 155.117.215.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 155.117.215.15
+  servername: ''
 - name: 🇧🇩 BD 03 - xiaoyu
+  type: ss
+  server: 155.117.215.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇩 BD 04 - xiaoyu
   type: vmess
-  server: 155.117.215.15
-  port: 11371
+  server: 155.117.215.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -37,17 +40,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇧🇩 BD 04 - xiaoyu
-  type: vmess
-  server: 155.117.215.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇧🇩 BD 05 - xiaoyu
   type: vmess
   server: 155.117.215.8
@@ -58,62 +50,30 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇧🇩 BD 06 - xiaoyu
-  type: ss
-  server: 155.117.215.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 155.117.215.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 155.117.215.15
 - name: 🇧🇩 BD 07 - xiaoyu
-  type: ss
-  server: 155.117.215.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 155.117.215.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇧🇩 BD 08 - xiaoyu
-  type: vmess
-  server: 155.117.215.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 09 - xiaoyu
-  type: vmess
-  server: 155.117.215.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 10 - xiaoyu
-  type: ss
-  server: 155.117.215.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇩 BD 11 - xiaoyu
-  type: vmess
-  server: 155.117.215.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 12 - xiaoyu
   type: vmess
   server: 155.117.215.8
   port: 1270
@@ -124,10 +84,54 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇧🇩 BD 13 - xiaoyu
+- name: 🇧🇩 BD 09 - xiaoyu
   type: vmess
   server: 155.117.215.15
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇩 BD 10 - xiaoyu
+  type: vmess
+  server: 155.117.215.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇩 BD 11 - xiaoyu
+  type: vmess
+  server: 155.117.215.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇧🇩 BD 12 - xiaoyu
+  type: vmess
+  server: 155.117.215.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇩 BD 13 - xiaoyu
+  type: vmess
+  server: 155.117.215.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -136,16 +140,12 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇧🇩 BD 14 - xiaoyu
-  type: vmess
-  server: 155.117.215.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 155.117.215.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇧🇩 BD 15 - xiaoyu
   type: vmess
   server: 155.117.215.8
@@ -159,7 +159,7 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 16 - xiaoyu
   type: vmess
-  server: 155.117.215.8
+  server: 155.117.215.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -169,17 +169,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇧🇩 BD 17 - xiaoyu
-  type: vless
-  server: 43.165.5.26
-  port: 8443
-  uuid: 745ea82b-6b0b-4e43-9647-1e395cfe7b52
+  type: vmess
+  server: 155.117.215.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: PazJ-i3AKotXVHr9rXwoh2Yb6oBUNED5AlVJi7ZwuGA
-  servername: www.microsoft.com
-  client-fingerprint: ''
+  servername: ''
 - name: 🇧🇩 BD 18 - xiaoyu
   type: vmess
   server: 155.117.215.15
@@ -193,17 +192,6 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 19 - xiaoyu
   type: vmess
-  server: 155.117.215.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇧🇩 BD 20 - xiaoyu
-  type: vmess
   server: 155.117.215.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -213,10 +201,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇧🇩 BD 20 - xiaoyu
+  type: vmess
+  server: 155.117.215.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇧🇩 BD 21 - xiaoyu
   type: vmess
-  server: 155.117.215.8
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -234,8 +233,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 155.117.215.15
 - name: 🇧🇩 BD 23 - xiaoyu
+  type: vmess
+  server: 155.117.215.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇩 BD 24 - xiaoyu
   type: vmess
   server: 155.117.215.8
   port: 1270
@@ -274,6 +284,7 @@ proxy-groups:
   - 🇧🇩 BD 21 - xiaoyu
   - 🇧🇩 BD 22 - xiaoyu
   - 🇧🇩 BD 23 - xiaoyu
+  - 🇧🇩 BD 24 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -302,5 +313,6 @@ proxy-groups:
   - 🇧🇩 BD 21 - xiaoyu
   - 🇧🇩 BD 22 - xiaoyu
   - 🇧🇩 BD 23 - xiaoyu
+  - 🇧🇩 BD 24 - xiaoyu
 rules:
 - MATCH,PROXIES
