@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇵🇪 PE 01 - xiaoyu
   type: vmess
-  server: 82.47.13.15
-  port: 11371
+  server: 82.47.13.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -17,8 +17,8 @@ proxies:
   servername: ''
 - name: 🇵🇪 PE 02 - xiaoyu
   type: vmess
-  server: 82.47.13.15
-  port: 11371
+  server: 82.47.13.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -28,47 +28,29 @@ proxies:
   servername: ''
 - name: 🇵🇪 PE 03 - xiaoyu
   type: ss
-  server: 79.127.176.65
+  server: 82.47.13.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇵🇪 PE 04 - xiaoyu
+  type: vmess
+  server: 82.47.13.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇪 PE 05 - xiaoyu
   type: ss
   server: 82.47.13.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇵🇪 PE 05 - xiaoyu
-  type: vmess
-  server: 82.47.13.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇪 PE 06 - xiaoyu
-  type: ss
-  server: 82.47.13.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇪 PE 07 - xiaoyu
-  type: vmess
-  server: 82.47.13.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -79,8 +61,6 @@ proxy-groups:
   - 🇵🇪 PE 03 - xiaoyu
   - 🇵🇪 PE 04 - xiaoyu
   - 🇵🇪 PE 05 - xiaoyu
-  - 🇵🇪 PE 06 - xiaoyu
-  - 🇵🇪 PE 07 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -91,7 +71,5 @@ proxy-groups:
   - 🇵🇪 PE 03 - xiaoyu
   - 🇵🇪 PE 04 - xiaoyu
   - 🇵🇪 PE 05 - xiaoyu
-  - 🇵🇪 PE 06 - xiaoyu
-  - 🇵🇪 PE 07 - xiaoyu
 rules:
 - MATCH,PROXIES

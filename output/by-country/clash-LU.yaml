@@ -5,12 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇺 LU 01 - xiaoyu
-  type: ss
-  server: 158.173.198.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 158.173.198.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇱🇺 LU 02 - xiaoyu
   type: vmess
   server: 158.173.198.6
@@ -24,6 +28,17 @@ proxies:
   servername: ''
 - name: 🇱🇺 LU 03 - xiaoyu
   type: vmess
+  server: 158.173.198.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.173.198.6
+- name: 🇱🇺 LU 04 - xiaoyu
+  type: vmess
   server: 158.173.198.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -33,39 +48,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇺 LU 04 - xiaoyu
-  type: vmess
-  server: 158.173.198.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇱🇺 LU 05 - xiaoyu
-  type: vmess
-  server: 158.173.198.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 104.19.151.219
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 - name: 🇱🇺 LU 06 - xiaoyu
   type: vmess
-  server: 158.173.198.6
-  port: 11371
+  server: 158.173.198.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇱🇺 LU 07 - xiaoyu
   type: vmess
   server: 158.173.198.6
@@ -76,21 +83,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇱🇺 LU 08 - xiaoyu
-  type: vless
-  server: 172.67.159.162
-  port: 443
-  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  type: vmess
+  server: 158.173.198.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: abibas.nl.eu.org
-  network: ws
-  ws-opts:
-    path: /l33tLhx0SFASG4l9FERJ1g
-    headers:
-      Host: abibas.nl.eu.org
+  servername: xmfhlpy.com
 - name: 🇱🇺 LU 09 - xiaoyu
   type: vmess
   server: 158.173.198.6
@@ -101,18 +105,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.173.198.6
-- name: 🇱🇺 LU 10 - xiaoyu
-  type: vmess
-  server: 158.173.198.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
+- name: 🇱🇺 LU 10 - xiaoyu
+  type: ss
+  server: 158.173.198.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇱🇺 LU 11 - xiaoyu
   type: vmess
   server: 158.173.198.6
@@ -123,11 +123,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 158.173.198.6
 - name: 🇱🇺 LU 12 - xiaoyu
   type: vmess
-  server: 158.173.198.17
-  port: 1270
+  server: 158.173.198.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -137,8 +137,8 @@ proxies:
   servername: ''
 - name: 🇱🇺 LU 13 - xiaoyu
   type: vmess
-  server: 158.173.198.17
-  port: 1270
+  server: 158.173.198.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -147,47 +147,36 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇱🇺 LU 14 - xiaoyu
+  type: vmess
+  server: 158.173.198.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇺 LU 15 - xiaoyu
+  type: vmess
+  server: 158.173.198.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇺 LU 16 - xiaoyu
   type: ss
   server: 158.173.198.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇱🇺 LU 15 - xiaoyu
-  type: vmess
-  server: 158.173.198.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.173.198.15
-- name: 🇱🇺 LU 16 - xiaoyu
-  type: vmess
-  server: 158.173.198.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇱🇺 LU 17 - xiaoyu
   type: vmess
-  server: 158.173.198.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇺 LU 18 - xiaoyu
-  type: vmess
   server: 158.173.198.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -197,9 +186,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇺 LU 19 - xiaoyu
+- name: 🇱🇺 LU 18 - xiaoyu
   type: vmess
-  server: 158.173.198.8
+  server: 158.173.198.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -231,7 +220,6 @@ proxy-groups:
   - 🇱🇺 LU 16 - xiaoyu
   - 🇱🇺 LU 17 - xiaoyu
   - 🇱🇺 LU 18 - xiaoyu
-  - 🇱🇺 LU 19 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -255,6 +243,5 @@ proxy-groups:
   - 🇱🇺 LU 16 - xiaoyu
   - 🇱🇺 LU 17 - xiaoyu
   - 🇱🇺 LU 18 - xiaoyu
-  - 🇱🇺 LU 19 - xiaoyu
 rules:
 - MATCH,PROXIES

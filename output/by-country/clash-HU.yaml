@@ -28,7 +28,7 @@ proxies:
   servername: ''
 - name: 🇭🇺 HU 03 - xiaoyu
   type: vmess
-  server: 212.11.29.35
+  server: 87.229.35.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -50,7 +50,7 @@ proxies:
   servername: ''
 - name: 🇭🇺 HU 05 - xiaoyu
   type: vmess
-  server: 87.229.35.8
+  server: 212.11.29.35
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -61,7 +61,7 @@ proxies:
   servername: ''
 - name: 🇭🇺 HU 06 - xiaoyu
   type: vmess
-  server: 212.11.29.35
+  server: 87.229.35.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -69,7 +69,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 87.229.35.17
 - name: 🇭🇺 HU 07 - xiaoyu
   type: vmess
   server: 212.11.29.35
@@ -83,7 +83,7 @@ proxies:
   servername: ''
 - name: 🇭🇺 HU 08 - xiaoyu
   type: vmess
-  server: 87.229.35.17
+  server: 212.11.29.35
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -91,10 +91,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.229.35.17
+  servername: ''
 - name: 🇭🇺 HU 09 - xiaoyu
   type: vmess
-  server: 87.229.35.8
+  server: 212.11.29.35
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -125,28 +125,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇭🇺 HU 12 - xiaoyu
-  type: vmess
-  server: 212.11.29.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇺 HU 13 - xiaoyu
-  type: vmess
-  server: 212.11.29.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -163,8 +141,6 @@ proxy-groups:
   - 🇭🇺 HU 09 - xiaoyu
   - 🇭🇺 HU 10 - xiaoyu
   - 🇭🇺 HU 11 - xiaoyu
-  - 🇭🇺 HU 12 - xiaoyu
-  - 🇭🇺 HU 13 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -181,7 +157,5 @@ proxy-groups:
   - 🇭🇺 HU 09 - xiaoyu
   - 🇭🇺 HU 10 - xiaoyu
   - 🇭🇺 HU 11 - xiaoyu
-  - 🇭🇺 HU 12 - xiaoyu
-  - 🇭🇺 HU 13 - xiaoyu
 rules:
 - MATCH,PROXIES

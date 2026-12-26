@@ -5,27 +5,99 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaoyu
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=
+  type: vless
+  server: www.hcaptcha.com
+  port: 80
+  uuid: 33ad0b97-01c5-48b0-8530-440b90e756aa
   udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ZSwEHuFy9lC7zgDp?ed=2560
+    headers:
+      Host: worker3.faniw6556.workers.dev
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaoyu
+  type: vless
+  server: www.hcaptcha.com
+  port: 80
+  uuid: 33ad0b97-01c5-48b0-8530-440b90e756aa
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ZSwEHuFy9lC7zgDp
+    headers:
+      Host: worker3.faniw6556.workers.dev
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaoyu
   type: ss
   server: 130.49.189.158
   port: 43558
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaoyu
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaoyu
+  type: vless
+  server: 45.15.179.54
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+  servername: bdc5a0t.lt4.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaoyu
+  type: vless
+  server: 194.26.229.207
+  port: 2200
+  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /v1
+    headers:
+      Host: rzd.ru
+- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaoyu
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaoyu
+  type: vless
+  server: 188.114.98.5
+  port: 443
+  uuid: c3647117-baf4-4072-a872-fc762fc24ec9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cdn-edge-2fba99-gw.eng-ops-7084b7.workers.dev
+  network: ws
+  ws-opts:
+    path: /9ea36182644d0f1f?ed=2560
+    headers:
+      Host: cdn-edge-2fba99-gw.eng-ops-7084b7.workers.dev
+- name: 🇷🇺 俄罗斯 (Russia) 08 - xiaoyu
   type: ss
   server: 130.49.189.158
   port: 43558
   cipher: chacha20-ietf-poly1305
   password: eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o=
   udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaoyu
+- name: 🇷🇺 俄罗斯 (Russia) 09 - xiaoyu
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: 0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 10 - xiaoyu
   type: vless
   server: xinnusvpn.duckdns.org
   port: 8443
@@ -39,7 +111,67 @@ proxies:
     path: /wsnl
     headers:
       Host: xinnusvpn.duckdns.org
-- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaoyu
+- name: 🇷🇺 俄罗斯 (Russia) 11 - xiaoyu
+  type: vless
+  server: www.hcaptcha.com
+  port: 80
+  uuid: 33ad0b97-01c5-48b0-8530-440b90e756aa
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: worker3.faniw6556.workers.dev
+- name: 🇷🇺 俄罗斯 (Russia) 12 - xiaoyu
+  type: vless
+  server: cdn.playremote.stream
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cdn.playremote.stream
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.playremote.stream
+- name: 🇷🇺 俄罗斯 (Russia) 13 - xiaoyu
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 14 - xiaoyu
+  type: vless
+  server: www.hcaptcha.com
+  port: 80
+  uuid: 33ad0b97-01c5-48b0-8530-440b90e756aa
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ZSwEHuFy9lC7zgDp?ed=2560
+    headers:
+      Host: worker3.faniw6556.workers.dev
+- name: 🇷🇺 俄罗斯 (Russia) 15 - xiaoyu
+  type: vless
+  server: 194.26.229.207
+  port: 2200
+  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /v1
+    headers:
+      Host: rzd.ru
+- name: 🇷🇺 俄罗斯 (Russia) 16 - xiaoyu
   type: vless
   server: 194.26.229.207
   port: 2200
@@ -52,115 +184,21 @@ proxies:
     path: /v1
     headers:
       Host: 194.26.229.207
-- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaoyu
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaoyu
-  type: vless
-  server: cdn.playremote.stream
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cdn.playremote.stream
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.playremote.stream
-- name: 🇷🇺 俄罗斯 (Russia) 08 - xiaoyu
-  type: vless
-  server: 95.81.123.150
-  port: 8443
-  uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
-  servername: make-academy.ru
-  client-fingerprint: random
-- name: 🇷🇺 俄罗斯 (Russia) 09 - xiaoyu
-  type: vless
-  server: 194.26.229.207
-  port: 2200
-  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /v1
-    headers:
-      Host: rzd.ru
-- name: 🇷🇺 俄罗斯 (Russia) 10 - xiaoyu
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 11 - xiaoyu
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 12 - xiaoyu
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk=
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 13 - xiaoyu
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: 0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw=
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 14 - xiaoyu
-  type: vless
-  server: 194.26.229.207
-  port: 2200
-  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /v1
-    headers:
-      Host: rzd.ru
-- name: 🇷🇺 俄罗斯 (Russia) 15 - xiaoyu
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 16 - xiaoyu
-  type: vless
-  server: cdn.playremote.stream
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cdn.playremote.stream
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.playremote.stream
 - name: 🇷🇺 俄罗斯 (Russia) 17 - xiaoyu
+  type: vless
+  server: cdn.playremote.stream
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cdn.playremote.stream
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.playremote.stream
+- name: 🇷🇺 俄罗斯 (Russia) 18 - xiaoyu
   type: vless
   server: cdn.dobrotogether.fun
   port: 443
@@ -174,19 +212,40 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 18 - xiaoyu
+- name: 🇷🇺 俄罗斯 (Russia) 19 - xiaoyu
   type: vless
-  server: 95.81.123.150
+  server: xinnusvpn.duckdns.org
   port: 8443
-  uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xinnusvpn.duckdns.org
+  network: ws
+  ws-opts:
+    path: /wsnl
+    headers:
+      Host: xinnusvpn.duckdns.org
+- name: 🇷🇺 俄罗斯 (Russia) 20 - xiaoyu
+  type: vless
+  server: 45.15.179.54
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
-  servername: make-academy.ru
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+  servername: bdc5a0t.lt4.h1clayd.click
   client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 19 - xiaoyu
+- name: 🇷🇺 俄罗斯 (Russia) 21 - xiaoyu
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 22 - xiaoyu
   type: vless
   server: 91.215.42.128
   port: 443
@@ -200,7 +259,86 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 20 - xiaoyu
+- name: 🇷🇺 俄罗斯 (Russia) 23 - xiaoyu
+  type: vless
+  server: www.hcaptcha.com
+  port: 80
+  uuid: 33ad0b97-01c5-48b0-8530-440b90e756aa
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ZSwEHuFy9lC7zgDp?ed=2560
+    headers:
+      Host: worker3.faniw6556.workers.dev
+- name: 🇷🇺 俄罗斯 (Russia) 24 - xiaoyu
+  type: vless
+  server: 45.15.179.54
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+  servername: bdc5a0t.lt4.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 25 - xiaoyu
+  type: vless
+  server: 104.18.79.242
+  port: 443
+  uuid: bb2a729c-6185-4170-8769-6f5b9f64d5b8
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cloud-sync-3d1512-gw.maziarkish.workers.dev
+  network: ws
+  ws-opts:
+    path: /11290579a72cdb4e
+    headers:
+      Host: cloud-sync-3d1512-gw.maziarkish.workers.dev
+- name: 🇷🇺 俄罗斯 (Russia) 26 - xiaoyu
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 27 - xiaoyu
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 28 - xiaoyu
+  type: vless
+  server: 91.215.42.128
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cdn.dobrotogether.fun
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
+- name: 🇷🇺 俄罗斯 (Russia) 29 - xiaoyu
+  type: vless
+  server: zde96.tcpdoor.net
+  port: 443
+  uuid: e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: AFcLwlXQXNEtUjWokaNw6AKTXoWdXjbmTw71Yay3phw
+  servername: otto.de
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 30 - xiaoyu
   type: vless
   server: cdn.dobrotogether.fun
   port: 443
@@ -214,7 +352,26 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 21 - xiaoyu
+- name: 🇷🇺 俄罗斯 (Russia) 31 - xiaoyu
+  type: vless
+  server: 45.15.179.54
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+  servername: bdc5a0t.lt4.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 32 - xiaoyu
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 33 - xiaoyu
   type: vless
   server: xinnusvpn.duckdns.org
   port: 8443
@@ -254,6 +411,18 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 19 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 20 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 21 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 22 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 23 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 24 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 25 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 26 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 27 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 28 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 29 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 30 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 31 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 32 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 33 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -280,5 +449,17 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 19 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 20 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 21 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 22 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 23 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 24 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 25 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 26 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 27 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 28 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 29 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 30 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 31 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 32 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 33 - xiaoyu
 rules:
 - MATCH,PROXIES
