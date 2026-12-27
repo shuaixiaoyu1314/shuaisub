@@ -6,6 +6,17 @@ log-level: info
 proxies:
 - name: 🇨🇴 CO 01 - xiaoyu
   type: vmess
+  server: 78.105.114.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇴 CO 02 - xiaoyu
+  type: vmess
   server: 78.105.114.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,17 +26,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 78.105.114.8
-- name: 🇨🇴 CO 02 - xiaoyu
-  type: vmess
-  server: 78.105.114.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇨🇴 CO 03 - xiaoyu
   type: vmess
   server: 78.105.114.15
@@ -38,6 +38,24 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇨🇴 CO 04 - xiaoyu
+  type: ss
+  server: 78.105.114.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇴 CO 05 - xiaoyu
+  type: vmess
+  server: 78.105.114.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 78.105.114.8
+- name: 🇨🇴 CO 06 - xiaoyu
   type: vmess
   server: 78.105.114.15
   port: 11371
@@ -48,20 +66,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇴 CO 05 - xiaoyu
-  type: ss
-  server: 78.105.114.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇴 CO 06 - xiaoyu
-  type: ss
-  server: 78.105.114.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇨🇴 CO 07 - xiaoyu
   type: vmess
   server: 78.105.114.15
@@ -72,7 +76,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇨🇴 CO 08 - xiaoyu
   type: vmess
   server: 78.105.114.15
@@ -107,6 +111,13 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇨🇴 CO 11 - xiaoyu
+  type: ss
+  server: 78.105.114.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇴 CO 12 - xiaoyu
   type: vmess
   server: 78.105.114.15
   port: 11371
@@ -117,17 +128,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇴 CO 12 - xiaoyu
-  type: vmess
-  server: 78.105.114.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 78.105.114.8
 proxy-groups:
 - name: PROXIES
   type: select
