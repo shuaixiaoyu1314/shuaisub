@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: /?
+  servername: ''
 - name: 🇷🇴 RO 02 - xiaoyu
   type: vmess
   server: 172.111.130.8
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: /?telegram---planb_net---planb_net---planb_net---planb_net
+  servername: ''
 - name: 🇷🇴 RO 03 - xiaoyu
   type: vmess
   server: 172.111.130.8
@@ -38,12 +38,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇷🇴 RO 04 - xiaoyu
-  type: ss
-  server: 149.102.239.195
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 172.111.130.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: /?
 - name: 🇷🇴 RO 05 - xiaoyu
   type: vmess
   server: 172.111.130.8
@@ -57,19 +61,19 @@ proxies:
   servername: ''
 - name: 🇷🇴 RO 06 - xiaoyu
   type: vmess
-  server: 172.111.130.6
-  port: 11371
+  server: 172.111.130.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: /?telegram---planb_net---planb_net---planb_net---planb_net
 - name: 🇷🇴 RO 07 - xiaoyu
   type: vmess
-  server: 172.111.130.8
-  port: 1270
+  server: 172.111.130.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -89,20 +93,24 @@ proxies:
   skip-cert-verify: true
   servername: 172.111.130.15
 - name: 🇷🇴 RO 09 - xiaoyu
-  type: vless
-  server: 146.19.213.60
-  port: 443
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  type: vmess
+  server: 172.111.130.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v6-95o.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: v6-95o.pages.dev
+  servername: 172.111.130.15
 - name: 🇷🇴 RO 10 - xiaoyu
+  type: ss
+  server: 172.111.130.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇷🇴 RO 11 - xiaoyu
   type: vmess
   server: 172.111.130.8
   port: 1270
@@ -113,7 +121,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇷🇴 RO 11 - xiaoyu
+- name: 🇷🇴 RO 12 - xiaoyu
   type: vmess
   server: 172.111.130.6
   port: 11371
@@ -124,20 +132,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇷🇴 RO 12 - xiaoyu
-  type: vmess
-  server: 172.111.130.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇷🇴 RO 13 - xiaoyu
   type: ss
-  server: 172.111.130.9
+  server: 149.102.239.195
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -153,17 +150,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇷🇴 RO 15 - xiaoyu
-  type: vmess
-  server: 172.111.130.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 172.111.130.15
 proxy-groups:
 - name: PROXIES
   type: select
@@ -183,7 +169,6 @@ proxy-groups:
   - 🇷🇴 RO 12 - xiaoyu
   - 🇷🇴 RO 13 - xiaoyu
   - 🇷🇴 RO 14 - xiaoyu
-  - 🇷🇴 RO 15 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -203,6 +188,5 @@ proxy-groups:
   - 🇷🇴 RO 12 - xiaoyu
   - 🇷🇴 RO 13 - xiaoyu
   - 🇷🇴 RO 14 - xiaoyu
-  - 🇷🇴 RO 15 - xiaoyu
 rules:
 - MATCH,PROXIES

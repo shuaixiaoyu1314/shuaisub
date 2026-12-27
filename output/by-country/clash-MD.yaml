@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇩 MD 01 - xiaoyu
+  type: ss
+  server: 158.173.196.73
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇩 MD 02 - xiaoyu
   type: vmess
   server: 158.173.196.72
   port: 1270
@@ -15,13 +22,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇩 MD 02 - xiaoyu
-  type: ss
-  server: 158.173.196.82
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇲🇩 MD 03 - xiaoyu
   type: vmess
   server: 158.173.196.72
@@ -32,14 +32,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 158.173.196.72
 - name: 🇲🇩 MD 04 - xiaoyu
-  type: ss
-  server: 158.173.196.73
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 158.173.196.70
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇲🇩 MD 05 - xiaoyu
   type: vmess
   server: 158.173.196.72
@@ -53,7 +57,7 @@ proxies:
   servername: ''
 - name: 🇲🇩 MD 06 - xiaoyu
   type: vmess
-  server: 158.173.196.72
+  server: 158.173.196.81
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -63,13 +67,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇲🇩 MD 07 - xiaoyu
-  type: ss
-  server: 158.173.196.73
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇩 MD 08 - xiaoyu
   type: vmess
   server: 158.173.196.72
   port: 1270
@@ -79,21 +76,29 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.173.196.72
-- name: 🇲🇩 MD 09 - xiaoyu
-  type: vless
-  server: 194.180.191.200
-  port: 443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  servername: ''
+- name: 🇲🇩 MD 08 - xiaoyu
+  type: vmess
+  server: 158.173.196.79
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v2n5.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /doujin/channels/cb
-    headers:
-      Host: v2n5.11676767.xyz
+  servername: ''
+- name: 🇲🇩 MD 09 - xiaoyu
+  type: vmess
+  server: 158.173.196.72
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇲🇩 MD 10 - xiaoyu
   type: vmess
   server: 158.173.196.72
@@ -104,7 +109,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇲🇩 MD 11 - xiaoyu
   type: vmess
   server: 158.173.196.79
@@ -128,16 +133,12 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇲🇩 MD 13 - xiaoyu
-  type: vmess
-  server: 158.173.196.70
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 158.173.196.82
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇲🇩 MD 14 - xiaoyu
   type: vmess
   server: 158.173.196.72
@@ -162,7 +163,7 @@ proxies:
   servername: ''
 - name: 🇲🇩 MD 16 - xiaoyu
   type: vmess
-  server: 158.173.196.81
+  server: 158.173.196.72
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -172,16 +173,12 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇲🇩 MD 17 - xiaoyu
-  type: vmess
-  server: 158.173.196.72
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 158.173.196.73
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇲🇩 MD 18 - xiaoyu
   type: vmess
   server: 158.173.196.72
@@ -192,22 +189,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.173.196.72
+  servername: ''
 - name: 🇲🇩 MD 19 - xiaoyu
   type: vmess
   server: 158.173.196.72
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇲🇩 MD 20 - xiaoyu
-  type: vmess
-  server: 158.173.196.79
-  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -239,7 +225,6 @@ proxy-groups:
   - 🇲🇩 MD 17 - xiaoyu
   - 🇲🇩 MD 18 - xiaoyu
   - 🇲🇩 MD 19 - xiaoyu
-  - 🇲🇩 MD 20 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -264,6 +249,5 @@ proxy-groups:
   - 🇲🇩 MD 17 - xiaoyu
   - 🇲🇩 MD 18 - xiaoyu
   - 🇲🇩 MD 19 - xiaoyu
-  - 🇲🇩 MD 20 - xiaoyu
 rules:
 - MATCH,PROXIES
