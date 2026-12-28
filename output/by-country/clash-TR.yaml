@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
+  type: ss
+  server: 168.222.66.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
   type: vmess
   server: 168.222.66.17
   port: 1270
@@ -14,11 +21,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 168.222.66.17
-- name: 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
+  servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
   type: vmess
-  server: 168.222.66.15
-  port: 11371
+  server: 168.222.66.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -26,7 +33,32 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
+- name: 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
+  type: vless
+  server: 203.202.232.110
+  port: 443
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: vlso5.1d.mom
+  network: ws
+  ws-opts:
+    path: /socks5=888:888@hkip.1d.mom:1080
+    headers:
+      Host: vlso5.1d.mom
+- name: 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
+  type: vmess
+  server: 168.222.66.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 06 - xiaoyu
   type: vmess
   server: 168.222.66.15
   port: 11371
@@ -37,57 +69,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
-  type: vmess
-  server: 168.222.66.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
-  type: vmess
-  server: 168.222.66.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 168.222.66.15
-- name: 🇹🇷 土耳其 (Turkey) 06 - xiaoyu
-  type: vmess
-  server: 168.222.66.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 07 - xiaoyu
+  type: vmess
+  server: 168.222.66.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 08 - xiaoyu
   type: ss
-  server: 168.222.66.9
+  server: 168.222.66.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇹🇷 土耳其 (Turkey) 08 - xiaoyu
-  type: vmess
-  server: 168.222.66.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 09 - xiaoyu
   type: vmess
   server: 168.222.66.15
@@ -101,8 +100,8 @@ proxies:
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 10 - xiaoyu
   type: vmess
-  server: 168.222.66.15
-  port: 11371
+  server: 168.222.66.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -112,8 +111,8 @@ proxies:
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 11 - xiaoyu
   type: vmess
-  server: 168.222.66.15
-  port: 11371
+  server: 168.222.66.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -131,11 +130,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 168.222.66.15
+  servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 13 - xiaoyu
   type: vmess
-  server: 168.222.66.17
-  port: 1270
+  server: 168.222.66.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -156,8 +155,8 @@ proxies:
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 15 - xiaoyu
   type: vmess
-  server: 168.222.66.15
-  port: 11371
+  server: 168.222.66.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -166,13 +165,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 16 - xiaoyu
-  type: ss
-  server: 168.222.66.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇷 土耳其 (Turkey) 17 - xiaoyu
   type: vmess
   server: 168.222.66.15
   port: 11371
@@ -183,28 +175,35 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 17 - xiaoyu
+  type: ss
+  server: 168.222.66.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇹🇷 土耳其 (Turkey) 18 - xiaoyu
   type: vmess
-  server: 168.222.66.17
-  port: 1270
+  server: 168.222.66.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 168.222.66.15
 - name: 🇹🇷 土耳其 (Turkey) 19 - xiaoyu
   type: vmess
-  server: 168.222.66.17
-  port: 1270
+  server: 168.222.66.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 168.222.66.15
 - name: 🇹🇷 土耳其 (Turkey) 20 - xiaoyu
   type: vmess
   server: 168.222.66.15
@@ -228,12 +227,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 22 - xiaoyu
-  type: ss
-  server: 168.222.66.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 168.222.66.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 23 - xiaoyu
   type: vmess
   server: 168.222.66.17
@@ -256,6 +259,42 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 25 - xiaoyu
+  type: vmess
+  server: 168.222.66.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 26 - xiaoyu
+  type: vmess
+  server: 168.222.66.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 27 - xiaoyu
+  type: vless
+  server: 203.202.232.110
+  port: 443
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: vlso5.1d.mom
+  network: ws
+  ws-opts:
+    path: /socks5=888:888@hkip.1d.mom:1080
+    headers:
+      Host: vlso5.1d.mom
 proxy-groups:
 - name: PROXIES
   type: select
@@ -285,6 +324,9 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 22 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 23 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 24 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 25 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 26 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 27 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -314,5 +356,8 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 22 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 23 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 24 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 25 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 26 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 27 - xiaoyu
 rules:
 - MATCH,PROXIES
