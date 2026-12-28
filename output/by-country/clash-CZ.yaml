@@ -5,24 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 CZ 01 - xiaoyu
-  type: ss
-  server: 152.233.16.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇿 CZ 02 - xiaoyu
-  type: vmess
-  server: 91.146.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 91.146.124.8
-- name: 🇨🇿 CZ 03 - xiaoyu
   type: vless
   server: arubcheck2.footballfantasyforum.com
   port: 8443
@@ -31,18 +13,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: arubcheck2.footballfantasyforum.com
-- name: 🇨🇿 CZ 04 - xiaoyu
-  type: vmess
-  server: 91.146.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 91.146.124.8
-- name: 🇨🇿 CZ 05 - xiaoyu
+- name: 🇨🇿 CZ 02 - xiaoyu
   type: vless
   server: 81.2.237.88
   port: 8443
@@ -51,23 +22,61 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: arubcheck2.footballfantasyforum.com
-- name: 🇨🇿 CZ 06 - xiaoyu
-  type: ss
-  server: 91.146.124.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇿 CZ 03 - xiaoyu
+  type: vmess
+  server: 91.146.124.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇨🇿 CZ 07 - xiaoyu
+  tls: true
+  skip-cert-verify: true
+  servername: 91.146.124.8
+- name: 🇨🇿 CZ 04 - xiaoyu
+  type: vless
+  server: arubcheck2.footballfantasyforum.com
+  port: 8443
+  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: arubcheck2.footballfantasyforum.com
+- name: 🇨🇿 CZ 05 - xiaoyu
+  type: vmess
+  server: 91.146.124.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 91.146.124.8
+- name: 🇨🇿 CZ 06 - xiaoyu
   type: ss
   server: 152.233.16.130
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇨🇿 CZ 07 - xiaoyu
+  type: ss
+  server: 91.146.124.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇨🇿 CZ 08 - xiaoyu
+  type: ss
+  server: 152.233.16.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇿 CZ 09 - xiaoyu
   type: vless
-  server: arubcheck2.footballfantasyforum.com
+  server: 81.2.237.88
   port: 8443
   uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
   udp: true
@@ -87,6 +96,7 @@ proxy-groups:
   - 🇨🇿 CZ 06 - xiaoyu
   - 🇨🇿 CZ 07 - xiaoyu
   - 🇨🇿 CZ 08 - xiaoyu
+  - 🇨🇿 CZ 09 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -100,5 +110,6 @@ proxy-groups:
   - 🇨🇿 CZ 06 - xiaoyu
   - 🇨🇿 CZ 07 - xiaoyu
   - 🇨🇿 CZ 08 - xiaoyu
+  - 🇨🇿 CZ 09 - xiaoyu
 rules:
 - MATCH,PROXIES

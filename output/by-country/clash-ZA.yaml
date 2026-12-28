@@ -16,20 +16,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇿🇦 ZA 02 - xiaoyu
-  type: vless
-  server: 139.84.242.103
-  port: 443
-  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: vlso5.1d.mom
-  network: ws
-  ws-opts:
-    path: /socks5=888:888
-    headers:
-      Host: vlso5.1d.mom
-- name: 🇿🇦 ZA 03 - xiaoyu
   type: vmess
   server: 217.217.207.8
   port: 1270
@@ -39,28 +25,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 217.217.207.8
-- name: 🇿🇦 ZA 04 - xiaoyu
-  type: ss
-  server: 217.217.207.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇿🇦 ZA 05 - xiaoyu
-  type: vless
-  server: platform115.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /platform115
-    headers:
-      Host: platform115.halalkhor.info
-- name: 🇿🇦 ZA 06 - xiaoyu
+  servername: ''
+- name: 🇿🇦 ZA 03 - xiaoyu
   type: vmess
   server: 217.217.207.6
   port: 11371
@@ -71,7 +37,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇿🇦 ZA 07 - xiaoyu
+- name: 🇿🇦 ZA 04 - xiaoyu
   type: vmess
   server: 217.217.207.8
   port: 1270
@@ -82,34 +48,49 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇿🇦 ZA 05 - xiaoyu
+  type: ss
+  server: 102.37.156.224
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  udp: true
+- name: 🇿🇦 ZA 06 - xiaoyu
+  type: vmess
+  server: 217.217.207.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇿🇦 ZA 07 - xiaoyu
+  type: ss
+  server: 217.217.207.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇿🇦 ZA 08 - xiaoyu
-  type: vless
-  server: 139.84.242.103
-  port: 443
-  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  type: ss
+  server: 217.217.207.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: vlso5.1d.mom
-  network: ws
-  ws-opts:
-    path: /socks5=888:888@hkip.1d.mom:1080
-    headers:
-      Host: vlso5.1d.mom
 - name: 🇿🇦 ZA 09 - xiaoyu
-  type: vless
-  server: 139.84.242.103
-  port: 443
-  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  type: vmess
+  server: 217.217.207.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: vlso5.1d.mom
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vlso5.1d.mom
+  servername: 217.217.207.15
 - name: 🇿🇦 ZA 10 - xiaoyu
   type: vmess
   server: 217.217.207.8
@@ -131,40 +112,40 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 217.217.207.8
 - name: 🇿🇦 ZA 12 - xiaoyu
-  type: vless
-  server: platform118.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
+  type: vmess
+  server: 217.217.207.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /platform118
-    headers:
-      Host: platform118.halalkhor.info
+  servername: 217.217.207.17
 - name: 🇿🇦 ZA 13 - xiaoyu
-  type: ss
-  server: 102.37.156.224
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
+  type: vmess
+  server: 217.217.207.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇿🇦 ZA 14 - xiaoyu
-  type: vless
-  server: platform113.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /platform113
-    headers:
-      Host: platform113.halalkhor.info
+  servername: ''
+- name: 🇿🇦 ZA 14 - xiaoyu
+  type: vmess
+  server: 217.217.207.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇿🇦 ZA 15 - xiaoyu
   type: vmess
   server: 217.217.207.17
@@ -177,41 +158,6 @@ proxies:
   skip-cert-verify: true
   servername: 217.217.207.17
 - name: 🇿🇦 ZA 16 - xiaoyu
-  type: vless
-  server: platform117.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /platform117
-    headers:
-      Host: platform117.golnamakcert.top
-- name: 🇿🇦 ZA 17 - xiaoyu
-  type: vmess
-  server: 217.217.207.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 217.217.207.17
-- name: 🇿🇦 ZA 18 - xiaoyu
-  type: vmess
-  server: 217.217.207.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 217.217.207.15
-- name: 🇿🇦 ZA 19 - xiaoyu
   type: vmess
   server: 217.217.207.8
   port: 1270
@@ -222,18 +168,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇿🇦 ZA 20 - xiaoyu
-  type: vmess
-  server: 217.217.207.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇿🇦 ZA 21 - xiaoyu
+- name: 🇿🇦 ZA 17 - xiaoyu
   type: vmess
   server: 217.217.207.8
   port: 1270
@@ -244,28 +179,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 217.217.207.8
-- name: 🇿🇦 ZA 22 - xiaoyu
-  type: vmess
-  server: 217.217.207.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇿🇦 ZA 23 - xiaoyu
-  type: vmess
-  server: 217.217.207.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -288,12 +201,6 @@ proxy-groups:
   - 🇿🇦 ZA 15 - xiaoyu
   - 🇿🇦 ZA 16 - xiaoyu
   - 🇿🇦 ZA 17 - xiaoyu
-  - 🇿🇦 ZA 18 - xiaoyu
-  - 🇿🇦 ZA 19 - xiaoyu
-  - 🇿🇦 ZA 20 - xiaoyu
-  - 🇿🇦 ZA 21 - xiaoyu
-  - 🇿🇦 ZA 22 - xiaoyu
-  - 🇿🇦 ZA 23 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -316,11 +223,5 @@ proxy-groups:
   - 🇿🇦 ZA 15 - xiaoyu
   - 🇿🇦 ZA 16 - xiaoyu
   - 🇿🇦 ZA 17 - xiaoyu
-  - 🇿🇦 ZA 18 - xiaoyu
-  - 🇿🇦 ZA 19 - xiaoyu
-  - 🇿🇦 ZA 20 - xiaoyu
-  - 🇿🇦 ZA 21 - xiaoyu
-  - 🇿🇦 ZA 22 - xiaoyu
-  - 🇿🇦 ZA 23 - xiaoyu
 rules:
 - MATCH,PROXIES
