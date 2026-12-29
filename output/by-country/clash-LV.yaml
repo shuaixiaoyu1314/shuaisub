@@ -6,23 +6,16 @@ log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - xiaoyu
   type: vmess
-  server: 87.82.206.17
-  port: 1270
+  server: 87.82.206.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 87.82.206.6
 - name: 🇱🇻 LV 02 - xiaoyu
-  type: ss
-  server: 87.82.206.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇱🇻 LV 03 - xiaoyu
   type: vmess
   server: 87.82.206.15
   port: 11371
@@ -32,19 +25,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 04 - xiaoyu
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 05 - xiaoyu
+  servername: xmfhlpy.com
+- name: 🇱🇻 LV 03 - xiaoyu
   type: vmess
   server: 87.82.206.17
   port: 1270
@@ -55,227 +37,43 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 87.82.206.17
+- name: 🇱🇻 LV 04 - xiaoyu
+  type: vless
+  server: lv.bloody-vpn.fun
+  port: 443
+  uuid: 2ac8e704-85c5-4253-9a49-669fa5a102f7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: lv.bloody-vpn.fun
+  network: ws
+  ws-opts:
+    path: /vpn
+    headers:
+      Host: lv.bloody-vpn.fun
+- name: 🇱🇻 LV 05 - xiaoyu
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.15
 - name: 🇱🇻 LV 06 - xiaoyu
   type: vmess
-  server: 87.82.206.15
-  port: 11371
+  server: 87.82.206.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 87.82.206.8
 - name: 🇱🇻 LV 07 - xiaoyu
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 08 - xiaoyu
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 09 - xiaoyu
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇻 LV 10 - xiaoyu
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 11 - xiaoyu
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 12 - xiaoyu
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 13 - xiaoyu
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇻 LV 14 - xiaoyu
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇻 LV 15 - xiaoyu
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇻 LV 16 - xiaoyu
-  type: vmess
-  server: 87.82.206.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.8
-- name: 🇱🇻 LV 17 - xiaoyu
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 18 - xiaoyu
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 19 - xiaoyu
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇻 LV 20 - xiaoyu
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 21 - xiaoyu
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 22 - xiaoyu
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 23 - xiaoyu
-  type: vmess
-  server: 87.82.206.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.8
-- name: 🇱🇻 LV 24 - xiaoyu
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇻 LV 25 - xiaoyu
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 26 - xiaoyu
   type: vmess
   server: 87.82.206.6
   port: 11371
@@ -286,6 +84,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 87.82.206.6
+- name: 🇱🇻 LV 08 - xiaoyu
+  type: ss
+  server: 87.82.206.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -299,24 +104,6 @@ proxy-groups:
   - 🇱🇻 LV 06 - xiaoyu
   - 🇱🇻 LV 07 - xiaoyu
   - 🇱🇻 LV 08 - xiaoyu
-  - 🇱🇻 LV 09 - xiaoyu
-  - 🇱🇻 LV 10 - xiaoyu
-  - 🇱🇻 LV 11 - xiaoyu
-  - 🇱🇻 LV 12 - xiaoyu
-  - 🇱🇻 LV 13 - xiaoyu
-  - 🇱🇻 LV 14 - xiaoyu
-  - 🇱🇻 LV 15 - xiaoyu
-  - 🇱🇻 LV 16 - xiaoyu
-  - 🇱🇻 LV 17 - xiaoyu
-  - 🇱🇻 LV 18 - xiaoyu
-  - 🇱🇻 LV 19 - xiaoyu
-  - 🇱🇻 LV 20 - xiaoyu
-  - 🇱🇻 LV 21 - xiaoyu
-  - 🇱🇻 LV 22 - xiaoyu
-  - 🇱🇻 LV 23 - xiaoyu
-  - 🇱🇻 LV 24 - xiaoyu
-  - 🇱🇻 LV 25 - xiaoyu
-  - 🇱🇻 LV 26 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -330,23 +117,5 @@ proxy-groups:
   - 🇱🇻 LV 06 - xiaoyu
   - 🇱🇻 LV 07 - xiaoyu
   - 🇱🇻 LV 08 - xiaoyu
-  - 🇱🇻 LV 09 - xiaoyu
-  - 🇱🇻 LV 10 - xiaoyu
-  - 🇱🇻 LV 11 - xiaoyu
-  - 🇱🇻 LV 12 - xiaoyu
-  - 🇱🇻 LV 13 - xiaoyu
-  - 🇱🇻 LV 14 - xiaoyu
-  - 🇱🇻 LV 15 - xiaoyu
-  - 🇱🇻 LV 16 - xiaoyu
-  - 🇱🇻 LV 17 - xiaoyu
-  - 🇱🇻 LV 18 - xiaoyu
-  - 🇱🇻 LV 19 - xiaoyu
-  - 🇱🇻 LV 20 - xiaoyu
-  - 🇱🇻 LV 21 - xiaoyu
-  - 🇱🇻 LV 22 - xiaoyu
-  - 🇱🇻 LV 23 - xiaoyu
-  - 🇱🇻 LV 24 - xiaoyu
-  - 🇱🇻 LV 25 - xiaoyu
-  - 🇱🇻 LV 26 - xiaoyu
 rules:
 - MATCH,PROXIES

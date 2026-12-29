@@ -6,19 +6,12 @@ log-level: info
 proxies:
 - name: 🇦🇷 AR 01 - xiaoyu
   type: ss
-  server: 149.22.83.129
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇷 AR 02 - xiaoyu
-  type: ss
   server: 89.40.166.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇷 AR 03 - xiaoyu
+- name: 🇦🇷 AR 02 - xiaoyu
   type: vmess
   server: 89.40.166.6
   port: 11371
@@ -29,9 +22,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 89.40.166.6
+- name: 🇦🇷 AR 03 - xiaoyu
+  type: ss
+  server: 149.22.83.129
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇦🇷 AR 04 - xiaoyu
   type: ss
-  server: 89.40.166.9
+  server: 89.40.166.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -46,14 +46,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 89.40.166.6
-- name: 🇦🇷 AR 06 - xiaoyu
-  type: ss
-  server: 89.40.166.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -64,7 +57,6 @@ proxy-groups:
   - 🇦🇷 AR 03 - xiaoyu
   - 🇦🇷 AR 04 - xiaoyu
   - 🇦🇷 AR 05 - xiaoyu
-  - 🇦🇷 AR 06 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -75,6 +67,5 @@ proxy-groups:
   - 🇦🇷 AR 03 - xiaoyu
   - 🇦🇷 AR 04 - xiaoyu
   - 🇦🇷 AR 05 - xiaoyu
-  - 🇦🇷 AR 06 - xiaoyu
 rules:
 - MATCH,PROXIES
