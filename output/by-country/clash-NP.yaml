@@ -16,13 +16,6 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇳🇵 NP 02 - xiaoyu
-  type: ss
-  server: 147.136.86.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇵 NP 03 - xiaoyu
   type: vmess
   server: 147.136.86.6
   port: 11371
@@ -33,10 +26,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇳🇵 NP 03 - xiaoyu
+  type: ss
+  server: 147.136.86.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇳🇵 NP 04 - xiaoyu
   type: vmess
-  server: 147.136.86.6
-  port: 11371
+  server: 147.136.86.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -46,17 +46,6 @@ proxies:
   servername: ''
 - name: 🇳🇵 NP 05 - xiaoyu
   type: vmess
-  server: 147.136.86.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇳🇵 NP 06 - xiaoyu
-  type: vmess
   server: 147.136.86.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -65,18 +54,25 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 07 - xiaoyu
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 06 - xiaoyu
   type: ss
   server: 147.136.86.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇳🇵 NP 07 - xiaoyu
+  type: ss
+  server: 147.136.86.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇳🇵 NP 08 - xiaoyu
   type: vmess
-  server: 147.136.86.8
-  port: 1270
+  server: 147.136.86.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -108,18 +104,44 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇳🇵 NP 11 - xiaoyu
   type: ss
-  server: 147.136.86.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇵 NP 12 - xiaoyu
-  type: ss
   server: 147.136.86.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇳🇵 NP 12 - xiaoyu
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 13 - xiaoyu
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 14 - xiaoyu
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -137,6 +159,8 @@ proxy-groups:
   - 🇳🇵 NP 10 - xiaoyu
   - 🇳🇵 NP 11 - xiaoyu
   - 🇳🇵 NP 12 - xiaoyu
+  - 🇳🇵 NP 13 - xiaoyu
+  - 🇳🇵 NP 14 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -154,5 +178,7 @@ proxy-groups:
   - 🇳🇵 NP 10 - xiaoyu
   - 🇳🇵 NP 11 - xiaoyu
   - 🇳🇵 NP 12 - xiaoyu
+  - 🇳🇵 NP 13 - xiaoyu
+  - 🇳🇵 NP 14 - xiaoyu
 rules:
 - MATCH,PROXIES
