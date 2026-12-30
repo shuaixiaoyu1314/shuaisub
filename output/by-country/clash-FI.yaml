@@ -5,6 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - xiaoyu
+  type: vless
+  server: s.vnexjet.ir
+  port: 9443
+  uuid: VnexVpn
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: s.vnexjet.ir
+- name: 🇫🇮 FI 02 - xiaoyu
+  type: vmess
+  server: 107.149.35.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 107.149.35.17
+- name: 🇫🇮 FI 03 - xiaoyu
   type: vmess
   server: 107.149.35.6
   port: 11371
@@ -15,26 +35,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇮 FI 02 - xiaoyu
-  type: vless
-  server: s.vnexjet.ir
-  port: 9443
-  uuid: VnexVpn
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: s.vnexjet.ir
-- name: 🇫🇮 FI 03 - xiaoyu
-  type: vmess
-  server: 107.149.35.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: 🇫🇮 FI 04 - xiaoyu
   type: ss
   server: 213.176.92.148
@@ -43,55 +43,13 @@ proxies:
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
   udp: true
 - name: 🇫🇮 FI 05 - xiaoyu
-  type: vmess
-  server: 107.149.35.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇮 FI 06 - xiaoyu
-  type: vmess
-  server: 107.149.35.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇮 FI 07 - xiaoyu
   type: ss
-  server: 213.176.92.148
-  port: 40647
+  server: 107.149.35.9
+  port: 19999
   cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇮 FI 08 - xiaoyu
-  type: vless
-  server: f-input-1.kryvento.ir
-  port: 443
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: f-output-1.kryvento.ir
-- name: 🇫🇮 FI 09 - xiaoyu
-  type: vmess
-  server: 107.149.35.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇮 FI 10 - xiaoyu
+- name: 🇫🇮 FI 06 - xiaoyu
   type: vmess
   server: 107.149.35.17
   port: 1270
@@ -102,16 +60,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇫🇮 FI 11 - xiaoyu
-  type: vless
-  server: s.vnexjet.ir
-  port: 9443
-  uuid: VnexVpn
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: s.vnexjet.ir
-- name: 🇫🇮 FI 12 - xiaoyu
+- name: 🇫🇮 FI 07 - xiaoyu
   type: vless
   server: 66.151.34.234
   port: 443
@@ -123,6 +72,53 @@ proxies:
     public-key: 4eQItUpygXb5-K6w56pQXpYshFZs8TPSsSZhT_AA3VY
   servername: 5post-gate.x5.ru
   client-fingerprint: chrome
+- name: 🇫🇮 FI 08 - xiaoyu
+  type: vmess
+  server: 107.149.35.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇮 FI 09 - xiaoyu
+  type: ss
+  server: 107.149.35.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇮 FI 10 - xiaoyu
+  type: vmess
+  server: 107.149.35.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇮 FI 11 - xiaoyu
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
+- name: 🇫🇮 FI 12 - xiaoyu
+  type: vmess
+  server: 107.149.35.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
