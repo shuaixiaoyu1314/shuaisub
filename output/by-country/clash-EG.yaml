@@ -5,12 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇬 EG 01 - xiaoyu
-  type: ss
-  server: 87.83.235.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 87.83.235.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇪🇬 EG 02 - xiaoyu
   type: vmess
   server: 87.83.235.8
@@ -24,8 +28,8 @@ proxies:
   servername: ''
 - name: 🇪🇬 EG 03 - xiaoyu
   type: vmess
-  server: 87.83.235.6
-  port: 11371
+  server: 87.83.235.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -35,6 +39,17 @@ proxies:
   servername: ''
 - name: 🇪🇬 EG 04 - xiaoyu
   type: vmess
+  server: 87.83.235.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇪🇬 EG 05 - xiaoyu
+  type: vmess
   server: 87.83.235.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -43,14 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇪🇬 EG 05 - xiaoyu
-  type: ss
-  server: 87.83.235.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: ''
 - name: 🇪🇬 EG 06 - xiaoyu
   type: vmess
   server: 87.83.235.17
@@ -61,7 +69,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 87.83.235.17
 - name: 🇪🇬 EG 07 - xiaoyu
   type: vmess
   server: 87.83.235.15
@@ -74,6 +82,13 @@ proxies:
   skip-cert-verify: true
   servername: None
 - name: 🇪🇬 EG 08 - xiaoyu
+  type: ss
+  server: 87.83.235.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇬 EG 09 - xiaoyu
   type: vmess
   server: 87.83.235.15
   port: 11371
@@ -84,17 +99,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇪🇬 EG 09 - xiaoyu
-  type: vmess
-  server: 87.83.235.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇪🇬 EG 10 - xiaoyu
   type: vmess
   server: 87.83.235.17
@@ -105,18 +109,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.83.235.17
+  servername: None
 - name: 🇪🇬 EG 11 - xiaoyu
-  type: vmess
-  server: 87.83.235.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 87.83.235.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
