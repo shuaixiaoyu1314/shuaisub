@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 UA 01 - xiaoyu
+  type: ss
+  server: 178.93.231.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 02 - xiaoyu
   type: vmess
   server: 178.93.231.6
   port: 11371
@@ -14,14 +21,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.93.231.6
-- name: 🇺🇦 UA 02 - xiaoyu
-  type: ss
-  server: 178.93.231.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: None
 - name: 🇺🇦 UA 03 - xiaoyu
   type: vmess
   server: 178.93.231.8
@@ -32,33 +32,43 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇺🇦 UA 04 - xiaoyu
+  type: ss
+  server: 143.244.46.241
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 05 - xiaoyu
+  type: ss
+  server: 194.15.115.25
+  port: 8444
+  cipher: chacha20-ietf-poly1305
+  password: tunnel-ghugfds
+  udp: true
+- name: 🇺🇦 UA 06 - xiaoyu
   type: ss
   server: 178.94.237.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇦 UA 05 - xiaoyu
-  type: vmess
-  server: 178.93.231.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇺🇦 UA 07 - xiaoyu
+  type: ss
+  server: 178.93.231.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇺🇦 UA 06 - xiaoyu
+- name: 🇺🇦 UA 08 - xiaoyu
   type: ss
   server: 178.93.231.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇦 UA 07 - xiaoyu
+- name: 🇺🇦 UA 09 - xiaoyu
   type: vmess
   server: 178.93.231.8
   port: 1270
@@ -69,28 +79,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 178.93.231.8
-- name: 🇺🇦 UA 08 - xiaoyu
-  type: vmess
-  server: 178.94.237.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇺🇦 UA 09 - xiaoyu
-  type: ss
-  server: 178.93.231.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇺🇦 UA 10 - xiaoyu
   type: vmess
-  server: 178.93.231.6
-  port: 11371
+  server: 178.93.231.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -99,34 +91,17 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇺🇦 UA 11 - xiaoyu
-  type: ss
-  server: 194.15.115.25
-  port: 8444
-  cipher: chacha20-ietf-poly1305
-  password: tunnel-ghugfds
+  type: vmess
+  server: 178.93.231.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.93.231.8
 - name: 🇺🇦 UA 12 - xiaoyu
-  type: ss
-  server: 143.244.46.241
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇦 UA 13 - xiaoyu
-  type: ss
-  server: 178.93.231.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇦 UA 14 - xiaoyu
-  type: ss
-  server: 178.93.231.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇦 UA 15 - xiaoyu
   type: vmess
   server: 178.93.231.6
   port: 11371
@@ -137,9 +112,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 178.93.231.6
-- name: 🇺🇦 UA 16 - xiaoyu
+- name: 🇺🇦 UA 13 - xiaoyu
+  type: ss
+  server: 178.93.231.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 14 - xiaoyu
   type: vmess
-  server: 178.94.237.6
+  server: 178.93.231.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -147,8 +129,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: 178.93.231.6
+- name: 🇺🇦 UA 15 - xiaoyu
+  type: vmess
+  server: 178.94.237.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: None
-- name: 🇺🇦 UA 17 - xiaoyu
+- name: 🇺🇦 UA 16 - xiaoyu
   type: vmess
   server: 178.93.231.6
   port: 11371
@@ -159,6 +152,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇺🇦 UA 17 - xiaoyu
+  type: vmess
+  server: 178.93.231.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.93.231.8
 - name: 🇺🇦 UA 18 - xiaoyu
   type: vmess
   server: 178.93.231.6
@@ -172,17 +176,6 @@ proxies:
   servername: 178.93.231.6
 - name: 🇺🇦 UA 19 - xiaoyu
   type: vmess
-  server: 178.94.237.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇺🇦 UA 20 - xiaoyu
-  type: vmess
   server: 178.94.237.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -192,38 +185,38 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇺🇦 UA 20 - xiaoyu
+  type: vmess
+  server: 178.93.231.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.93.231.8
 - name: 🇺🇦 UA 21 - xiaoyu
+  type: vmess
+  server: 178.93.231.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇺🇦 UA 22 - xiaoyu
   type: ss
-  server: 178.94.237.9
+  server: 178.93.231.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇦 UA 22 - xiaoyu
-  type: vmess
-  server: 178.93.231.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.93.231.8
 - name: 🇺🇦 UA 23 - xiaoyu
   type: vmess
-  server: 178.93.231.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.93.231.8
-- name: 🇺🇦 UA 24 - xiaoyu
-  type: vmess
-  server: 178.93.231.8
+  server: 178.94.237.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -232,38 +225,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇺🇦 UA 25 - xiaoyu
+- name: 🇺🇦 UA 24 - xiaoyu
   type: ss
   server: 178.93.231.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇦 UA 26 - xiaoyu
-  type: vmess
-  server: 178.93.231.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.93.231.8
-- name: 🇺🇦 UA 27 - xiaoyu
-  type: vless
-  server: 91.196.163.185
-  port: 443
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: uk1.connectsuite.org
-  network: ws
-  ws-opts:
-    path: /cdn-cgi/ws
-    headers:
-      Host: uk1.connectsuite.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -293,9 +261,6 @@ proxy-groups:
   - 🇺🇦 UA 22 - xiaoyu
   - 🇺🇦 UA 23 - xiaoyu
   - 🇺🇦 UA 24 - xiaoyu
-  - 🇺🇦 UA 25 - xiaoyu
-  - 🇺🇦 UA 26 - xiaoyu
-  - 🇺🇦 UA 27 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -325,8 +290,5 @@ proxy-groups:
   - 🇺🇦 UA 22 - xiaoyu
   - 🇺🇦 UA 23 - xiaoyu
   - 🇺🇦 UA 24 - xiaoyu
-  - 🇺🇦 UA 25 - xiaoyu
-  - 🇺🇦 UA 26 - xiaoyu
-  - 🇺🇦 UA 27 - xiaoyu
 rules:
 - MATCH,PROXIES

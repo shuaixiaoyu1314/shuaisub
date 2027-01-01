@@ -5,16 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇭 PH 01 - xiaoyu
-  type: ss
-  server: 217.119.143.11
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇭 PH 02 - xiaoyu
   type: vmess
   server: 217.119.143.10
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇭 PH 02 - xiaoyu
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -45,19 +49,15 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇵🇭 PH 05 - xiaoyu
-  type: vmess
-  server: 217.119.143.10
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 217.119.143.20
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇵🇭 PH 06 - xiaoyu
   type: vmess
-  server: 217.119.143.8
+  server: 217.119.143.17
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -67,6 +67,13 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇵🇭 PH 07 - xiaoyu
+  type: ss
+  server: 217.119.143.11
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇭 PH 08 - xiaoyu
   type: vmess
   server: 217.119.143.10
   port: 1270
@@ -76,25 +83,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇵🇭 PH 08 - xiaoyu
+  servername: ''
+- name: 🇵🇭 PH 09 - xiaoyu
   type: ss
   server: 217.119.143.20
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇵🇭 PH 09 - xiaoyu
-  type: vmess
-  server: 217.119.143.8
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇵🇭 PH 10 - xiaoyu
   type: vmess
   server: 217.119.143.10
@@ -105,7 +101,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇵🇭 PH 11 - xiaoyu
   type: ss
   server: 217.119.143.11
@@ -125,13 +121,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇵🇭 PH 13 - xiaoyu
-  type: ss
-  server: 217.119.143.11
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇭 PH 14 - xiaoyu
   type: vmess
   server: 217.119.143.8
   port: 11371
@@ -141,8 +130,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇵🇭 PH 15 - xiaoyu
+  servername: 217.119.143.8
+- name: 🇵🇭 PH 14 - xiaoyu
   type: vmess
   server: 217.119.143.10
   port: 1270
@@ -152,25 +141,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇵🇭 PH 16 - xiaoyu
-  type: vmess
-  server: 217.119.143.17
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇭 PH 17 - xiaoyu
-  type: ss
-  server: 217.119.143.20
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -190,9 +161,6 @@ proxy-groups:
   - 🇵🇭 PH 12 - xiaoyu
   - 🇵🇭 PH 13 - xiaoyu
   - 🇵🇭 PH 14 - xiaoyu
-  - 🇵🇭 PH 15 - xiaoyu
-  - 🇵🇭 PH 16 - xiaoyu
-  - 🇵🇭 PH 17 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -212,8 +180,5 @@ proxy-groups:
   - 🇵🇭 PH 12 - xiaoyu
   - 🇵🇭 PH 13 - xiaoyu
   - 🇵🇭 PH 14 - xiaoyu
-  - 🇵🇭 PH 15 - xiaoyu
-  - 🇵🇭 PH 16 - xiaoyu
-  - 🇵🇭 PH 17 - xiaoyu
 rules:
 - MATCH,PROXIES
