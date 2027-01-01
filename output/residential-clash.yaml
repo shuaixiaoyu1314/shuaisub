@@ -19,19 +19,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaoyu
-  type: vless
-  server: 202.85.53.7
-  port: 48826
-  uuid: c190fa36-269d-4de8-9a34-79125242f061
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /?ed
-    headers:
-      Host: 202.85.53.7
-- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaoyu
   type: vmess
   server: 103.225.22.54
   port: 56780
@@ -46,7 +33,7 @@ proxies:
     path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
     headers:
       Host: www.bing.com
-- name: 🇫🇷 法国 (France) 05 (家宽) - xiaoyu
+- name: 🇫🇷 法国 (France) 04 (家宽) - xiaoyu
   type: vless
   server: 185.126.66.96
   port: 24450
@@ -60,6 +47,19 @@ proxies:
     path: /region-2
     headers:
       Host: 84-38-184-32.sslip.io
+- name: 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaoyu
+  type: vless
+  server: 202.85.53.7
+  port: 48826
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: 202.85.53.7
 - name: 🇻🇳 VN 06 (家宽) - xiaoyu
   type: ss
   server: 171.244.3.121
@@ -75,8 +75,8 @@ proxy-groups:
   - 🇱🇺 LU 01 (家宽) - xiaoyu
   - 🇻🇳 VN 02 (家宽) - xiaoyu
   - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaoyu
-  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaoyu
-  - 🇫🇷 法国 (France) 05 (家宽) - xiaoyu
+  - 🇫🇷 法国 (France) 04 (家宽) - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaoyu
   - 🇻🇳 VN 06 (家宽) - xiaoyu
 - name: AUTO
   type: url-test
@@ -86,8 +86,8 @@ proxy-groups:
   - 🇱🇺 LU 01 (家宽) - xiaoyu
   - 🇻🇳 VN 02 (家宽) - xiaoyu
   - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaoyu
-  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaoyu
-  - 🇫🇷 法国 (France) 05 (家宽) - xiaoyu
+  - 🇫🇷 法国 (France) 04 (家宽) - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaoyu
   - 🇻🇳 VN 06 (家宽) - xiaoyu
 rules:
 - MATCH,PROXIES

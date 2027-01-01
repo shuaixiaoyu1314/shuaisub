@@ -5,6 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 TH 01 - xiaoyu
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /yay
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 TH 02 - xiaoyu
   type: vmess
   server: 82.110.49.15
   port: 11371
@@ -15,24 +28,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 02 - xiaoyu
+- name: 🇹🇭 TH 03 - xiaoyu
   type: vmess
-  server: 82.110.49.17
-  port: 1270
+  server: 82.110.49.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇭 TH 03 - xiaoyu
-  type: ss
-  server: 82.110.49.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: ''
 - name: 🇹🇭 TH 04 - xiaoyu
   type: vmess
   server: 82.110.49.17
@@ -43,8 +49,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.110.49.17
+  servername: xmfhlpy.com
 - name: 🇹🇭 TH 05 - xiaoyu
+  type: ss
+  server: 82.110.49.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇭 TH 06 - xiaoyu
   type: vmess
   server: 82.110.49.17
   port: 1270
@@ -55,20 +68,22 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇹🇭 TH 06 - xiaoyu
-  type: vmess
-  server: 82.110.49.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇹🇭 TH 07 - xiaoyu
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /yay
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 TH 08 - xiaoyu
   type: vmess
-  server: 82.110.49.15
+  server: 82.110.49.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -76,8 +91,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 08 - xiaoyu
+  servername: 82.110.49.6
+- name: 🇹🇭 TH 09 - xiaoyu
   type: vmess
   server: 8.213.195.38
   port: 31674
@@ -92,20 +107,9 @@ proxies:
     path: /111
     headers:
       Host: 8.213.195.38
-- name: 🇹🇭 TH 09 - xiaoyu
-  type: vmess
-  server: 82.110.49.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: 🇹🇭 TH 10 - xiaoyu
   type: vmess
-  server: 82.110.49.6
+  server: 82.110.49.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -113,7 +117,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.110.49.6
+  servername: ''
 - name: 🇹🇭 TH 11 - xiaoyu
   type: ss
   server: 82.110.49.18
@@ -122,6 +126,17 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇹🇭 TH 12 - xiaoyu
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇭 TH 13 - xiaoyu
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -134,6 +149,17 @@ proxies:
     path: /yay
     headers:
       Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 TH 14 - xiaoyu
+  type: vmess
+  server: 82.110.49.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -151,6 +177,8 @@ proxy-groups:
   - 🇹🇭 TH 10 - xiaoyu
   - 🇹🇭 TH 11 - xiaoyu
   - 🇹🇭 TH 12 - xiaoyu
+  - 🇹🇭 TH 13 - xiaoyu
+  - 🇹🇭 TH 14 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -168,5 +196,7 @@ proxy-groups:
   - 🇹🇭 TH 10 - xiaoyu
   - 🇹🇭 TH 11 - xiaoyu
   - 🇹🇭 TH 12 - xiaoyu
+  - 🇹🇭 TH 13 - xiaoyu
+  - 🇹🇭 TH 14 - xiaoyu
 rules:
 - MATCH,PROXIES
