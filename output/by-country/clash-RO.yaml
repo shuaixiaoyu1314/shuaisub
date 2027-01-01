@@ -6,6 +6,17 @@ log-level: info
 proxies:
 - name: 🇷🇴 RO 01 - xiaoyu
   type: vmess
+  server: 172.111.130.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇷🇴 RO 02 - xiaoyu
+  type: vmess
   server: 172.111.130.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,54 +26,74 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 172.111.130.15
-- name: 🇷🇴 RO 02 - xiaoyu
-  type: vmess
-  server: 172.111.130.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇷🇴 RO 03 - xiaoyu
-  type: vmess
-  server: 172.111.130.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 178.236.254.198
+  port: 443
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: nl4-ru.node.aleque-cdn.net
+  network: ws
+  ws-opts:
+    path: /entry/aleque/nl4
+    headers:
+      Host: nl4-ru.node.aleque-cdn.net
 - name: 🇷🇴 RO 04 - xiaoyu
-  type: vmess
-  server: 172.111.130.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇷🇴 RO 05 - xiaoyu
-  type: ss
-  server: 172.111.130.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇷🇴 RO 06 - xiaoyu
   type: ss
   server: 149.102.239.195
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇷🇴 RO 05 - xiaoyu
+  type: vmess
+  server: 172.111.130.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇷🇴 RO 06 - xiaoyu
+  type: vless
+  server: 82.148.239.211
+  port: 443
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: de10-ru.node.aleque-cdn.net
+  network: ws
+  ws-opts:
+    path: /entry/aleque/de10
+    headers:
+      Host: de10-ru.node.aleque-cdn.net
 - name: 🇷🇴 RO 07 - xiaoyu
+  type: ss
+  server: 149.102.239.195
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇷🇴 RO 08 - xiaoyu
+  type: ss
+  server: 172.111.130.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇷🇴 RO 09 - xiaoyu
+  type: ss
+  server: 172.111.130.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇷🇴 RO 10 - xiaoyu
   type: vmess
   server: 172.111.130.6
   port: 11371
@@ -73,7 +104,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇷🇴 RO 08 - xiaoyu
+- name: 🇷🇴 RO 11 - xiaoyu
   type: vmess
   server: 172.111.130.15
   port: 11371
@@ -84,53 +115,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇷🇴 RO 09 - xiaoyu
-  type: ss
-  server: 149.102.239.195
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇷🇴 RO 10 - xiaoyu
+- name: 🇷🇴 RO 12 - xiaoyu
   type: vmess
   server: 172.111.130.8
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇷🇴 RO 11 - xiaoyu
-  type: ss
-  server: 185.126.237.96
-  port: 49684
-  cipher: 2022-blake3-aes-256-gcm
-  password: p1/Moumr8GkoFTPK3U83iq/RnwV5dWAwSuOTQODP+Oo=
-  udp: true
-- name: 🇷🇴 RO 12 - xiaoyu
-  type: vmess
-  server: 172.111.130.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇷🇴 RO 13 - xiaoyu
-  type: ss
-  server: 172.111.130.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇷🇴 RO 14 - xiaoyu
-  type: vmess
-  server: 172.111.130.6
-  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -155,8 +143,6 @@ proxy-groups:
   - 🇷🇴 RO 10 - xiaoyu
   - 🇷🇴 RO 11 - xiaoyu
   - 🇷🇴 RO 12 - xiaoyu
-  - 🇷🇴 RO 13 - xiaoyu
-  - 🇷🇴 RO 14 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -174,7 +160,5 @@ proxy-groups:
   - 🇷🇴 RO 10 - xiaoyu
   - 🇷🇴 RO 11 - xiaoyu
   - 🇷🇴 RO 12 - xiaoyu
-  - 🇷🇴 RO 13 - xiaoyu
-  - 🇷🇴 RO 14 - xiaoyu
 rules:
 - MATCH,PROXIES

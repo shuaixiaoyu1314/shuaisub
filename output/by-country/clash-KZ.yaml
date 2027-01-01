@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇰🇿 KZ 01 - xiaoyu
   type: vmess
-  server: 38.107.234.57
+  server: 3h-kazakhstan1.09vpn.com
   port: 80
   uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
   alterId: 0
@@ -21,20 +21,44 @@ proxies:
       Host: 3h-kazakhstan1.09vpn.com
 - name: 🇰🇿 KZ 02 - xiaoyu
   type: vmess
-  server: 3h-kazakhstan1.09vpn.com
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  server: 136.176.125.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
+- name: 🇰🇿 KZ 03 - xiaoyu
+  type: ss
+  server: 136.176.125.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇰🇿 KZ 04 - xiaoyu
+  type: ss
+  server: 136.176.125.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇰🇿 KZ 05 - xiaoyu
+  type: vless
+  server: 38.107.234.57
+  port: 8443
+  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 3h-kazakhstan1.09vpn.com
   network: ws
   ws-opts:
-    path: /vmess/
+    path: /vless/
     headers:
-      Host: 3h-kazakhstan1.09vpn.com
-- name: 🇰🇿 KZ 03 - xiaoyu
+      Host: 38.107.234.57
+- name: 🇰🇿 KZ 06 - xiaoyu
   type: vmess
   server: 38.107.234.57
   port: 80
@@ -48,8 +72,23 @@ proxies:
   ws-opts:
     path: /vmess/
     headers:
-      Host: ''
-- name: 🇰🇿 KZ 04 - xiaoyu
+      Host: 3h-kazakhstan1.09vpn.com
+- name: 🇰🇿 KZ 07 - xiaoyu
+  type: vmess
+  server: 38.107.234.57
+  port: 80
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: 3h-kazakhstan1.09vpn.com
+- name: 🇰🇿 KZ 08 - xiaoyu
   type: vmess
   server: 136.176.125.8
   port: 1270
@@ -60,28 +99,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇰🇿 KZ 05 - xiaoyu
-  type: ss
-  server: 136.176.125.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇿 KZ 06 - xiaoyu
-  type: vless
-  server: 38.107.234.57
-  port: 8443
-  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 3h-kazakhstan1.09vpn.com
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
-- name: 🇰🇿 KZ 07 - xiaoyu
+- name: 🇰🇿 KZ 09 - xiaoyu
   type: vmess
   server: 136.176.125.6
   port: 11371
@@ -92,38 +110,29 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇿 KZ 08 - xiaoyu
-  type: ss
-  server: 136.176.125.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇿 KZ 09 - xiaoyu
-  type: vless
-  server: 3h-kazakhstan1.09vpn.com
-  port: 8443
-  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 3h-kazakhstan1.09vpn.com
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
 - name: 🇰🇿 KZ 10 - xiaoyu
   type: vmess
-  server: 136.176.125.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 89.44.193.52
+  port: 443
+  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: zhongya.glnyhlgc.com
+  network: ws
+  ws-opts:
+    path: /7788/secret
+    headers:
+      Host: zhongya.glnyhlgc.com
+- name: 🇰🇿 KZ 11 - xiaoyu
+  type: ss
+  server: 136.176.125.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -139,6 +148,7 @@ proxy-groups:
   - 🇰🇿 KZ 08 - xiaoyu
   - 🇰🇿 KZ 09 - xiaoyu
   - 🇰🇿 KZ 10 - xiaoyu
+  - 🇰🇿 KZ 11 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -154,5 +164,6 @@ proxy-groups:
   - 🇰🇿 KZ 08 - xiaoyu
   - 🇰🇿 KZ 09 - xiaoyu
   - 🇰🇿 KZ 10 - xiaoyu
+  - 🇰🇿 KZ 11 - xiaoyu
 rules:
 - MATCH,PROXIES
