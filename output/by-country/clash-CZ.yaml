@@ -26,19 +26,12 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇿 CZ 04 - xiaoyu
-  type: vless
-  server: 153.76.190.31
-  port: 2083
-  uuid: d6eb8a46-e6a4-4891-b22e-dfaa609c6afd
+  type: ss
+  server: 91.146.124.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: speedtestmark.com
-  network: ws
-  ws-opts:
-    path: /vless-ws
-    headers:
-      Host: 153.76.190.31
 - name: 🇨🇿 CZ 05 - xiaoyu
   type: ss
   server: 152.233.16.130
@@ -47,20 +40,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇿 CZ 06 - xiaoyu
-  type: ss
-  server: 152.233.16.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇿 CZ 07 - xiaoyu
-  type: ss
-  server: 91.146.124.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇿 CZ 08 - xiaoyu
   type: vmess
   server: 91.146.124.8
   port: 1270
@@ -71,6 +50,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇨🇿 CZ 07 - xiaoyu
+  type: ss
+  server: 152.233.16.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -83,7 +69,6 @@ proxy-groups:
   - 🇨🇿 CZ 05 - xiaoyu
   - 🇨🇿 CZ 06 - xiaoyu
   - 🇨🇿 CZ 07 - xiaoyu
-  - 🇨🇿 CZ 08 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -96,6 +81,5 @@ proxy-groups:
   - 🇨🇿 CZ 05 - xiaoyu
   - 🇨🇿 CZ 06 - xiaoyu
   - 🇨🇿 CZ 07 - xiaoyu
-  - 🇨🇿 CZ 08 - xiaoyu
 rules:
 - MATCH,PROXIES

@@ -5,12 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇰 SK 01 - xiaoyu
-  type: ss
-  server: 217.79.119.67
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 178.83.150.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇸🇰 SK 02 - xiaoyu
   type: ss
   server: 178.83.150.9
@@ -20,15 +24,15 @@ proxies:
   udp: true
 - name: 🇸🇰 SK 03 - xiaoyu
   type: ss
-  server: 178.83.150.18
+  server: 178.83.150.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇸🇰 SK 04 - xiaoyu
   type: vmess
-  server: 178.83.150.8
-  port: 1270
+  server: 178.83.150.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -37,35 +41,20 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇸🇰 SK 05 - xiaoyu
-  type: vmess
-  server: 178.83.150.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇰 SK 06 - xiaoyu
   type: ss
   server: 178.83.150.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇰 SK 07 - xiaoyu
-  type: vmess
-  server: 178.83.150.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇸🇰 SK 06 - xiaoyu
+  type: ss
+  server: 217.79.119.67
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇰 SK 08 - xiaoyu
+- name: 🇸🇰 SK 07 - xiaoyu
   type: vmess
   server: 217.79.119.67
   port: 1270
@@ -76,17 +65,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇰 SK 09 - xiaoyu
+- name: 🇸🇰 SK 08 - xiaoyu
   type: ss
-  server: 178.83.150.9
+  server: 178.83.150.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇰 SK 10 - xiaoyu
+- name: 🇸🇰 SK 09 - xiaoyu
   type: vmess
   server: 178.83.150.8
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇰 SK 10 - xiaoyu
+  type: vmess
+  server: 178.83.150.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto

@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaoyu
   type: vless
-  server: cdn.playremote.stream
+  server: 95.129.236.176
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
   udp: true
@@ -19,40 +19,27 @@ proxies:
     headers:
       Host: cdn.playremote.stream
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaoyu
+  type: vless
+  server: 104.18.79.242
+  port: 443
+  uuid: bb2a729c-6185-4170-8769-6f5b9f64d5b8
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cloud-sync-3d1512-gw.maziarkish.workers.dev
+  network: ws
+  ws-opts:
+    path: /11290579a72cdb4e
+    headers:
+      Host: cloud-sync-3d1512-gw.maziarkish.workers.dev
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaoyu
   type: ss
   server: 130.49.189.158
   port: 43558
   cipher: chacha20-ietf-poly1305
-  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaoyu
-  type: ss
-  server: 136.176.124.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
 - name: 🇷🇺 俄罗斯 (Russia) 04 - xiaoyu
-  type: ss
-  server: 136.176.124.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaoyu
-  type: vless
-  server: 194.26.229.207
-  port: 4100
-  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /v1
-    headers:
-      Host: live.ok.ru
-- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaoyu
   type: vless
   server: cdn.playremote.stream
   port: 443
@@ -66,34 +53,59 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.playremote.stream
-- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaoyu
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 08 - xiaoyu
+- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaoyu
   type: ss
   server: 136.176.124.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 09 - xiaoyu
+- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaoyu
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaoyu
   type: vless
-  server: 94.103.90.148
-  port: 8111
-  uuid: 368f7f2a-6d52-44ad-88a4-da5a8f6c29f7
+  server: cdn.playremote.stream
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: cascade-va304.axolab.org
+  servername: cdn.playremote.stream
   network: ws
   ws-opts:
-    path: /pilot-ws
+    path: /session-ws
     headers:
-      Host: 94.103.90.148
+      Host: cdn.playremote.stream
+- name: 🇷🇺 俄罗斯 (Russia) 08 - xiaoyu
+  type: vless
+  server: 185.126.66.96
+  port: 24449
+  uuid: eef84c38-b4e3-4d11-ad73-734f2c34a89e
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 84-38-184-32.sslip.io
+  network: ws
+  ws-opts:
+    path: /region-d2
+    headers:
+      Host: 84-38-184-32.sslip.io
+- name: 🇷🇺 俄罗斯 (Russia) 09 - xiaoyu
+  type: vmess
+  server: 136.176.124.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇷🇺 俄罗斯 (Russia) 10 - xiaoyu
   type: vless
   server: cdn.playremote.stream
@@ -109,27 +121,13 @@ proxies:
     headers:
       Host: cdn.playremote.stream
 - name: 🇷🇺 俄罗斯 (Russia) 11 - xiaoyu
-  type: vless
-  server: 95.129.236.176
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cdn.playremote.stream
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.playremote.stream
-- name: 🇷🇺 俄罗斯 (Russia) 12 - xiaoyu
   type: ss
   server: 130.49.189.158
   port: 43558
   cipher: chacha20-ietf-poly1305
   password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
   udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 13 - xiaoyu
+- name: 🇷🇺 俄罗斯 (Russia) 12 - xiaoyu
   type: vless
   server: xinnusvpn.duckdns.org
   port: 8443
@@ -143,24 +141,41 @@ proxies:
     path: /wsnl
     headers:
       Host: xinnusvpn.duckdns.org
+- name: 🇷🇺 俄罗斯 (Russia) 13 - xiaoyu
+  type: ss
+  server: 136.176.124.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇷🇺 俄罗斯 (Russia) 14 - xiaoyu
+  type: ss
+  server: 136.176.124.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 15 - xiaoyu
+  type: vless
+  server: 95.129.236.176
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cdn.playremote.stream
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.playremote.stream
+- name: 🇷🇺 俄罗斯 (Russia) 16 - xiaoyu
   type: ss
   server: 130.49.189.158
   port: 43558
   cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
   udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 15 - xiaoyu
-  type: vmess
-  server: 136.176.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -181,6 +196,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 13 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 14 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 15 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 16 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -201,5 +217,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 13 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 14 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 15 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 16 - xiaoyu
 rules:
 - MATCH,PROXIES
